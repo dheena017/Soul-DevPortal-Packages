@@ -1,0 +1,44 @@
+{
+  "title": "@workspace/image-maker \u2014 Image Creating",
+  "subtitle": "Canvas/SVG composition and local FLUX.1/SDXL/ComfyUI generation.",
+  "domain": "2. Image & Design",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "konva",
+    "react-konva",
+    "fabric",
+    "satori",
+    "html-to-image"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pillow",
+    "pycairo",
+    "diffusers",
+    "torch"
+  ],
+  "localModels": [
+    "FLUX.1",
+    "SDXL",
+    "ComfyUI Headless"
+  ],
+  "cloudApis": [
+    "ai-router"
+  ],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "ComfyUI API workflow generation for FLUX.1/SDXL and layered SVG canvas composition (build_comfyui_workflow, render_canvas_svg)",
+    "FastAPI APIRouter at /api/image-maker (POST /comfy-workflow, POST /compose-svg)",
+    "Typed React 19 facade via @workspace/image-maker (getPackageMeta, alignToMultipleOf8)"
+  ],
+  "commands": [
+    "import { getPackageMeta, alignToMultipleOf8 } from '@workspace/image-maker';",
+    "from image_maker.external import router, build_comfyui_workflow, render_canvas_svg"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/media-info — Media Metadata & Inspection",
+  "subtitle": "MediaInfo.js, EXIF, FFprobe, and pymediainfo inspection.",
+  "domain": "5. Publishing, Live & Management",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "mediainfo.js",
+    "exifr"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pymediainfo",
+    "pillow",
+    "exifread"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "FFprobe JSON stream and format metadata parsing (/api/media-info/parse/ffprobe)",
+    "Simplified integer aspect ratio calculation (/api/media-info/aspect-ratio)",
+    "Typed React 19 client (createMediaInfoClient) via @workspace/media-info"
+  ],
+  "commands": [
+    "import { getPackageMeta, createMediaInfoClient } from '@workspace/media-info';",
+    "from external import router, parse_ffprobe_json, compute_aspect_ratio"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "@workspace/telemetry — Studio Telemetry & Health",
+  "subtitle": "Web Vitals, ErrorBoundary, psutil CPU/GPU VRAM & SSE health.",
+  "domain": "13. Testing, Evals & Telemetry",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "psutil"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Metric sample aggregator with min/max/mean/p50/p95 summaries (summarize_metrics)",
+    "Distributed trace span summarizer grouped by trace_id (summarize_traces)",
+    "FastAPI APIRouter at /api/telemetry (/health, /metrics/summarize, /traces/summarize)",
+    "Typed React 19 facade via @workspace/telemetry (computeSpanDurationMs, isErrorSpan, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, computeSpanDurationMs, isErrorSpan } from '@workspace/telemetry';",
+    "from telemetry.external import router, summarize_metrics, summarize_traces"
+  ]
+}

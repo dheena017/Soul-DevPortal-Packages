@@ -1,0 +1,39 @@
+{
+  "title": "@workspace/ai-rigging \u2014 Character Creator & Auto-Rigging",
+  "subtitle": "VRM/Rive character rigging with UniRig, MediaPipe & Blender Python.",
+  "domain": "6. Generative AI & Avatars",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@pixiv/three-vrm",
+    "@rive-app/react-canvas"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "bpy",
+    "mediapipe"
+  ],
+  "localModels": [
+    "UniRig",
+    "MediaPipe"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Auto-rigging and pose model registry (UniRig, MediaPipe) with VRM 1.0 & Rive 2D IK presets",
+    "3D joint hierarchy, bone length, confidence, and bilateral symmetry validation",
+    "Cross-format skeleton retargeting (MediaPipe, VRM, Mixamo, canonical) with torso anchor synthesis",
+    "Rest-pose normalization (hips centering, ground alignment, height scaling, T/A-pose detection)",
+    "Blender Python (bpy) armature & automatic weight-painting script generator",
+    "FastAPI APIRouter mounted at /api/ai-rigging and typed React 19 facade via @workspace/ai-rigging"
+  ],
+  "commands": [
+    "import { getPackageMeta, listRiggingModels, validateRigSkeleton, retargetRigSkeleton, normalizeRigSkeleton, generateBlenderRigScript } from '@workspace/ai-rigging';",
+    "from ai_rigging.external import router, list_rigging_models, get_humanoid_topology, validate_skeleton, retarget_skeleton, normalize_skeleton, generate_blender_rig_script"
+  ]
+}

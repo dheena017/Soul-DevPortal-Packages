@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/media-proxy \u2014 Proxy Generation & Caching",
+  "subtitle": "IndexedDB client cache, HLS.js, and ultrafast 720p/540p FFmpeg proxies.",
+  "domain": "9. Studio Workflow & Delivery",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "idb-keyval",
+    "hls.js"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiofiles"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Proxy transcode profile planning and estimated file size calculation",
+    "Scaled dimension computation for proxy presets",
+    "Deterministic FFmpeg CLI argument generation for proxy transcodes",
+    "FastAPI APIRouter at /api/media-proxy and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, planProxyTranscode, buildFfmpegArgs } from '@workspace/media-proxy';",
+    "from media_proxy.external import router, plan_proxy_transcode, build_ffmpeg_args, compute_scaled_dimensions"
+  ]
+}

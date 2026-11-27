@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/brand-kits \u2014 Brand Kits & Governance",
+  "subtitle": "Tailwind 4 @theme variables, Zustand store, fonttools & SQLite brand_kits.",
+  "domain": "7. Brand, Marketing & E-Commerce",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "zustand"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "fonttools"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "BrandKitStore CRUD management for brand colors, fonts, and metadata",
+    "Tailwind v4 @theme CSS variable block generator per brand kit",
+    "FastAPI APIRouter mounted at /api/brand-kits",
+    "Typed React 19 facade via @workspace/brand-kits"
+  ],
+  "commands": [
+    "import { getPackageMeta, createBrandKit, getTailwindTheme } from '@workspace/brand-kits';",
+    "from brand_kits.external import router, BrandKitStore, get_default_store, generate_tailwind_theme"
+  ]
+}

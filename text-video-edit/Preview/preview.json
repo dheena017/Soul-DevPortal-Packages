@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/text-video-edit \u2014 Text-Based Video Editing",
+  "subtitle": "Word-linked Tiptap transcript editor driving FFmpeg EDL cuts.",
+  "domain": "6. Generative AI & Avatars",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tiptap/react"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "whisperx"
+  ],
+  "localModels": [
+    "WhisperX"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Word-level transcript diffing to Edit Decision List (EDL) kept/cut time ranges",
+    "FFmpeg select, aselect, and filter_complex expression generation from kept ranges",
+    "FastAPI APIRouter mounted at /api/text-video-edit",
+    "Typed React 19 facade via @workspace/text-video-edit"
+  ],
+  "commands": [
+    "import { getPackageMeta, diffTranscriptToEDL } from '@workspace/text-video-edit';",
+    "from text_video_edit.external import router, diff_transcript_to_edl, build_ffmpeg_select_expr"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/watermark-qr \u2014 Watermarking & QR Code Studio",
+  "subtitle": "QR/SVG generation, invisible watermarks, and FFmpeg overlays.",
+  "domain": "7. Brand, Marketing & E-Commerce",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "qrcode.react",
+    "react-konva"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "segno",
+    "invisible-watermark"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Watermark placement coordinate calculation and FFmpeg overlay filter generation",
+    "QR payload formatting and matrix/pixel specification calculation",
+    "FastAPI APIRouter mounted at /api/watermark-qr",
+    "Typed React 19 facade via @workspace/watermark-qr"
+  ],
+  "commands": [
+    "import { getPackageMeta, buildWatermarkFilter, buildQRSpec } from '@workspace/watermark-qr';",
+    "from watermark_qr.external import router, compute_watermark_placement, compute_qr_spec, format_qr_payload"
+  ]
+}

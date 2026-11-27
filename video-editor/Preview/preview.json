@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/video-editor \u2014 Video Editing",
+  "subtitle": "Timeline video editing with FFmpeg WASM & PyAV.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@ffmpeg/ffmpeg",
+    "@ffmpeg/util",
+    "@xzdarcy/react-timeline-editor"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "av"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": true,
+  "features": [
+    "Timecode parsing/formatting, EDL overlap validation, and FFmpeg trim/concat filter_complex builder (parse_timecode, validate_edl, build_ffmpeg_trim_concat)",
+    "FastAPI APIRouter at /api/video-editor (POST /parse-timecode, POST /validate-edl, POST /build-ffmpeg)",
+    "Typed React 19 facade via @workspace/video-editor (getPackageMeta, formatTimecodeMs, getClipDurationSec)"
+  ],
+  "commands": [
+    "import { getPackageMeta, formatTimecodeMs, getClipDurationSec } from '@workspace/video-editor';",
+    "from video_editor.external import router, parse_timecode, validate_edl, build_ffmpeg_trim_concat"
+  ]
+}

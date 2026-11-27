@@ -1,0 +1,37 @@
+{
+  "title": "@workspace/audio-cleanup — Audio Cleanup & Noise Reduction",
+  "subtitle": "RNNoise WASM suppression, DeepFilterNet vocal cleanup planning, DSP PCM processing, and SQLite WAL job log.",
+  "domain": "3. Audio & Music",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@sapphi-red/web-noise-suppressor"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "deepfilternet",
+    "noisereduce",
+    "pedalboard"
+  ],
+  "localModels": [
+    "DeepFilterNet"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Built-in vocal cleanup presets including broadcast_stream & voice_memo (/api/audio-cleanup/profiles)",
+    "RMS dBFS noise floor, SNR estimation, and auto-config recommendation (/api/audio-cleanup/analyze-noise, /recommend)",
+    "Ordered HPF + 50/60Hz Notch + RNNoise + DeepFilterNet + De-esser + Loudnorm pipeline planning (/api/audio-cleanup/pipeline/plan)",
+    "Real-time mono PCM DSP cleanup (DC removal, high-pass, hum notch, soft noise gate, normalization & limiter) with SQLite WAL job history (/process, /jobs)",
+    "Typed React 19 client & WebAudio dBFS helpers via @workspace/audio-cleanup"
+  ],
+  "commands": [
+    "import { getPackageMeta, calculateSnrDb, computeRmsDbfs, createAudioCleanupClient } from '@workspace/audio-cleanup';",
+    "from external import router, list_cleanup_profiles, estimate_noise_floor, build_cleanup_pipeline, process_pcm_samples"
+  ]
+}

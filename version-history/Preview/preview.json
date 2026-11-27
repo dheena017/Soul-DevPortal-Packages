@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/version-history \u2014 Project Version Control",
+  "subtitle": "Zundo/Immer undo-redo and JSON-Patch timeline revisions in SQLite WAL.",
+  "domain": "9. Studio Workflow & Delivery",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "zundo",
+    "immer"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "jsonpatch"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Content-addressed project snapshot storage via VersionHistoryStore",
+    "Recursive structural diffing between snapshot payloads",
+    "Semantic version bumping (major, minor, patch)",
+    "FastAPI APIRouter at /api/version-history and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, diffSnapshots, bumpSemVer } from '@workspace/version-history';",
+    "from version_history.external import router, VersionHistoryStore, diff_snapshots, bump_semver"
+  ]
+}

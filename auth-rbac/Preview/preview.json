@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/auth-rbac — Auth, RBAC & Sessions",
+  "subtitle": "Role-based access control, PBKDF2 hashing, HMAC tokens with refresh/revocation, and FastAPI guards.",
+  "domain": "12. Security & Metering",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "zod",
+    "react-router"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "pyjwt",
+    "argon2-cffi"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Role-permission matrix, capability listing, and batch authorization (evaluate_permission, evaluate_permissions_batch, list_role_capabilities)",
+    "HMAC-SHA256 token issue, verify, refresh, and jti revocation + PBKDF2 password hashing",
+    "FastAPI dependency guards (require_role, require_permission) and router at /api/auth-rbac",
+    "Typed React 19 facade & client via @workspace/auth-rbac (createAuthRbacClient, canPerformAction, isTokenExpired)"
+  ],
+  "commands": [
+    "import { createAuthRbacClient, canPerformAction, isTokenExpired } from '@workspace/auth-rbac';",
+    "from external import router, require_role, require_permission, evaluate_permission, issue_token, refresh_token, revoke_token"
+  ]
+}

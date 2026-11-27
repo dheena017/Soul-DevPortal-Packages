@@ -1,0 +1,44 @@
+{
+  "title": "@workspace/ai-dubbing \u2014 AI Dubbing & Voice Translation",
+  "subtitle": "ASR + translation + voice-cloned dubbing track synchronization.",
+  "domain": "6. Generative AI & Avatars",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "wavesurfer.js"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "faster-whisper",
+    "argostranslate",
+    "chatterbox-tts"
+  ],
+  "localModels": [
+    "faster-whisper",
+    "Qwen3-ASR",
+    "Kokoro 82M",
+    "XTTS",
+    "Chatterbox TTS",
+    "Argos Translate"
+  ],
+  "cloudApis": [
+    "ai-router"
+  ],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "ASR, translation, and TTS model registry (faster-whisper, Qwen3-ASR, Kokoro 82M, XTTS, Chatterbox TTS, Argos Translate, ai-router)",
+    "Dubbing segment timing synchronization with CJK support, overlap/voice-cloning checks, and FFmpeg atempo/adelay/amix filter builder",
+    "SRT and WebVTT subtitle parser & SRT exporter with speaker tag extraction",
+    "FastAPI APIRouter mounted at /api/ai-dubbing",
+    "Typed React 19 facade via @workspace/ai-dubbing"
+  ],
+  "commands": [
+    "import { getPackageMeta, listDubbingModels, planDubbingJob, parseSubtitles, buildFfmpegMixPlan } from '@workspace/ai-dubbing';",
+    "from ai_dubbing.external import router, list_dubbing_models, plan_dubbing, build_atempo_chain, parse_subtitles, export_srt, build_ffmpeg_mix_plan"
+  ]
+}

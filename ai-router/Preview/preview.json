@@ -1,0 +1,38 @@
+{
+  "title": "@workspace/ai-router — Multi-Model AI Router",
+  "subtitle": "Unified routing between Cloud APIs (LiteLLM, fal.ai, Replicate) and local GPUs with circuit breakers and fallback chains.",
+  "domain": "0. Core AI Orchestration",
+  "layer": "Layer 1",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tanstack/react-query"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "httpx",
+    "litellm",
+    "fal-client",
+    "replicate"
+  ],
+  "localModels": [],
+  "cloudApis": [
+    "LiteLLM",
+    "fal.ai",
+    "Replicate"
+  ],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Multi-strategy routing (cost_optimized, quality_first, local_first, low_latency) across 7 AI modalities",
+    "Automatic provider circuit breaker & fallback chain (RouteHealthTracker)",
+    "Safe API key readiness checker (check_provider_keys) + 5 FastAPI endpoints at /api/ai-router",
+    "Typed React 19 + TanStack Query client via @workspace/ai-router"
+  ],
+  "commands": [
+    "import { planAIRoute, getRouterMetrics } from '@workspace/ai-router';",
+    "from ai_router.external import router, plan_route, RouteHealthTracker, check_provider_keys"
+  ]
+}

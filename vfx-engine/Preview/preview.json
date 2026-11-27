@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/vfx-engine \u2014 VFX & Compositing",
+  "subtitle": "WebGL compositing, chromakey, and MediaPipe tracking.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "pixi.js",
+    "@pixi/react"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "opencv-python-headless",
+    "mediapipe"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Chromakey/despill FFmpeg & WebGL spec generation, polygon mask validation, and 2D track smoothing (build_chromakey_spec, validate_mask_polygon, smooth_track_points)",
+    "FastAPI APIRouter at /api/vfx-engine (POST /chromakey, POST /validate-mask, POST /smooth-track)",
+    "Typed React 19 facade via @workspace/vfx-engine (getPackageMeta, rgbToHex)"
+  ],
+  "commands": [
+    "import { getPackageMeta, rgbToHex } from '@workspace/vfx-engine';",
+    "from vfx_engine.external import router, build_chromakey_spec, validate_mask_polygon, smooth_track_points"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "@workspace/branch-video \u2014 Interactive Branching Video",
+  "subtitle": "React Flow branch builder, HTML5 video overlay, and SQLite analytics.",
+  "domain": "8. Spatial, Interactive & Data Media",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@xyflow/react"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Branching video narrative graph validation",
+    "Interactive playback state advancement by choice ID",
+    "Acyclic path enumeration from start to terminal ending nodes",
+    "FastAPI APIRouter at /api/branch-video and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, validateBranchGraph, advancePlayback } from '@workspace/branch-video';",
+    "from branch_video.external import router, validate_branch_graph, advance_playback, find_paths_to_endings"
+  ]
+}

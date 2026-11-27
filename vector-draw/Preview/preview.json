@@ -1,0 +1,35 @@
+{
+  "title": "@workspace/vector-draw \u2014 Vector Graphics & Illustration",
+  "subtitle": "Interactive vector paths, SVG generation, and raster-to-SVG tracing.",
+  "domain": "2. Image & Design",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "paper",
+    "fabric",
+    "svg.js"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pycairo",
+    "cairosvg",
+    "svgwrite",
+    "vtracer"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Cubic Bezier SVG path generation, primitive-based SVG document builder, and XSS-safe SVG sanitization (build_cubic_bezier_path, build_svg_document, sanitize_svg)",
+    "FastAPI APIRouter at /api/vector-draw (POST /bezier-path, POST /build-svg, POST /sanitize-svg)",
+    "Typed React 19 facade via @workspace/vector-draw (getPackageMeta, formatViewBox)"
+  ],
+  "commands": [
+    "import { getPackageMeta, formatViewBox } from '@workspace/vector-draw';",
+    "from vector_draw.external import router, build_cubic_bezier_path, build_svg_document, sanitize_svg"
+  ]
+}

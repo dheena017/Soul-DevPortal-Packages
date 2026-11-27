@@ -1,0 +1,40 @@
+{
+  "title": "@workspace/subtitles \u2014 Subtitles & Transcription",
+  "subtitle": "Word-level ASR, VTT/SRT captions, and transcription.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@remotion/captions"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "faster-whisper",
+    "whisperx",
+    "pysubs2"
+  ],
+  "localModels": [
+    "faster-whisper",
+    "whisperx",
+    "Qwen3-ASR",
+    "NVIDIA Nemotron 3.5 ASR"
+  ],
+  "cloudApis": [
+    "ai-router"
+  ],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "SRT/WebVTT parsing & serialization, CPS readability checks, and karaoke word grouping (parse_srt, parse_vtt, check_readability, group_karaoke_words)",
+    "FastAPI APIRouter at /api/subtitles (POST /convert, POST /check-readability, POST /group-words)",
+    "Typed React 19 facade via @workspace/subtitles (getPackageMeta, computeCueCps)"
+  ],
+  "commands": [
+    "import { getPackageMeta, computeCueCps } from '@workspace/subtitles';",
+    "from subtitles.external import router, parse_srt, parse_vtt, check_readability, group_karaoke_words"
+  ]
+}

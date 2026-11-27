@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/spatial-xr \u2014 AR / VR & Spatial Video",
+  "subtitle": "React Three XR, equirectangular v360 projection, and USDZ export.",
+  "domain": "8. Spatial, Interactive & Data Media",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@react-three/xr",
+    "three"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "usd-core"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "ZYX Euler angle and unit quaternion rotation conversions",
+    "3D ray-plane hit-test intersection (raycast_plane)",
+    "3D world-to-2D viewport pixel projection",
+    "FastAPI APIRouter at /api/spatial-xr and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, eulerToQuaternion, raycastPlane, projectPoint } from '@workspace/spatial-xr';",
+    "from spatial_xr.external import router, euler_to_quaternion, quaternion_to_euler, raycast_plane, project_point_to_viewport"
+  ]
+}

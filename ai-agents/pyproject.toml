@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workspace-ai-agents"
+version = "2.0.0"
+description = "Structured LLM agents, SSE streaming, scriptwriting, shot lists, and prompt enhancement."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "pydantic",
+    "httpx",
+]
+
+[project.optional-dependencies]
+engine = [
+    "pydantic-ai",
+    "google-genai",
+    "openai",
+    "anthropic",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["internal*", "external*"]

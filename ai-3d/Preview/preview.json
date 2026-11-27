@@ -1,0 +1,43 @@
+{
+  "title": "@workspace/ai-3d — Text & Image-to-3D",
+  "subtitle": "Turn text prompts and product/concept images into web-ready .glb/.usdz 3D meshes with VRAM budgeting, LOD planning, and SQLite WAL job tracking.",
+  "domain": "6. Generative AI & Avatars",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@react-three/fiber",
+    "@react-three/drei"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "trimesh",
+    "fal-client"
+  ],
+  "localModels": [
+    "TripoSR",
+    "Hunyuan3D",
+    "Trellis"
+  ],
+  "cloudApis": [
+    "Meshy",
+    "fal.ai"
+  ],
+  "usesCore": [
+    "core",
+    "ai-router",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Auto-recommend local (TripoSR, Trellis, Hunyuan3D) vs cloud (Meshy, fal.ai) 3D models by VRAM & PBR needs",
+    "3D topology & PBR prompt enhancer + input validation",
+    "Web/Mobile/Desktop triangle budget & texture VRAM analyzer with decimation ratio",
+    "3-tier LOD0/LOD1/LOD2 + Draco compression pipeline planner for React Three Fiber",
+    "SQLite WAL async 3D job queue (Job3DStore) + 8 FastAPI endpoints at /api/ai-3d"
+  ],
+  "commands": [
+    "import { list3DModels, recommend3DModel, analyzeMeshBudget, planLODPipeline, create3DJob } from '@workspace/ai-3d';",
+    "from ai_3d.external import router, recommend_3d_model, analyze_mesh_budget, plan_lod_pipeline, Job3DStore"
+  ]
+}

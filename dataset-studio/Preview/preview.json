@@ -1,0 +1,35 @@
+{
+  "title": "@workspace/dataset-studio — Synthetic Dataset Studio",
+  "subtitle": "Dataset curation grid with Faker/LLM generation & JSONL/Parquet export.",
+  "domain": "13. Testing, Evals & Telemetry",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tanstack/react-table"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "datasets",
+    "faker",
+    "pillow",
+    "pydantic-ai"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-agents"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Dataset profiler for duplicates, empty text, and label distribution (compute_dataset_stats)",
+    "Deterministic dataset deduplication and train/val/test splitter (curate_and_split_dataset)",
+    "FastAPI APIRouter at /api/dataset-studio (/health, /stats, /split)",
+    "Typed React 19 facade via @workspace/dataset-studio (validateSplitRatios, estimateTokenCount, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, validateSplitRatios, estimateTokenCount } from '@workspace/dataset-studio';",
+    "from dataset_studio.external import router, compute_dataset_stats, curate_and_split_dataset"
+  ]
+}

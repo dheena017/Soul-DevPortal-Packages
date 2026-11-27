@@ -1,0 +1,42 @@
+{
+  "title": "@workspace/ai-inpaint — AI Motion Brush & Inpainting",
+  "subtitle": "Konva mask/motion brush with SAM2, ProPainter, Kling 4.0 & MiniMax H3.",
+  "domain": "6. Generative AI & Avatars",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "react-konva"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "sam2",
+    "propainter",
+    "diffusers"
+  ],
+  "localModels": [
+    "SAM 2",
+    "ProPainter"
+  ],
+  "cloudApis": [
+    "Kling 4.0",
+    "MiniMax H3"
+  ],
+  "usesCore": [
+    "core",
+    "ai-router",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Segmentation and video inpainting model registry + VRAM/resolution recommender (recommend_inpaint_model)",
+    "react-konva brush stroke to MaskRegion converter (stroke_to_mask_region) & alpha-mask SVG exporter (render_mask_svg)",
+    "Polygon/bbox mask geometry validation, temporal frame chunking, and FFmpeg delogo fallback (plan_inpaint_job)",
+    "FastAPI APIRouter mounted at /api/ai-inpaint (/health, /models, /recommend, /plan, /stroke-to-mask, /mask-svg)",
+    "Typed React 19 / Konva facade via @workspace/ai-inpaint (createAiInpaintClient, konvaPointsToMaskPoints, computePolygonArea)"
+  ],
+  "commands": [
+    "import { createAiInpaintClient, konvaPointsToMaskPoints } from '@workspace/ai-inpaint';",
+    "from external import router, list_inpaint_models, recommend_inpaint_model, stroke_to_mask_region, render_mask_svg, plan_inpaint_job"
+  ]
+}

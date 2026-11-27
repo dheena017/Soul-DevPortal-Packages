@@ -1,0 +1,30 @@
+{
+  "title": "@workspace/frame-review \u2014 Frame-Accurate Review",
+  "subtitle": "On-frame Konva annotations synced via FastAPI WebSockets & SQLite WAL.",
+  "domain": "9. Studio Workflow & Delivery",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "react-konva"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "SMPTE timecode to/from 0-based frame index conversion (with drop-frame support)",
+    "Frame-accurate review comment CRUD via FrameCommentStore",
+    "FastAPI APIRouter at /api/frame-review and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, frameToTimecode, createFrameComment } from '@workspace/frame-review';",
+    "from frame_review.external import router, FrameCommentStore, frame_to_timecode, timecode_to_frame"
+  ]
+}

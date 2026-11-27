@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/ui-prototype — Interactive Prototyping",
+  "subtitle": "Motion, DnD-Kit, XState, and resizable panel prototyping.",
+  "domain": "10. Design Systems & UI",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "motion",
+    "@dnd-kit/core",
+    "xstate",
+    "react-resizable-panels"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Prototype flow tree & screen transition validation (validate_prototype_flow)",
+    "Screen adjacency flow graph builder (build_flow_graph)",
+    "FastAPI APIRouter at /api/ui-prototype (/health, /validate, /flow-graph)",
+    "Typed React 19 facade via @workspace/ui-prototype (countNodes, findNodeById, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, countNodes, findNodeById } from '@workspace/ui-prototype';",
+    "from ui_prototype.external import router, validate_prototype_flow, build_flow_graph"
+  ]
+}

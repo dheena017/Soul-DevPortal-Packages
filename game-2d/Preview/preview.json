@@ -1,0 +1,31 @@
+{
+  "title": "@workspace/game-2d — 2D Game Engine",
+  "subtitle": "PixiJS/Phaser 2D canvas, tilemaps, and sprite-atlas packer.",
+  "domain": "11. Game Dev & Physics",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "pixi.js",
+    "phaser"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pillow"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "2D rigid-body world stepper and pairwise AABB collision detector (step_2d_world, detect_aabb_collisions)",
+    "FastAPI APIRouter at /api/game-2d (/health, /step, /collisions)",
+    "Typed React 19 facade via @workspace/game-2d (aabbIntersects, vec2Distance, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, aabbIntersects, vec2Distance } from '@workspace/game-2d';",
+    "from game_2d.external import router, step_2d_world, detect_aabb_collisions"
+  ]
+}

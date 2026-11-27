@@ -1,0 +1,31 @@
+{
+  "title": "@workspace/media-drm — Media DRM & Encryption",
+  "subtitle": "WebCrypto + HLS AES-128 segment encryption and signed URLs.",
+  "domain": "12. Security & Metering",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "hls.js"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "cryptography"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Signed DRM playback license issuance and verification (issue_drm_license, verify_drm_license)",
+    "Forensic session watermark encoder and decoder (encode_watermark, decode_watermark)",
+    "FastAPI APIRouter at /api/media-drm (/health, /license/issue, /license/verify, /watermark/encode)",
+    "Typed React 19 facade via @workspace/media-drm (isLicenseExpired, meetsHdcpRequirement, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, isLicenseExpired, meetsHdcpRequirement } from '@workspace/media-drm';",
+    "from media_drm.external import router, issue_drm_license, verify_drm_license, encode_watermark"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/ai-credits — AI Credits & Usage Metering",
+  "subtitle": "Token/GPU-second usage ledger, reservations, quotas, and metering dashboard in SQLite WAL.",
+  "domain": "12. Security & Metering",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "recharts"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-router"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Token & GPU-second USD/credit cost estimators and runtime pricing catalog (estimate_cost, estimate_gpu_cost, list_model_pricing, register_model_pricing)",
+    "Atomic SQLite WAL credit ledger with idempotency keys, refunds, and account-to-account transfers (CreditLedger, get_default_ledger)",
+    "Pre-flight credit reservations with hold, partial capture, and release (reserve, capture, release)",
+    "Per-account daily/monthly spending quotas, low-balance alerts, and per-model usage analytics (set_quota, get_usage_summary)",
+    "FastAPI APIRouter at /api/ai-credits and typed React 19 client (createAiCreditsClient)"
+  ],
+  "commands": [
+    "import { createAiCreditsClient, formatCredits, hasSufficientCredits } from '@workspace/ai-credits';",
+    "from ai_credits.external import router, CreditLedger, estimate_cost, estimate_gpu_cost, get_default_ledger"
+  ]
+}

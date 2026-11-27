@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/ui-studio — UI Component Studio",
+  "subtitle": "Radix primitives, CVA, tailwind-merge, and live prop registry.",
+  "domain": "10. Design Systems & UI",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@radix-ui/react-dialog",
+    "class-variance-authority",
+    "tailwind-merge"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Canvas element grid snapping, alignment, and bounding-box calculation (snap_elements_to_grid, align_elements, compute_bounding_box)",
+    "Element overlap detection and union bounding box reporting (detect_overlaps)",
+    "FastAPI APIRouter at /api/ui-studio (/health, /snap, /overlaps, /align)",
+    "Typed React 19 facade via @workspace/ui-studio (snapValue, computeAspectRatio, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, snapValue, computeAspectRatio } from '@workspace/ui-studio';",
+    "from ui_studio.external import router, snap_elements_to_grid, detect_overlaps, align_elements"
+  ]
+}

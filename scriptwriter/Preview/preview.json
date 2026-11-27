@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/scriptwriter \u2014 Scriptwriting & Shot Lists",
+  "subtitle": "Fountain screenplay editor, DnD shot lists, and AI storyboards.",
+  "domain": "9. Studio Workflow & Delivery",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tiptap/react",
+    "@dnd-kit/core"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "pydantic-ai",
+    "google-genai"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-agents"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Fountain screenplay parsing into structured scene, dialogue, and action elements",
+    "Production shot list extraction from parsed screenplays",
+    "FastAPI APIRouter at /api/scriptwriter and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, parseScreenplay, extractShotList } from '@workspace/scriptwriter';",
+    "from scriptwriter.external import router, parse_fountain, extract_shot_list"
+  ]
+}

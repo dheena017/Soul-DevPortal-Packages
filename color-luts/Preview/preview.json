@@ -1,0 +1,31 @@
+{
+  "title": "@workspace/color-luts \u2014 Color Grading & LUTs",
+  "subtitle": "Three.js LUT shader passes, 3D LUTs, and tone mapping.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "three"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "colour-science",
+    "pillow-lut"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "3D .cube LUT parsing and FFmpeg/Three.js color grade filter generation (parse_cube_lut, build_color_grade_filter)",
+    "FastAPI APIRouter at /api/color-luts (POST /parse-cube, POST /build-grade)",
+    "Typed React 19 facade via @workspace/color-luts (getPackageMeta, createNeutralGrade)"
+  ],
+  "commands": [
+    "import { getPackageMeta, createNeutralGrade } from '@workspace/color-luts';",
+    "from color_luts.external import router, parse_cube_lut, build_color_grade_filter"
+  ]
+}

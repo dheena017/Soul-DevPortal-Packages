@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/live-stream — Live Streaming & WebRTC",
+  "subtitle": "LiveKit WebRTC rooms, HLS/DASH playback, and RTMP/HLS push.",
+  "domain": "5. Publishing, Live & Management",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@livekit/components-react",
+    "hls.js",
+    "dashjs"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "livekit-api",
+    "aiortc"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "LiveKit WebRTC room join/publish grant claim minting (/api/live-stream/room/grant)",
+    "ABR HLS transcode ladder and master.m3u8 preview generation (/api/live-stream/hls/ladder)",
+    "Typed React 19 client (createLiveStreamClient) via @workspace/live-stream"
+  ],
+  "commands": [
+    "import { getPackageMeta, createLiveStreamClient } from '@workspace/live-stream';",
+    "from external import router, mint_livekit_grant_claims, build_abr_hls_ladder"
+  ]
+}

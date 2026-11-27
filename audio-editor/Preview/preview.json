@@ -1,0 +1,36 @@
+{
+  "title": "@workspace/audio-editor — Audio Editing",
+  "subtitle": "Waveform editing, Pedalboard DSP effects, and SoundFile I/O.",
+  "domain": "3. Audio & Music",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "wavesurfer.js",
+    "@wavesurfer/react",
+    "tone"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pedalboard",
+    "soundfile"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Built-in Pedalboard and FFmpeg DSP effect chain presets: vocal_warmth, radio_punch, podcast_clean, lofi_warm (/api/audio-editor/effects/presets)",
+    "Waveform trim and fade region validation (/api/audio-editor/regions/validate)",
+    "Edit graph compilation to FFmpeg -af/filter_complex, CLI args, and Pedalboard stages (/api/audio-editor/graph/compile)",
+    "Waveform min/max/RMS peak downsampling & dBFS clipping analysis (/api/audio-editor/waveform/peaks)",
+    "Automatic silence detection & keep-region extraction (/api/audio-editor/silence/detect)",
+    "Typed React 19 client (createAudioEditorClient) and timecode formatting via @workspace/audio-editor"
+  ],
+  "commands": [
+    "import { getPackageMeta, formatTimecode, createAudioEditorClient } from '@workspace/audio-editor';",
+    "from external import router, EFFECT_PRESETS, compile_dsp_chain, plan_edit_graph, validate_regions, compute_waveform_peaks, detect_silence_regions"
+  ]
+}

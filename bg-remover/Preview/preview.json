@@ -1,0 +1,40 @@
+{
+  "title": "@workspace/bg-remover \u2014 Background Removal & Inpainting",
+  "subtitle": "WASM/local background removal and mask-based object inpainting.",
+  "domain": "2. Image & Design",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@imgly/background-removal",
+    "react-konva"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "rembg",
+    "iopaint",
+    "segment-anything",
+    "diffusers"
+  ],
+  "localModels": [
+    "rembg",
+    "bria-rmbg",
+    "iopaint",
+    "SAM"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Background removal matting planner and 2D alpha mask foreground/bounding-box analyzer (plan_background_removal, analyze_alpha_mask)",
+    "FastAPI APIRouter at /api/bg-remover (POST /plan-matting, POST /analyze-mask)",
+    "Typed React 19 facade via @workspace/bg-remover (getPackageMeta, isForegroundPixel)"
+  ],
+  "commands": [
+    "import { getPackageMeta, isForegroundPixel } from '@workspace/bg-remover';",
+    "from bg_remover.external import router, plan_background_removal, analyze_alpha_mask"
+  ]
+}

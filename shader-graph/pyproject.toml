@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workspace-shader-graph"
+version = "2.0.0"
+description = "GLSL/WGSL node shader graph and PBR texture map generator."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "pydantic",
+]
+
+[project.optional-dependencies]
+engine = [
+    "numpy",
+    "pillow",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["internal*", "external*"]

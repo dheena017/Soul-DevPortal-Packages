@@ -1,0 +1,35 @@
+{
+  "title": "@workspace/scene-3d — 3D Scene Creating & Modeling",
+  "subtitle": "React Three Fiber scenes, Blender Python, Trimesh, and CadQuery.",
+  "domain": "4. 3D & Spatial",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "three",
+    "@react-three/fiber",
+    "@react-three/drei"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "bpy",
+    "trimesh",
+    "cadquery"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "XYZ Euler-to-unit-quaternion conversion (/api/scene-3d/math/euler-to-quat)",
+    "4x4 TRS matrix and quaternion composition (/api/scene-3d/math/trs-matrix)",
+    "Parent-child scene hierarchy evaluation and world AABB bounds (/api/scene-3d/scene/bounds)",
+    "Typed React 19 client (createScene3dClient) via @workspace/scene-3d"
+  ],
+  "commands": [
+    "import { getPackageMeta, createScene3dClient } from '@workspace/scene-3d';",
+    "from external import router, euler_to_quaternion, compose_trs_matrix, compute_world_bounds"
+  ]
+}

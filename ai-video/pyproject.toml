@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workspace-ai-video"
+version = "2.0.0"
+description = "Local (LTX-2.5, Wan 2.2, HunyuanVideo, CogVideoX) & Cloud (Veo 3.1, Seedance, Kling, Runway)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "pydantic",
+    "httpx",
+]
+
+[project.optional-dependencies]
+engine = [
+    "diffusers",
+    "torch",
+    "google-genai",
+    "fal-client",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["internal*", "external*"]

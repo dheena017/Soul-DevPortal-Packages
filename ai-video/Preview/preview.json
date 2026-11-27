@@ -1,0 +1,49 @@
+{
+  "title": "@workspace/ai-video — Text & Image-to-Video",
+  "subtitle": "Local (LTX-2.5, Wan 2.2, HunyuanVideo, CogVideoX) & Cloud (Veo 3.1, Seedance, Kling, Runway).",
+  "domain": "6. Generative AI & Avatars",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tanstack/react-query"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "httpx",
+    "diffusers",
+    "torch",
+    "google-genai",
+    "fal-client"
+  ],
+  "localModels": [
+    "LTX-2.5",
+    "Wan 2.2",
+    "HunyuanVideo 1.5",
+    "CogVideoX-1.5"
+  ],
+  "cloudApis": [
+    "Veo 3.1",
+    "Seedance 2.5",
+    "Wan 3.0",
+    "Kling 4.0",
+    "Runway Gen-4.5"
+  ],
+  "usesCore": [
+    "core",
+    "ai-router",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Model registry for local (LTX-2.5, Wan 2.2, HunyuanVideo 1.5, CogVideoX-1.5) and cloud (Veo 3.1, Seedance 2.5, Wan 3.0, Kling 4.0, Runway Gen-4.5) video generation models",
+    "VRAM, cost, and resolution-aware model recommender (recommend_video_model) and dimension_step resolution snapper (snap_resolution)",
+    "Generation request validation with VRAM requirement and cost estimation (validate_generation_request)",
+    "FastAPI APIRouter mounted at /api/ai-video (/health, /models, /recommend, /snap-resolution, /validate)",
+    "Typed React 19 facade via @workspace/ai-video (createAiVideoClient, snapDimension)"
+  ],
+  "commands": [
+    "import { createAiVideoClient, snapDimension } from '@workspace/ai-video';",
+    "from external import router, list_models, get_model, recommend_video_model, snap_resolution, validate_generation_request"
+  ]
+}

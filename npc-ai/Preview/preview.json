@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/npc-ai — NPC Dialogue & Behavior",
+  "subtitle": "React Flow dialogue trees with LLM memory in SQLite WAL.",
+  "domain": "11. Game Dev & Physics",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@xyflow/react"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "pydantic-ai",
+    "google-genai"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-agents"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "NPC Behavior Tree ticker with blackboard state (tick_behavior_tree)",
+    "Utility AI action scorer and selector (select_utility_action)",
+    "FastAPI APIRouter at /api/npc-ai (/health, /tick, /utility/select)",
+    "Typed React 19 facade via @workspace/npc-ai (createConditionNode, isTerminalStatus, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, createConditionNode, isTerminalStatus } from '@workspace/npc-ai';",
+    "from npc_ai.external import router, tick_behavior_tree, select_utility_action"
+  ]
+}

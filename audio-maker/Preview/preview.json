@@ -1,0 +1,42 @@
+{
+  "title": "@workspace/audio-maker — Audio Creating (TTS & Music)",
+  "subtitle": "Web Audio synthesis, neural TTS voice cloning, and AI music/SFX.",
+  "domain": "3. Audio & Music",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "tone"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "kokoro",
+    "chatterbox-tts",
+    "edge-tts",
+    "audiocraft"
+  ],
+  "localModels": [
+    "Kokoro 82M",
+    "Fish Audio Drama 3",
+    "Breeze TTS 2",
+    "ACE-Step 1.5",
+    "Meta MusicGen Large"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Local TTS and music engine catalog + VRAM/feature recommender via /api/audio-maker",
+    "Built-in TTS voice presets and Tone.js / Web Audio SFX synthesizer patches",
+    "SSML and plain-text validation with speech duration estimation",
+    "Chunked TTS, timed multi-speaker dialogue, and music/SFX job execution planning",
+    "Typed React 19 client (createAudioMakerClient) via @workspace/audio-maker"
+  ],
+  "commands": [
+    "import { getPackageMeta, estimateSpeechDurationSec, createAudioMakerClient } from '@workspace/audio-maker';",
+    "from external import router, list_engine_specs, list_voice_presets, list_sfx_presets, plan_tts_job, plan_dialogue_job, plan_music_job, recommend_engine, validate_ssml_or_text"
+  ]
+}

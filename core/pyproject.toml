@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workspace-core"
+version = "2.0.0"
+description = "React 19, Vite 8, Tailwind 4, TanStack Query, Zustand, FastAPI, Uvicorn & SQLite WAL foundation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]",
+    "uvicorn[standard]",
+    "sqlalchemy[asyncio]",
+    "aiosqlite",
+    "alembic",
+    "pydantic-settings",
+    "httpx",
+]
+
+[project.optional-dependencies]
+engine = [
+    "huey",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["internal*", "external*"]

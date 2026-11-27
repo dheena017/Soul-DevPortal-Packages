@@ -1,0 +1,36 @@
+{
+  "title": "@workspace/data-charts \u2014 Animated Data Visualization",
+  "subtitle": "D3, Recharts, Remotion frame charts, Manim, Plotly & Matplotlib.",
+  "domain": "8. Spatial, Interactive & Data Media",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "d3",
+    "recharts",
+    "remotion"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "manim",
+    "plotly",
+    "kaleido",
+    "matplotlib"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Nice numeric axis tick computation",
+    "Descriptive statistics calculation for data series",
+    "Normalized chart render plan generation with ticks and series stats",
+    "FastAPI APIRouter at /api/data-charts and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, buildChartPlan, computeSeriesStats } from '@workspace/data-charts';",
+    "from data_charts.external import router, build_chart_plan, compute_nice_ticks, compute_series_stats"
+  ]
+}

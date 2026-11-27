@@ -1,0 +1,36 @@
+{
+  "title": "@workspace/batch-render — Template & Batch Rendering",
+  "subtitle": "CSV-driven Remotion & FFmpeg batch rendering with deduplication and SQLite WAL job queue.",
+  "domain": "7. Brand, Marketing & E-Commerce",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "remotion",
+    "@remotion/player",
+    "papaparse"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pandas",
+    "polars",
+    "huey"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Built-in & custom render output preset registry (/api/batch-render/presets)",
+    "CSV-to-batch parser mapping columns to Remotion props & presets (/api/batch-render/parse-csv, /jobs/from-csv)",
+    "Batch render planner expanding items x presets into deduplicated FFmpeg & Remotion tasks (/api/batch-render/plan)",
+    "SQLite WAL job queue with progress tracking, cancel, and retry-failed (/api/batch-render/jobs)",
+    "Typed React 19 client (createBatchRenderClient) via @workspace/batch-render"
+  ],
+  "commands": [
+    "import { createBatchRenderClient, getPackageMeta, listRenderPresets, planBatchRender } from '@workspace/batch-render';",
+    "from batch_render.external import router, BatchRenderStore, parse_csv_to_batch_request, plan_batch_render"
+  ]
+}

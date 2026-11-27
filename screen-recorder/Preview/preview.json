@@ -1,0 +1,29 @@
+{
+  "title": "@workspace/screen-recorder \u2014 Screen & Webcam Recording",
+  "subtitle": "Browser MediaRecorder capture and WebM-to-MP4 remuxing.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "react-media-recorder"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "MediaRecorder profile recommendation and WebM-to-MP4 FFmpeg remux builder (recommend_mediarecorder_profile, build_webm_to_mp4_remux)",
+    "FastAPI APIRouter at /api/screen-recorder (POST /profile, POST /build-remux)",
+    "Typed React 19 facade via @workspace/screen-recorder (getPackageMeta, estimateRecordingMb)"
+  ],
+  "commands": [
+    "import { getPackageMeta, estimateRecordingMb } from '@workspace/screen-recorder';",
+    "from screen_recorder.external import router, recommend_mediarecorder_profile, build_webm_to_mp4_remux"
+  ]
+}

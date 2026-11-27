@@ -1,0 +1,30 @@
+{
+  "title": "@workspace/c2pa-sign \u2014 Content Credentials & C2PA",
+  "subtitle": "Client & Rust-backed C2PA provenance signing and verification.",
+  "domain": "9. Studio Workflow & Delivery",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@contentauth/c2pa-web"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "c2pa-python"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "C2PA Content Credentials manifest construction and signing",
+    "SHA-256 digest computation and manifest verification against asset digests or UTF-8 payloads",
+    "FastAPI APIRouter at /api/c2pa-sign and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, buildC2PAManifest, verifyC2PAManifest } from '@workspace/c2pa-sign';",
+    "from c2pa_sign.external import router, build_c2pa_manifest, verify_c2pa_manifest, compute_sha256_bytes"
+  ]
+}

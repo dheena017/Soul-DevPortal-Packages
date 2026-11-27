@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workspace-vector-draw"
+version = "2.0.0"
+description = "Interactive vector paths, SVG generation, and raster-to-SVG tracing."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "pydantic",
+]
+
+[project.optional-dependencies]
+engine = [
+    "pycairo",
+    "cairosvg",
+    "svgwrite",
+    "vtracer",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["internal*", "external*"]

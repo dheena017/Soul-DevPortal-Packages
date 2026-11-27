@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/image-editor \u2014 Image Editing",
+  "subtitle": "Crop, filters, and high-speed pyvips/OpenCV image transforms.",
+  "domain": "2. Image & Design",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "react-easy-crop",
+    "filerobot-image-editor"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pyvips",
+    "wand",
+    "scikit-image",
+    "opencv-python-headless"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Non-destructive image transform pipeline planning for crop, resize, rotate/flip, and filter adjustments (plan_image_transforms)",
+    "FastAPI APIRouter at /api/image-editor (POST /plan-transforms)",
+    "Typed React 19 facade via @workspace/image-editor (getPackageMeta, computeFitDimensions)"
+  ],
+  "commands": [
+    "import { getPackageMeta, computeFitDimensions } from '@workspace/image-editor';",
+    "from image_editor.external import router, plan_image_transforms"
+  ]
+}

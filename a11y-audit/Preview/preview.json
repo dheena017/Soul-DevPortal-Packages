@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/a11y-audit — A11y & Contrast Auditing",
+  "subtitle": "WCAG 2.1 contrast, color auto-fix, palette matrix, and DOM/HTML accessibility auditing.",
+  "domain": "10. Design Systems & UI",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "axe-core"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "playwright"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "WCAG 2.1 contrast ratio, luminance, and auto-fix color suggestion (evaluate_contrast, suggest_accessible_color)",
+    "Design-system palette contrast matrix evaluator (evaluate_contrast_matrix)",
+    "DOM node & raw HTML auditor for accessible names, img alt, heading order, duplicate IDs, aria-hidden focus, tabIndex, and contrast (audit_dom_nodes, audit_html)",
+    "FastAPI APIRouter at /api/a11y-audit (/health, /contrast, /contrast/suggest, /contrast/matrix, /audit, /audit-html)",
+    "Typed React/TS facade & HTTP client via @workspace/a11y-audit (evaluateContrast, suggestAccessibleColor, createA11yAuditClient)"
+  ],
+  "commands": [
+    "import { evaluateContrast, suggestAccessibleColor, createA11yAuditClient } from '@workspace/a11y-audit';",
+    "from external import router, evaluate_contrast, suggest_accessible_color, evaluate_contrast_matrix, audit_dom_nodes, audit_html"
+  ]
+}

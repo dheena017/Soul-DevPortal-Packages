@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/social-publish \u2014 Social Publishing & Scheduler",
+  "subtitle": "Calendar scheduler backed by APScheduler SQLite job store.",
+  "domain": "9. Studio Workflow & Delivery",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "react-day-picker",
+    "zod"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "httpx",
+    "apscheduler",
+    "google-api-python-client"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Platform media and caption constraint catalog (PLATFORM_SPECS)",
+    "Caption formatting and multi-platform social publish plan validation",
+    "FastAPI APIRouter at /api/social-publish and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, listPlatforms, planSocialPublish } from '@workspace/social-publish';",
+    "from social_publish.external import router, list_platform_specs, plan_social_publish, format_caption"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "@workspace/podcast-studio — Podcast & Voice Recording",
+  "subtitle": "Browser voice capture and LUFS loudness mastering.",
+  "domain": "3. Audio & Music",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pyloudnorm",
+    "pedalboard"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Podcast and broadcast LUFS/true-peak loudness presets (/api/podcast-studio/targets)",
+    "Two-pass FFmpeg loudnorm mastering command generation (/api/podcast-studio/mastering/loudnorm-plan)",
+    "Chapter marker export to FFMETADATA1, Podlove JSON, and WebVTT (/api/podcast-studio/chapters/export)",
+    "Typed React 19 client (createPodcastStudioClient) via @workspace/podcast-studio"
+  ],
+  "commands": [
+    "import { getPackageMeta, createPodcastStudioClient } from '@workspace/podcast-studio';",
+    "from external import router, list_loudness_presets, build_loudnorm_two_pass, export_chapters"
+  ]
+}

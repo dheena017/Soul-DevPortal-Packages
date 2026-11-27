@@ -1,0 +1,36 @@
+{
+  "title": "@workspace/mockups-tryon \u2014 Product Mockups & Virtual Try-On",
+  "subtitle": "R3F Decal mockups, OpenCV homography warp, and IDM-VTON.",
+  "domain": "7. Brand, Marketing & E-Commerce",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@react-three/fiber",
+    "react-konva"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "opencv-python-headless",
+    "diffusers"
+  ],
+  "localModels": [
+    "IDM-VTON"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Product mockup surface catalog with artwork placement coordinates and effective print DPI calculation",
+    "IDM-VTON virtual try-on input validation and target dimension planning",
+    "FastAPI APIRouter mounted at /api/mockups-tryon",
+    "Typed React 19 facade via @workspace/mockups-tryon"
+  ],
+  "commands": [
+    "import { getPackageMeta, listMockupSurfaces, planVirtualTryOn, placeMockupArtwork } from '@workspace/mockups-tryon';",
+    "from mockups_tryon.external import router, list_mockup_surfaces, plan_virtual_tryon, compute_mockup_placement"
+  ]
+}

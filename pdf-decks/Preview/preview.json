@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/pdf-decks — PDF, Storyboards & Pitch Decks",
+  "subtitle": "React-PDF, PDF.js, WeasyPrint, python-pptx, and PyMuPDF.",
+  "domain": "5. Publishing, Live & Management",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@react-pdf/renderer",
+    "pdfjs-dist"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "weasyprint",
+    "python-pptx",
+    "pymupdf"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "PDF and slide page size catalog in millimeters (/api/pdf-decks/page-sizes)",
+    "WeasyPrint-ready paged HTML deck compilation (/api/pdf-decks/deck/compile-html)",
+    "PDF and PPTX export dimension and output size planning (/api/pdf-decks/deck/plan)",
+    "Typed React 19 client (createPdfDecksClient) via @workspace/pdf-decks"
+  ],
+  "commands": [
+    "import { getPackageMeta, createPdfDecksClient } from '@workspace/pdf-decks';",
+    "from external import router, list_page_sizes, compile_deck_html, plan_deck_export"
+  ]
+}

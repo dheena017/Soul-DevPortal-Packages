@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/gif-clipper \u2014 GIF & Short-Form Clipping",
+  "subtitle": "Palette-optimized GIF, sticker, and short clip exporter.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@ffmpeg/ffmpeg",
+    "gif.js"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "imageio",
+    "pillow"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": true,
+  "features": [
+    "Palettegen/paletteuse FFmpeg GIF command builder and sticker/clip presets (GIF_PRESETS, build_palette_gif_command)",
+    "FastAPI APIRouter at /api/gif-clipper (GET /presets, POST /build-command)",
+    "Typed React 19 facade via @workspace/gif-clipper (getPackageMeta, estimateGifFrameCount)"
+  ],
+  "commands": [
+    "import { getPackageMeta, estimateGifFrameCount } from '@workspace/gif-clipper';",
+    "from gif_clipper.external import router, GIF_PRESETS, build_palette_gif_command"
+  ]
+}

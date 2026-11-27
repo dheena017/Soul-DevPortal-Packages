@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/whiteboard \u2014 Whiteboarding & Node Graphs",
+  "subtitle": "Infinite canvas whiteboarding, diagrams, and SQLite JSON graphs.",
+  "domain": "2. Image & Design",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "tldraw",
+    "@excalidraw/excalidraw",
+    "@xyflow/react"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "mermaid-py",
+    "graphviz"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Node-graph validation (orphans/cycles), Mermaid flowchart export, and SQLite persistence (validate_graph, export_mermaid_flowchart, save_graph_sqlite, load_graph_sqlite)",
+    "FastAPI APIRouter at /api/whiteboard (POST /validate, POST /export-mermaid)",
+    "Typed React 19 facade via @workspace/whiteboard (getPackageMeta, countOrphanNodes)"
+  ],
+  "commands": [
+    "import { getPackageMeta, countOrphanNodes } from '@workspace/whiteboard';",
+    "from whiteboard.external import router, validate_graph, export_mermaid_flowchart, save_graph_sqlite, load_graph_sqlite"
+  ]
+}

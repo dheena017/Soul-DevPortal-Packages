@@ -1,0 +1,43 @@
+{
+  "title": "@workspace/ai-avatars — AI Avatars & Lip-Sync",
+  "subtitle": "3D/VRM talking avatars with MuseTalk, LatentSync, SadTalker, HeyGen & Synthesia.",
+  "domain": "6. Generative AI & Avatars",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@pixiv/three-vrm"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "httpx",
+    "torch"
+  ],
+  "localModels": [
+    "MuseTalk",
+    "LatentSync",
+    "SadTalker",
+    "Wav2Lip"
+  ],
+  "cloudApis": [
+    "HeyGen API",
+    "Synthesia"
+  ],
+  "usesCore": [
+    "core",
+    "ai-router",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Lip-sync & avatar model registry + constraint-based model recommender (recommend_avatar_model)",
+    "Digraph & punctuation-aware timed viseme cue extraction and blink/head-pose render planning",
+    "@pixiv/three-vrm expression keyframe track generator (generate_vrm_expression_track)",
+    "FastAPI APIRouter mounted at /api/ai-avatars (/health, /models, /recommend, /plan-lipsync, /visemes, /vrm-tracks)",
+    "Typed React 19 / Three.js facade & client via @workspace/ai-avatars (createAiAvatarsClient, sampleVisemeAtTime)"
+  ],
+  "commands": [
+    "import { createAiAvatarsClient, sampleVisemeAtTime } from '@workspace/ai-avatars';",
+    "from external import router, list_avatar_models, recommend_avatar_model, plan_avatar_render, generate_vrm_expression_track"
+  ]
+}

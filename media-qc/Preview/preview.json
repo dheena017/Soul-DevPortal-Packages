@@ -1,0 +1,29 @@
+{
+  "title": "@workspace/media-qc — Media Quality Metrics",
+  "subtitle": "SSIM, PSNR, VMAF, and LUFS automated media quality checks.",
+  "domain": "13. Testing, Evals & Telemetry",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "opencv-python-headless",
+    "scikit-image"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Broadcast and streaming media quality probe inspector (inspect_media_qc)",
+    "FastAPI APIRouter at /api/media-qc (/health, /inspect)",
+    "Typed React 19 facade via @workspace/media-qc (isBroadcastLoudnessOk, getResolutionLabel, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, isBroadcastLoudnessOk, getResolutionLabel } from '@workspace/media-qc';",
+    "from media_qc.external import router, inspect_media_qc"
+  ]
+}

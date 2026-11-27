@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/physics-3d — 3D Physics Simulation",
+  "subtitle": "Rapier/Cannon-es browser physics and PyBullet/Trimesh collision baking.",
+  "domain": "11. Game Dev & Physics",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@react-three/rapier",
+    "cannon-es",
+    "three"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pybullet",
+    "trimesh"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "3D rigid-body sphere simulation stepper and 3D raycast intersection (simulate_3d_step, raycast_spheres)",
+    "FastAPI APIRouter at /api/physics-3d (/health, /simulate, /raycast)",
+    "Typed React 19 facade via @workspace/physics-3d (vec3Length, vec3Normalize, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, vec3Length, vec3Normalize } from '@workspace/physics-3d';",
+    "from physics_3d.external import router, simulate_3d_step, raycast_spheres"
+  ]
+}

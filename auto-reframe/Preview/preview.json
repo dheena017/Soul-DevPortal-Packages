@@ -1,0 +1,36 @@
+{
+  "title": "@workspace/auto-reframe \u2014 Multi-Aspect Auto-Reframe",
+  "subtitle": "Safe-zone overlay with YOLO/MediaPipe subject tracking (16:9 -> 9:16).",
+  "domain": "7. Brand, Marketing & E-Commerce",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "react-konva"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "ultralytics",
+    "mediapipe"
+  ],
+  "localModels": [
+    "YOLO",
+    "MediaPipe"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Even-dimension crop box computation for target aspect ratios (e.g. 16:9 to 9:16)",
+    "Subject-tracked crop keyframe planning and FFmpeg crop filter generation",
+    "FastAPI APIRouter mounted at /api/auto-reframe",
+    "Typed React 19 facade via @workspace/auto-reframe"
+  ],
+  "commands": [
+    "import { getPackageMeta, planAutoReframe } from '@workspace/auto-reframe';",
+    "from auto_reframe.external import router, compute_crop_dimensions, compute_reframe_plan"
+  ]
+}

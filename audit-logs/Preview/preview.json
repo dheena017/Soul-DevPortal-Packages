@@ -1,0 +1,31 @@
+{
+  "title": "@workspace/audit-logs — Audit & Compliance Logs",
+  "subtitle": "Immutable SQLite WAL audit log viewer with PII masking.",
+  "domain": "12. Security & Metering",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tanstack/react-table"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Immutable hash-chained audit logger with query and chain verification (AuditLogger, get_default_logger)",
+    "PII and secret masking for strings and dictionaries (mask_sensitive_string, mask_pii_dict)",
+    "FastAPI APIRouter at /api/audit-logs (/health, /events, /verify-chain)",
+    "Typed React 19 facade via @workspace/audit-logs (maskSensitiveText, formatAuditSummary, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, maskSensitiveText, formatAuditSummary } from '@workspace/audit-logs';",
+    "from audit_logs.external import router, AuditLogger, get_default_logger, mask_pii_dict"
+  ]
+}

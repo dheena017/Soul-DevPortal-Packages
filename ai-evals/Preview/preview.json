@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/ai-evals — AI Evals & Benchmarks",
+  "subtitle": "Model latency/cost benchmarking, deterministic JSON/regex evaluators, CI regression gates, and SQLite WAL benchmark history.",
+  "domain": "13. Testing, Evals & Telemetry",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "recharts"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "pydantic-ai"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-agents",
+    "ai-router"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Model run aggregator for p50/p95 latency, cost, and rubric scores (compare_models, percentile)",
+    "Deterministic output evaluator for JSON validity, required keys, regex, and substrings",
+    "CI/CD regression gate comparing candidate vs baseline pass-rate and p95 latency",
+    "SQLite WAL benchmark history store (EvalBenchmarkStore) + 6 FastAPI endpoints at /api/ai-evals"
+  ],
+  "commands": [
+    "import { compareModels, evaluateOutput, checkRegression, listBenchmarks } from '@workspace/ai-evals';",
+    "from ai_evals.external import router, compare_models, evaluate_output, check_regression, EvalBenchmarkStore"
+  ]
+}

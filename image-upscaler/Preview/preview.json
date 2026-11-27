@@ -1,0 +1,38 @@
+{
+  "title": "@workspace/image-upscaler \u2014 Image Upscaling & Restoration",
+  "subtitle": "4x super-resolution, face restoration, and denoising.",
+  "domain": "2. Image & Design",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "upscaler",
+    "@upscalerjs/default-model"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "realesrgan",
+    "spandrel",
+    "pyvips"
+  ],
+  "localModels": [
+    "Real-ESRGAN",
+    "Spandrel",
+    "CodeFormer"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Super-resolution model catalog (Real-ESRGAN, Spandrel, CodeFormer) and tiled upscale execution planner (UPSCALE_MODELS, plan_tiled_upscale)",
+    "FastAPI APIRouter at /api/image-upscaler (GET /models, POST /plan-upscale)",
+    "Typed React 19 facade via @workspace/image-upscaler (getPackageMeta, computeTileCount)"
+  ],
+  "commands": [
+    "import { getPackageMeta, computeTileCount } from '@workspace/image-upscaler';",
+    "from image_upscaler.external import router, UPSCALE_MODELS, plan_tiled_upscale"
+  ]
+}

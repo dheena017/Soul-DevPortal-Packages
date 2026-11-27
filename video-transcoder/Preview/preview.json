@@ -1,0 +1,30 @@
+{
+  "title": "@workspace/video-transcoder \u2014 Video Transcoding & Compression",
+  "subtitle": "Hardware-accelerated NVENC/VAAPI/VideoToolbox & HLS transcoding.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@ffmpeg/ffmpeg"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "python-ffmpeg-video-streaming"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": true,
+  "features": [
+    "Hardware-accelerated encoder resolution (NVENC/VAAPI/VideoToolbox/CPU), HLS ABR ladder generation, and FFmpeg transcode command builder (resolve_encoder, generate_hls_abr_ladder, build_transcode_command)",
+    "FastAPI APIRouter at /api/video-transcoder (GET /abr-ladder, POST /build-command)",
+    "Typed React 19 facade via @workspace/video-transcoder (getPackageMeta, isHardwareAccelerated, supportsCodecOnBackend)"
+  ],
+  "commands": [
+    "import { getPackageMeta, isHardwareAccelerated, supportsCodecOnBackend } from '@workspace/video-transcoder';",
+    "from video_transcoder.external import router, build_transcode_command, generate_hls_abr_ladder, resolve_encoder"
+  ]
+}

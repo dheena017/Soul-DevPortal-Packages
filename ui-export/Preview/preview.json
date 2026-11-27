@@ -1,0 +1,31 @@
+{
+  "title": "@workspace/ui-export — Design-to-Code Export",
+  "subtitle": "Design JSON to React 19 + Tailwind 4 JSX code generator.",
+  "domain": "10. Design Systems & UI",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "pydantic-ai",
+    "google-genai"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-agents"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "UINode tree code generator for React TSX, HTML/CSS, and Vue SFC targets (generate_ui_code)",
+    "PascalCase component name sanitizer (sanitize_component_name)",
+    "FastAPI APIRouter at /api/ui-export (/health, /generate)",
+    "Typed React 19 facade via @workspace/ui-export (sanitizeComponentName, getExtensionForTarget, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, sanitizeComponentName, getExtensionForTarget } from '@workspace/ui-export';",
+    "from ui_export.external import router, generate_ui_code, sanitize_component_name"
+  ]
+}

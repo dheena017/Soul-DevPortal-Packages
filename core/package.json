@@ -1,0 +1,42 @@
+{
+  "name": "@workspace/core",
+  "version": "2.0.0",
+  "private": true,
+  "description": "React 19, Vite 8, Tailwind 4, TanStack Query, Zustand, FastAPI, Uvicorn & SQLite WAL foundation.",
+  "main": "./external/client/index.ts",
+  "types": "./external/client/index.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./external/client/index.ts",
+      "import": "./external/client/index.ts",
+      "default": "./external/client/index.ts"
+    },
+    "./client": {
+      "types": "./external/client/index.ts",
+      "import": "./external/client/index.ts",
+      "default": "./external/client/index.ts"
+    },
+    "./types": {
+      "types": "./external/client/types.ts",
+      "import": "./external/client/types.ts",
+      "default": "./external/client/types.ts"
+    }
+  },
+  "files": [
+    "external",
+    "internal",
+    "Preview",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "python tests/test_internal.py && python tests/test_external.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "workspace",
+    "core",
+    "0. core foundation"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,72 @@
+"""Isolated public facade tests for batch-render."""
+
+import os
+import sys
+import tempfile
+from pathlib import Path
+
+PKG_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PKG_ROOT))
+
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
+from external import BatchRenderItem, BatchRenderJobRequest, router
+
+
+def test_facade_and_routes() -> None:
+    assert router.prefix == "/api/batch-render"
+    with tempfile.TemporaryDirectory() as tmp:
+        os.environ["BATCH_RENDER_DB_PATH"] = str(Path(tmp) / "batch_ext.db")
+        import internal.engine as eng
+        eng._default_store = None
+
+        app = FastAPI()
+        app.include_router(router)
+        client = TestClient(app)
+
+        assert client.get("/api/batch-render/health").status_code == 200
+
+        presets_resp = client.get("/api/batch-render/presets")
+        assert presets_resp.status_code == 200
+        assert len(presets_resp.json()) >= 5
+
+        plan_resp = client.post(
+            "/api/batch-render/plan",
+            json=BatchRenderJobRequest(
+                job_name="test-job",
+                items=[BatchRenderItem(id="clip1", source_path="clip1.mp4", presets=["720p-web"])],
+            ).model_dump(),
+        )
+        assert plan_resp.status_code == 200
+        assert plan_resp.json()["total_tasks"] == 1
+
+        csv_resp = client.post(
+            "/api/batch-render/jobs/from-csv",
+            json={
+                "job_name": "csv-campaign",
+                "csv_text": "id,source_path,presets,cta\nv1,in/v1.mp4,720p-web,Buy\n",
+                "composition_id": "Promo",
+            },
+        )
+        assert csv_resp.status_code == 200
+        job_id = csv_resp.json()["job_id"]
+        task_id = csv_resp.json()["tasks"][0]["task_id"]
+
+        upd = client.patch(
+            f"/api/batch-render/jobs/{job_id}/tasks/{task_id}",
+            json={"status": "completed"},
+        )
+        assert upd.status_code == 200
+        assert upd.json()["status"] == "completed"
+        assert upd.json()["progress_pct"] == 100.0
+
+        jobs_resp = client.get("/api/batch-render/jobs")
+        assert jobs_resp.status_code == 200
+        assert len(jobs_resp.json()) == 1
+
+        eng._default_store = None
+
+
+if __name__ == "__main__":
+    test_facade_and_routes()
+    print("OK external: batch-render")

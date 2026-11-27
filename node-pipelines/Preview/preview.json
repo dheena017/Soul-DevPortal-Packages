@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/node-pipelines \u2014 Cross-Modality Node Pipelines",
+  "subtitle": "Visual React Flow DAG editor with NetworkX topological runner.",
+  "domain": "9. Studio Workflow & Delivery",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@xyflow/react"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "networkx",
+    "huey"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-router"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Visual node pipeline DAG validation with topological sorting and cycle detection",
+    "Staged parallel execution plan generation for valid DAGs",
+    "FastAPI APIRouter at /api/node-pipelines and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, validatePipeline, buildExecutionPlan } from '@workspace/node-pipelines';",
+    "from node_pipelines.external import router, validate_and_sort_pipeline, build_execution_plan"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/shader-graph — Procedural Textures & Shaders",
+  "subtitle": "GLSL/WGSL node shader graph and PBR texture map generator.",
+  "domain": "11. Game Dev & Physics",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "three",
+    "@xyflow/react"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "numpy",
+    "pillow"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "ShaderGraph DAG validator and GLSL ES 3.00 compiler (compile_shader_graph)",
+    "FastAPI APIRouter at /api/shader-graph (/health, /compile)",
+    "Typed React 19 facade via @workspace/shader-graph (isCompatiblePortType, createDefaultShaderGraph, getPackageMeta)"
+  ],
+  "commands": [
+    "import { getPackageMeta, isCompatiblePortType, createDefaultShaderGraph } from '@workspace/shader-graph';",
+    "from shader_graph.external import router, compile_shader_graph"
+  ]
+}

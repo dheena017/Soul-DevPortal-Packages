@@ -1,0 +1,41 @@
+{
+  "title": "@workspace/core \u2014 Shared Core Foundation",
+  "subtitle": "React 19, Vite 8, Tailwind 4, TanStack Query, Zustand, FastAPI, Uvicorn & SQLite WAL foundation.",
+  "domain": "0. Core Foundation",
+  "layer": "Layer 0",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "react",
+    "vite",
+    "tailwindcss",
+    "@tailwindcss/vite",
+    "@tanstack/react-query",
+    "zustand",
+    "react-router",
+    "lucide-react",
+    "openapi-fetch"
+  ],
+  "backendStack": [
+    "fastapi[standard]",
+    "uvicorn[standard]",
+    "sqlalchemy[asyncio]",
+    "aiosqlite",
+    "alembic",
+    "pydantic-settings",
+    "httpx",
+    "huey"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [],
+  "requiresCoopCoep": true,
+  "features": [
+    "2-Tier encapsulated architecture (internal/ + external/) with SQLite WAL & FFmpeg runtime probes",
+    "FastAPI APIRouter at /api/core (GET /health)",
+    "Typed React 19 & Vite 8 facade via @workspace/core (getPackageMeta, ffmpegWasmViteConfig)"
+  ],
+  "commands": [
+    "import { getPackageMeta, ffmpegWasmViteConfig } from '@workspace/core';",
+    "from core.external import router, get_capabilities, configure_sqlite_wal, has_ffmpeg"
+  ]
+}

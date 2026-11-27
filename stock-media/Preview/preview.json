@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/stock-media \u2014 Stock Media & Content Hub",
+  "subtitle": "Infinite-scroll Pexels, Unsplash, Pixabay & Freesound proxy with SQLite cache.",
+  "domain": "7. Brand, Marketing & E-Commerce",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tanstack/react-query"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "httpx",
+    "aiosqlite"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Multi-facet stock media catalog search and single-asset metadata lookup",
+    "Markdown and HTML attribution credit bundle generator for selected assets",
+    "FastAPI APIRouter mounted at /api/stock-media",
+    "Typed React 19 facade via @workspace/stock-media"
+  ],
+  "commands": [
+    "import { getPackageMeta, searchStockMedia, getAttributionBundle } from '@workspace/stock-media';",
+    "from stock_media.external import router, search_stock_media, get_stock_asset, build_attribution_bundle"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "@workspace/stem-splitter — Stem Separation",
+  "subtitle": "Multi-track mute/solo player and Demucs/UVR stem isolation.",
+  "domain": "3. Audio & Music",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "wavesurfer.js"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "demucs",
+    "audio-separator"
+  ],
+  "localModels": [
+    "Demucs",
+    "UVR / MDX-Net"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Demucs and UVR/MDX-Net stem model capability discovery (/api/stem-splitter/models)",
+    "Stem separation job planning (/api/stem-splitter/separate/plan)",
+    "Mute/solo stem channel compilation to FFmpeg amix filter_complex (/api/stem-splitter/mixdown/compile)",
+    "Typed React 19 client (createStemSplitterClient) and active-stem resolver via @workspace/stem-splitter"
+  ],
+  "commands": [
+    "import { getPackageMeta, resolveActiveStems, createStemSplitterClient } from '@workspace/stem-splitter';",
+    "from external import router, list_model_capabilities, plan_separation, compile_stem_mixdown"
+  ]
+}

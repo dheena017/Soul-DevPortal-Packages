@@ -1,0 +1,32 @@
+{
+  "title": "@workspace/render-queue \u2014 Distributed Render Queue",
+  "subtitle": "SSE-monitored Huey/tinyjobs render queue backed by SQLite WAL.",
+  "domain": "9. Studio Workflow & Delivery",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tanstack/react-query"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "huey",
+    "tinyjobs"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Priority-ordered render job queue via RenderQueueStore",
+    "Job lifecycle management: enqueue, claim, complete, fail with retry, and cancel",
+    "FastAPI APIRouter at /api/render-queue and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, enqueueRenderJob, listRenderJobs } from '@workspace/render-queue';",
+    "from render_queue.external import router, RenderQueueStore, RenderJobCreate, JobStatus"
+  ]
+}

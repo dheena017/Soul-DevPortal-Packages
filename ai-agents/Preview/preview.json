@@ -1,0 +1,40 @@
+{
+  "title": "@workspace/ai-agents — LLM & AI Agents",
+  "subtitle": "Structured LLM agents, shot-list planning, prompt enhancement, SSE streaming, and SQLite WAL run tracking across Gemini, OpenAI, and Anthropic.",
+  "domain": "0. Core AI Orchestration",
+  "layer": "Layer 1",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@ai-sdk/react"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "httpx",
+    "pydantic-ai",
+    "google-genai",
+    "openai",
+    "anthropic"
+  ],
+  "localModels": [],
+  "cloudApis": [
+    "OpenAI",
+    "Anthropic",
+    "Google Gemini"
+  ],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Multi-provider LLM model catalog (Gemini 2.5 Pro/Flash, GPT-4o, Claude 3.7 Sonnet)",
+    "Studio prompt enhancer for scriptwriting, shot lists, video, and image generation",
+    "Structured JSON extractor and deterministic shot-list planner",
+    "SSE text-delta streaming compatible with @ai-sdk/react & native EventSource",
+    "SQLite WAL agent run history store (AgentRunStore) + 8 FastAPI endpoints at /api/ai-agents"
+  ],
+  "commands": [
+    "import { listAgentModels, enhancePrompt, planShotList, createAgentRun } from '@workspace/ai-agents';",
+    "from ai_agents.external import router, enhance_prompt, build_shot_list_plan, AgentRunStore"
+  ]
+}

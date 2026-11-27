@@ -1,0 +1,35 @@
+{
+  "title": "@workspace/audio-analyzer — Audio Analysis",
+  "subtitle": "Meyda spectral features, Librosa/Essentia/Aubio beat & pitch analysis.",
+  "domain": "3. Audio & Music",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "wavesurfer.js",
+    "meyda"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "librosa",
+    "essentia",
+    "aubio",
+    "scipy"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "BPM estimation and beat grid synthesis from onset timestamps (/api/audio-analyzer/analyze/beats)",
+    "Musical key and Camelot wheel code estimation from 12-bin chromagram (/api/audio-analyzer/analyze/key)",
+    "Spectral centroid, 85% rolloff, flatness, and peak frequency analysis (/api/audio-analyzer/analyze/spectrum)",
+    "Typed React 19 client (createAudioAnalyzerClient) and hzToMidi helper via @workspace/audio-analyzer"
+  ],
+  "commands": [
+    "import { getPackageMeta, hzToMidi, createAudioAnalyzerClient } from '@workspace/audio-analyzer';",
+    "from external import router, estimate_tempo_and_beats, estimate_musical_key, summarize_spectrum"
+  ]
+}

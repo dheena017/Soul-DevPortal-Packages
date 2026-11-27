@@ -1,0 +1,33 @@
+{
+  "title": "@workspace/movie-maker \u2014 Movie Creating",
+  "subtitle": "Programmatic movie & scene composition.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "remotion",
+    "@remotion/player"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "movis",
+    "moviepy",
+    "manim"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Storyboard validation and frame-accurate render plan compilation (validate_storyboard, compile_render_plan, RESOLUTION_PRESETS)",
+    "FastAPI APIRouter at /api/movie-maker (GET /presets, POST /validate, POST /compile-plan)",
+    "Typed React 19 facade via @workspace/movie-maker (getPackageMeta, estimateTotalDurationSec)"
+  ],
+  "commands": [
+    "import { getPackageMeta, estimateTotalDurationSec } from '@workspace/movie-maker';",
+    "from movie_maker.external import router, compile_render_plan, validate_storyboard, RESOLUTION_PRESETS"
+  ]
+}

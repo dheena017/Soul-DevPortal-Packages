@@ -1,0 +1,34 @@
+{
+  "title": "@workspace/code-video \u2014 Code-to-Video & Explainers",
+  "subtitle": "Shiki Magic Move, Remotion, Manim, Pygments & Playwright capture.",
+  "domain": "8. Spatial, Interactive & Data Media",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "shiki",
+    "shiki-magic-move",
+    "remotion"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "manim",
+    "pygments",
+    "playwright"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Line-level syntax diffing between code versions",
+    "Typing animation and highlight timeline generation across code slides",
+    "FastAPI APIRouter at /api/code-video and typed React 19 client facade"
+  ],
+  "commands": [
+    "import { getPackageMeta, computeCodeDiff, buildCodeTimeline } from '@workspace/code-video';",
+    "from code_video.external import router, compute_code_diff, build_code_timeline"
+  ]
+}

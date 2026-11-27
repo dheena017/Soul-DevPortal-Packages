@@ -1,0 +1,35 @@
+{
+  "title": "@workspace/motion-2d \u2014 2D Motion Graphics",
+  "subtitle": "2D motion graphics, Lottie, Rive, and UI animation.",
+  "domain": "1. Video & Film",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "motion",
+    "gsap",
+    "lottie-react",
+    "@rive-app/react-canvas"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "rlottie-python",
+    "cairosvg",
+    "movis"
+  ],
+  "localModels": [],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Cubic-bezier easing, keyframe property interpolation, timeline sampling, and Lottie JSON validation (evaluate_bezier, interpolate_property, sample_timeline, validate_lottie_payload)",
+    "FastAPI APIRouter at /api/motion-2d (POST /evaluate, POST /sample-layer, POST /validate-lottie)",
+    "Typed React 19 facade via @workspace/motion-2d (getPackageMeta, lerpScalar)"
+  ],
+  "commands": [
+    "import { getPackageMeta, lerpScalar } from '@workspace/motion-2d';",
+    "from motion_2d.external import router, interpolate_property, sample_timeline, validate_lottie_payload"
+  ]
+}

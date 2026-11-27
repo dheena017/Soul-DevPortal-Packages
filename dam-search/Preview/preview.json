@@ -1,0 +1,39 @@
+{
+  "title": "@workspace/dam-search — DAM & AI Search (RAG)",
+  "subtitle": "Virtual asset grid with sqlite-vec, OpenCLIP, and sentence-transformers.",
+  "domain": "5. Publishing, Live & Management",
+  "layer": "Layer 2",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@tanstack/react-table",
+    "@tanstack/react-virtual"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "aiosqlite",
+    "sqlite-vec",
+    "open-clip-torch",
+    "sentence-transformers"
+  ],
+  "localModels": [
+    "OpenCLIP",
+    "SentenceTransformers"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core",
+    "ai-local"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "SQLite WAL vector index statistics (/api/dam-search/stats)",
+    "Media asset and embedding upsert into DamSQLiteIndex (/api/dam-search/assets)",
+    "Hybrid tag-filtered and cosine-similarity search (/api/dam-search/search)",
+    "Typed React 19 client (createDamSearchClient) via @workspace/dam-search"
+  ],
+  "commands": [
+    "import { getPackageMeta, createDamSearchClient } from '@workspace/dam-search';",
+    "from external import router, DEFAULT_INDEX, DamSQLiteIndex, cosine_similarity"
+  ]
+}

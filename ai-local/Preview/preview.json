@@ -1,0 +1,39 @@
+{
+  "title": "@workspace/ai-local — Local AI Inference",
+  "subtitle": "Open-weight model runner for local CUDA/MPS/ONNX GPUs and browser WebGPU/WASM.",
+  "domain": "0. Core AI Orchestration",
+  "layer": "Layer 1",
+  "runtime": "React 19 + FastAPI + SQLite WAL",
+  "frontendStack": [
+    "@huggingface/transformers"
+  ],
+  "backendStack": [
+    "fastapi",
+    "pydantic",
+    "diffusers",
+    "transformers",
+    "torch",
+    "onnxruntime-gpu"
+  ],
+  "localModels": [
+    "WebGPU/WASM",
+    "PyTorch",
+    "ONNX Runtime GPU"
+  ],
+  "cloudApis": [],
+  "usesCore": [
+    "core"
+  ],
+  "requiresCoopCoep": false,
+  "features": [
+    "Local CPU/CUDA/MPS/ONNX GPU runtime probing & backend recommendation (probe_runtime_details)",
+    "Local open-weight model registry with load/unload lifecycle (ModelRegistry)",
+    "Unified local inference runner with dry-run simulation & latency stats (LocalInferenceRunner)",
+    "FastAPI APIRouter at /api/ai-local (/health, /runtime, /models, /infer, /stats)",
+    "Typed React 19 client & browser WebGPU/WASM prober via @workspace/ai-local (AiLocalClient, probeBrowserRuntime)"
+  ],
+  "commands": [
+    "import { getPackageMeta, probeBrowserRuntime, createAiLocalClient } from '@workspace/ai-local';",
+    "from ai_local.external import router, get_capabilities, probe_runtime_details, default_registry, default_runner"
+  ]
+}
