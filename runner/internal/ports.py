@@ -25,10 +25,20 @@ from .installer import (
 
 
 def is_port_in_use(port: int, host: str = "127.0.0.1") -> bool:
-    """Checks if a TCP port is currently occupied."""
+    """Checks if a TCP port is currently occupied (IPv4 and IPv6 loopback)."""
     with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as tcp_socket:
         tcp_socket.settimeout(0.3)
-        return tcp_socket.connect_ex((host, port)) == 0
+        if tcp_socket.connect_ex((host, port)) == 0:
+            return True
+    if host in {"127.0.0.1", "localhost"}:
+        try:
+            with socket.socket(socket.AF_INET6, socket.SOCK_STREAM) as tcp6:
+                tcp6.settimeout(0.3)
+                if tcp6.connect_ex(("::1", port)) == 0:
+                    return True
+        except OSError:
+            pass
+    return False
 
 
 def get_process_name_by_pid(pid: str) -> str:

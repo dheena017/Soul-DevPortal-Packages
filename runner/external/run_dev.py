@@ -137,11 +137,6 @@ def main() -> None:
 
     show_banner()
 
-    if args.open:
-        threading.Timer(1.5, lambda: webbrowser.open(f"http://localhost:{fe_port}")).start()
-    if args.open_docs:
-        threading.Timer(1.5, lambda: webbrowser.open(f"http://localhost:{be_port}/docs")).start()
-
     run_dual_supervisor(
         frontend_cmd=client_cmd,
         backend_cmd=server_cmd,
@@ -150,6 +145,8 @@ def main() -> None:
         frontend_port=fe_port,
         backend_port=be_port,
         banner_callback=show_banner,
+        auto_open=args.open,
+        auto_open_docs=args.open_docs,
     )
 
 

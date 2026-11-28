@@ -104,6 +104,8 @@ def run_dual_supervisor(
     frontend_port: int = 5173,
     backend_port: int = 8000,
     banner_callback: Any = None,
+    auto_open: bool = False,
+    auto_open_docs: bool = False,
 ) -> None:
     """Runs frontend and backend concurrently with interactive hotkeys and active healthcheck."""
     enable_process_sandboxing()
@@ -120,13 +122,16 @@ def run_dual_supervisor(
 
     signal.signal(signal.SIGINT, controller.shutdown)
 
-    # 1. Start Backend with Active Healthcheck
-    controller.start_backend()
+    # 1. Start Backend and Frontend concurrently so Vite isn't blocked by backend startup
+    t_be = threading.Thread(target=controller.start_backend, kwargs={"auto_open_docs": auto_open_docs}, daemon=True)
+    t_fe = threading.Thread(target=controller.start_frontend, kwargs={"auto_open": auto_open}, daemon=True)
+    t_be.start()
+    t_fe.start()
 
-    # 2. Start Frontend
-    controller.start_frontend()
+    t_fe.join()
+    t_be.join()
 
-    # 3. Start Non-Blocking Keyboard Listener Thread
+    # 2. Start Non-Blocking Keyboard Listener Thread
     t_kb = threading.Thread(target=controller.run_keyboard_listener, daemon=True)
     t_kb.start()
 

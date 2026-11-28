@@ -123,7 +123,7 @@ class ProcessController:
         if port:
             kill_process_on_port(port)
 
-    def start_backend(self) -> bool:
+    def start_backend(self, auto_open_docs: bool = False) -> bool:
         if not self.backend_cmd:
             return True
 
@@ -143,7 +143,8 @@ class ProcessController:
             process_handle=self.p_backend,
         )
         if healthy:
-            pass
+            if auto_open_docs and not self._shutdown_event.is_set():
+                self.open_backend_docs()
         else:
             if self.p_backend and self.p_backend.poll() is not None:
                 exit_code = self.p_backend.poll()
@@ -156,7 +157,7 @@ class ProcessController:
 
         return healthy
 
-    def start_frontend(self) -> None:
+    def start_frontend(self, auto_open: bool = False) -> None:
         if not self.frontend_cmd:
             return
 
@@ -170,6 +171,19 @@ class ProcessController:
             t_fe = threading.Thread(target=_stream_output, args=(self.p_frontend.stdout, "FRONTEND"), daemon=True)
             t_fe.start()
 
+        if auto_open:
+            def _wait_and_open() -> None:
+                ok, _ = wait_for_server_healthy(
+                    self.frontend_port,
+                    timeout=20.0,
+                    interval=0.1,
+                    process_handle=self.p_frontend,
+                )
+                if ok and not self._shutdown_event.is_set():
+                    self.open_frontend()
+
+            threading.Thread(target=_wait_and_open, daemon=True).start()
+
     def restart_backend(self) -> None:
         print(format_universal_line("SYSTEM  ", "ACTION", "SUPERVISOR", f"Restarting backend server (:{self.backend_port})..."), flush=True)
         self.start_backend()
@@ -180,18 +194,42 @@ class ProcessController:
 
     def restart_all(self) -> None:
         print(format_universal_line("SYSTEM  ", "ACTION", "SUPERVISOR", "Reloading fullstack environment..."), flush=True)
-        self.start_backend()
-        self.start_frontend()
+        t_be = threading.Thread(target=self.start_backend, daemon=True)
+        t_fe = threading.Thread(target=self.start_frontend, daemon=True)
+        t_be.start()
+        t_fe.start()
+        t_be.join()
+        t_fe.join()
+
+    @staticmethod
+    def _open_url_fast(url: str) -> None:
+        def _launch() -> None:
+            try:
+                if sys.platform == "win32":
+                    subprocess.Popen(
+                        ["cmd", "/c", "start", "", url],
+                        stdout=subprocess.DEVNULL,
+                        stderr=subprocess.DEVNULL,
+                    )
+                    return
+            except Exception:
+                pass
+            try:
+                webbrowser.open(url)
+            except Exception:
+                pass
+
+        threading.Thread(target=_launch, daemon=True).start()
 
     def open_frontend(self) -> None:
         url = f"http://localhost:{self.frontend_port}"
         print(format_universal_line("SYSTEM  ", "ACTION", "BROWSER", f"Opening {url}..."), flush=True)
-        webbrowser.open(url)
+        self._open_url_fast(url)
 
     def open_backend_docs(self) -> None:
         url = f"http://localhost:{self.backend_port}/docs"
         print(format_universal_line("SYSTEM  ", "ACTION", "BROWSER", f"Opening {url}..."), flush=True)
-        webbrowser.open(url)
+        self._open_url_fast(url)
 
     def clear_screen(self) -> None:
         os.system("cls" if sys.platform == "win32" else "clear")
