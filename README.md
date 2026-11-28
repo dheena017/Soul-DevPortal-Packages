@@ -7,7 +7,7 @@
 
 ## 📦 Packages Overview
 
-The `Soul-DevPortal-Packages` directory houses the three foundational packages that power every application, frontend, backend, and CLI runner across the monorepo:
+The `Soul-DevPortal-Packages` directory (hosted at `https://github.com/dheena017/Soul-DevPortal-Packages.git`) houses **78** polyglot packages: 3 foundational infrastructure packages below, 4 Layer 0–1 Core/AI packages, and 71 Layer 2 studio domain packages:
 
 | Package | NPM Scope | Python Distribution | Description |
 | :--- | :--- | :--- | :--- |
@@ -23,6 +23,11 @@ All packages in this directory adhere to a uniform **2-tier modular architecture
 
 ```text
 <package>/
+├── Preview/                   # 0. Interactive & Demo Runners + Website Preview
+│   ├── preview.json           # Manifest (runCommand, demoCommand, sampleInputs)
+│   ├── USAGE.md               # Standardized CLI usage guide
+│   └── run_<pkg_snake>.py     # Interactive + --demo + --json + --health runner
+│
 ├── internal/                  # 1. Core Engines (Private Implementation)
 │   ├── __init__.py            # Internal exports
 │   └── *.py                   # Single-responsibility internal modules
@@ -33,12 +38,12 @@ All packages in this directory adhere to a uniform **2-tier modular architecture
 │
 ├── tests/                     # 3. Verification Suite
 │   ├── test_internal.py       # Unit tests for internal mechanics
-│   └── test_external.py       # Parity & export tests for public APIs
+│   └── test_external.py       # Parity, route & Preview runner tests
 │
-├── package.json               # NPM workspace manifest (subpath exports, files)
+├── package.json               # NPM workspace manifest (run, demo, demo:json, test)
 ├── pyproject.toml             # Python PEP 621 manifest (setuptools discovery)
 ├── setup.py                   # Legacy setuptools build compatibility
-└── README.md                  # Comprehensive documentation & API guide
+└── README.md                  # Comprehensive documentation & Running Scripts guide
 ```
 
 ---
@@ -94,4 +99,4 @@ Or scaffold/update package skeletons:
 npm run pkg:scaffold
 ```
 
-For the full **75-package Studio & AI Ecosystem Map** (Layer 0 `core`, Layer 1 `ai-agents`/`ai-router`/`ai-local`, and 71 packages across 13 Domains), see [Soul-DevPortal-Docs/02-packages-architecture/main.md](../Soul-DevPortal-Docs/02-packages-architecture/main.md).
+For the full **78-Package Studio & AI Ecosystem Map** (3 infra packages, Layer 0 `core`, Layer 1 `ai-agents`/`ai-router`/`ai-local`, and 71 packages across 13 Domains), see [Soul-DevPortal-Docs/02-packages-architecture/main.md](../Soul-DevPortal-Docs/02-packages-architecture/main.md).
