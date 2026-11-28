@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ui-tokens — Design Tokens & Theming",
+  "title": "@workspace/ui-tokens \u2014 Design Tokens & Theming",
   "subtitle": "Tailwind 4 @theme token manager and CSS variable compiler.",
   "domain": "10. Design Systems & UI",
   "layer": "Layer 2",
@@ -25,7 +25,29 @@
     "Typed React 19 facade via @workspace/ui-tokens (toCssVarName, buildTokenMap, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_ui_tokens.py",
+    "python Preview/run_ui_tokens.py --demo",
     "import { getPackageMeta, toCssVarName, buildTokenMap } from '@workspace/ui-tokens';",
     "from ui_tokens.external import router, resolve_token_set, export_css_variables, merge_token_sets"
-  ]
+  ],
+  "script": "Preview/run_ui_tokens.py",
+  "runCommand": "python Preview/run_ui_tokens.py",
+  "demoCommand": "python Preview/run_ui_tokens.py --demo",
+  "jsonDemoCommand": "python Preview/run_ui_tokens.py --demo --json",
+  "sampleInputs": {
+    "name": "app",
+    "theme": "dark",
+    "tokens": {
+      "primary": {
+        "name": "primary",
+        "value": "#38bdf8",
+        "token_type": "color"
+      },
+      "accent": {
+        "name": "accent",
+        "value": "{primary}",
+        "token_type": "color"
+      }
+    }
+  }
 }

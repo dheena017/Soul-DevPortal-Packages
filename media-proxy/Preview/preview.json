@@ -26,7 +26,20 @@
     "FastAPI APIRouter at /api/media-proxy and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_media_proxy.py",
+    "python Preview/run_media_proxy.py --demo",
     "import { getPackageMeta, planProxyTranscode, buildFfmpegArgs } from '@workspace/media-proxy';",
     "from media_proxy.external import router, plan_proxy_transcode, build_ffmpeg_args, compute_scaled_dimensions"
-  ]
+  ],
+  "script": "Preview/run_media_proxy.py",
+  "runCommand": "python Preview/run_media_proxy.py",
+  "demoCommand": "python Preview/run_media_proxy.py --demo",
+  "jsonDemoCommand": "python Preview/run_media_proxy.py --demo --json",
+  "sampleInputs": {
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 10.0,
+    "fps": 24.0,
+    "has_audio": true
+  }
 }

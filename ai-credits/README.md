@@ -56,3 +56,14 @@ const summary = await credits.getSummary('user-1');
 ```python
 from ai_credits.external import router, CreditLedger, estimate_cost, estimate_gpu_cost, get_default_ledger
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_ai_credits.py` |
+| **Demo Run** | `python Preview/run_ai_credits.py --demo` |
+| **JSON Demo** | `python Preview/run_ai_credits.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

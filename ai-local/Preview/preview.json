@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-local — Local AI Inference",
+  "title": "@workspace/ai-local \u2014 Local AI Inference",
   "subtitle": "Open-weight model runner for local CUDA/MPS/ONNX GPUs and browser WebGPU/WASM.",
   "domain": "0. Core AI Orchestration",
   "layer": "Layer 1",
@@ -33,7 +33,18 @@
     "Typed React 19 client & browser WebGPU/WASM prober via @workspace/ai-local (AiLocalClient, probeBrowserRuntime)"
   ],
   "commands": [
+    "python Preview/run_ai_local.py",
+    "python Preview/run_ai_local.py --demo",
     "import { getPackageMeta, probeBrowserRuntime, createAiLocalClient } from '@workspace/ai-local';",
     "from ai_local.external import router, get_capabilities, probe_runtime_details, default_registry, default_runner"
-  ]
+  ],
+  "script": "Preview/run_ai_local.py",
+  "runCommand": "python Preview/run_ai_local.py",
+  "demoCommand": "python Preview/run_ai_local.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_local.py --demo --json",
+  "sampleInputs": {
+    "model_id": "demo-model_id",
+    "available_vram_mb": null,
+    "quantization": null
+  }
 }

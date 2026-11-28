@@ -73,3 +73,14 @@ import { getPackageMeta, lerpScalar } from '@workspace/motion-2d';
 ```python
 from motion_2d.external import router, interpolate_property, sample_timeline, validate_lottie_payload
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_motion_2d.py` |
+| **Demo Run** | `python Preview/run_motion_2d.py --demo` |
+| **JSON Demo** | `python Preview/run_motion_2d.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

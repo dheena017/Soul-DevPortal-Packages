@@ -23,7 +23,21 @@
     "Typed React 19 facade via @workspace/screen-recorder (getPackageMeta, estimateRecordingMb)"
   ],
   "commands": [
+    "python Preview/run_screen_recorder.py",
+    "python Preview/run_screen_recorder.py --demo",
     "import { getPackageMeta, estimateRecordingMb } from '@workspace/screen-recorder';",
     "from screen_recorder.external import router, recommend_mediarecorder_profile, build_webm_to_mp4_remux"
-  ]
+  ],
+  "script": "Preview/run_screen_recorder.py",
+  "runCommand": "python Preview/run_screen_recorder.py",
+  "demoCommand": "python Preview/run_screen_recorder.py --demo",
+  "jsonDemoCommand": "python Preview/run_screen_recorder.py --demo --json",
+  "sampleInputs": {
+    "input_webm": "sample-input_webm",
+    "output_mp4": "recording.mp4",
+    "video_codec": "libx264",
+    "audio_codec": "aac",
+    "faststart": true,
+    "target_fps": 30
+  }
 }

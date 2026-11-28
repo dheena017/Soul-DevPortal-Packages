@@ -26,7 +26,31 @@
     "Typed React 19 facade via @workspace/video-editor (getPackageMeta, formatTimecodeMs, getClipDurationSec)"
   ],
   "commands": [
+    "python Preview/run_video_editor.py",
+    "python Preview/run_video_editor.py --demo",
     "import { getPackageMeta, formatTimecodeMs, getClipDurationSec } from '@workspace/video-editor';",
     "from video_editor.external import router, parse_timecode, validate_edl, build_ffmpeg_trim_concat"
-  ]
+  ],
+  "script": "Preview/run_video_editor.py",
+  "runCommand": "python Preview/run_video_editor.py",
+  "demoCommand": "python Preview/run_video_editor.py --demo",
+  "jsonDemoCommand": "python Preview/run_video_editor.py --demo --json",
+  "sampleInputs": {
+    "tracks": [
+      {
+        "id": "v1",
+        "kind": "video"
+      }
+    ],
+    "clips": [
+      {
+        "id": "c1",
+        "source": "in.mp4",
+        "track_id": "v1",
+        "in_sec": 0.0,
+        "out_sec": 5.0,
+        "timeline_start_sec": 0.0
+      }
+    ]
+  }
 }

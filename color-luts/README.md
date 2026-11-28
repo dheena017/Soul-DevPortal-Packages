@@ -56,3 +56,14 @@ import { getPackageMeta, createNeutralGrade } from '@workspace/color-luts';
 ```python
 from color_luts.external import router, parse_cube_lut, build_color_grade_filter
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_color_luts.py` |
+| **Demo Run** | `python Preview/run_color_luts.py --demo` |
+| **JSON Demo** | `python Preview/run_color_luts.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

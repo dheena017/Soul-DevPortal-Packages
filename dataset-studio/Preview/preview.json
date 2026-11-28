@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/dataset-studio — Synthetic Dataset Studio",
+  "title": "@workspace/dataset-studio \u2014 Synthetic Dataset Studio",
   "subtitle": "Dataset curation grid with Faker/LLM generation & JSONL/Parquet export.",
   "domain": "13. Testing, Evals & Telemetry",
   "layer": "Layer 2",
@@ -29,7 +29,25 @@
     "Typed React 19 facade via @workspace/dataset-studio (validateSplitRatios, estimateTokenCount, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_dataset_studio.py",
+    "python Preview/run_dataset_studio.py --demo",
     "import { getPackageMeta, validateSplitRatios, estimateTokenCount } from '@workspace/dataset-studio';",
     "from dataset_studio.external import router, compute_dataset_stats, curate_and_split_dataset"
-  ]
+  ],
+  "script": "Preview/run_dataset_studio.py",
+  "runCommand": "python Preview/run_dataset_studio.py",
+  "demoCommand": "python Preview/run_dataset_studio.py --demo",
+  "jsonDemoCommand": "python Preview/run_dataset_studio.py --demo --json",
+  "sampleInputs": {
+    "records": [
+      {
+        "id": "demo-001",
+        "text": "A cinematic studio scene with soft volumetric lighting",
+        "label": "sample-label",
+        "metadata": {
+          "source": "demo"
+        }
+      }
+    ]
+  }
 }

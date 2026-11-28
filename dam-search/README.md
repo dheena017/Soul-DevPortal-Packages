@@ -50,3 +50,14 @@ import {
 
 - **Functions**: `getPackageMeta()`, `createDamSearchClient(baseUrl?)`
 - **Types**: `MediaType`, `MediaAssetRecord`, `HybridSearchRequest`, `ScoredAssetResult`, `SQLiteIndexStats`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_dam_search.py` |
+| **Demo Run** | `python Preview/run_dam_search.py --demo` |
+| **JSON Demo** | `python Preview/run_dam_search.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ui-studio — UI Component Studio",
+  "title": "@workspace/ui-studio \u2014 UI Component Studio",
   "subtitle": "Radix primitives, CVA, tailwind-merge, and live prop registry.",
   "domain": "10. Design Systems & UI",
   "layer": "Layer 2",
@@ -26,7 +26,29 @@
     "Typed React 19 facade via @workspace/ui-studio (snapValue, computeAspectRatio, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_ui_studio.py",
+    "python Preview/run_ui_studio.py --demo",
     "import { getPackageMeta, snapValue, computeAspectRatio } from '@workspace/ui-studio';",
     "from ui_studio.external import router, snap_elements_to_grid, detect_overlaps, align_elements"
-  ]
+  ],
+  "script": "Preview/run_ui_studio.py",
+  "runCommand": "python Preview/run_ui_studio.py",
+  "demoCommand": "python Preview/run_ui_studio.py --demo",
+  "jsonDemoCommand": "python Preview/run_ui_studio.py --demo --json",
+  "sampleInputs": {
+    "elements": [
+      {
+        "id": "demo-001",
+        "kind": "frame",
+        "x": 1.0,
+        "y": 1.0,
+        "width": 1.0,
+        "height": 1.0,
+        "z_index": 0,
+        "styles": {
+          "source": "demo"
+        }
+      }
+    ]
+  }
 }

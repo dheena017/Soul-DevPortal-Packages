@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ui-prototype — Interactive Prototyping",
+  "title": "@workspace/ui-prototype \u2014 Interactive Prototyping",
   "subtitle": "Motion, DnD-Kit, XState, and resizable panel prototyping.",
   "domain": "10. Design Systems & UI",
   "layer": "Layer 2",
@@ -28,7 +28,45 @@
     "Typed React 19 facade via @workspace/ui-prototype (countNodes, findNodeById, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_ui_prototype.py",
+    "python Preview/run_ui_prototype.py --demo",
     "import { getPackageMeta, countNodes, findNodeById } from '@workspace/ui-prototype';",
     "from ui_prototype.external import router, validate_prototype_flow, build_flow_graph"
-  ]
+  ],
+  "script": "Preview/run_ui_prototype.py",
+  "runCommand": "python Preview/run_ui_prototype.py",
+  "demoCommand": "python Preview/run_ui_prototype.py --demo",
+  "jsonDemoCommand": "python Preview/run_ui_prototype.py --demo --json",
+  "sampleInputs": {
+    "id": "demo-001",
+    "name": "sample-name",
+    "entry_screen_id": "demo-001",
+    "screens": [
+      {
+        "id": "demo-001",
+        "name": "sample-name",
+        "route": "sample-route",
+        "viewport_width": 1280,
+        "viewport_height": 800,
+        "root": {
+          "id": "demo-001",
+          "component_type": "sample-component_type",
+          "layout": "stack",
+          "props": {
+            "source": "demo"
+          },
+          "on_click_target": "node-2",
+          "children": []
+        }
+      }
+    ],
+    "transitions": [
+      {
+        "from_screen": "sample-from_screen",
+        "to_screen": "sample-to_screen",
+        "trigger_node_id": "demo-001",
+        "action": "push"
+      }
+    ]
+  }
 }

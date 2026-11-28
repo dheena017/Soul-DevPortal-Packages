@@ -38,3 +38,14 @@ import { getPackageMeta, isLicenseExpired, meetsHdcpRequirement } from '@workspa
 ```python
 from media_drm.external import router, issue_drm_license, verify_drm_license, encode_watermark
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_media_drm.py` |
+| **Demo Run** | `python Preview/run_media_drm.py --demo` |
+| **JSON Demo** | `python Preview/run_media_drm.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

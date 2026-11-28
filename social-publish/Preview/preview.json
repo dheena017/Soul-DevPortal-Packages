@@ -27,7 +27,24 @@
     "FastAPI APIRouter at /api/social-publish and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_social_publish.py",
+    "python Preview/run_social_publish.py --demo",
     "import { getPackageMeta, listPlatforms, planSocialPublish } from '@workspace/social-publish';",
     "from social_publish.external import router, list_platform_specs, plan_social_publish, format_caption"
-  ]
+  ],
+  "script": "Preview/run_social_publish.py",
+  "runCommand": "python Preview/run_social_publish.py",
+  "demoCommand": "python Preview/run_social_publish.py --demo",
+  "jsonDemoCommand": "python Preview/run_social_publish.py --demo --json",
+  "sampleInputs": {
+    "caption": "Studio demo clip",
+    "asset": {
+      "width": 1080,
+      "height": 1920,
+      "duration_sec": 30.0
+    },
+    "platforms": [
+      "youtube_shorts"
+    ]
+  }
 }

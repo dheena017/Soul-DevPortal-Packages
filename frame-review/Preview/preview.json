@@ -24,7 +24,18 @@
     "FastAPI APIRouter at /api/frame-review and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_frame_review.py",
+    "python Preview/run_frame_review.py --demo",
     "import { getPackageMeta, frameToTimecode, createFrameComment } from '@workspace/frame-review';",
     "from frame_review.external import router, FrameCommentStore, frame_to_timecode, timecode_to_frame"
-  ]
+  ],
+  "script": "Preview/run_frame_review.py",
+  "runCommand": "python Preview/run_frame_review.py",
+  "demoCommand": "python Preview/run_frame_review.py --demo",
+  "jsonDemoCommand": "python Preview/run_frame_review.py --demo --json",
+  "sampleInputs": {
+    "frame_index": 10,
+    "fps": 24.0,
+    "drop_frame": false
+  }
 }

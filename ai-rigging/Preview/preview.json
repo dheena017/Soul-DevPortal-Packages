@@ -33,7 +33,29 @@
     "FastAPI APIRouter mounted at /api/ai-rigging and typed React 19 facade via @workspace/ai-rigging"
   ],
   "commands": [
+    "python Preview/run_ai_rigging.py",
+    "python Preview/run_ai_rigging.py --demo",
     "import { getPackageMeta, listRiggingModels, validateRigSkeleton, retargetRigSkeleton, normalizeRigSkeleton, generateBlenderRigScript } from '@workspace/ai-rigging';",
     "from ai_rigging.external import router, list_rigging_models, get_humanoid_topology, validate_skeleton, retarget_skeleton, normalize_skeleton, generate_blender_rig_script"
-  ]
+  ],
+  "script": "Preview/run_ai_rigging.py",
+  "runCommand": "python Preview/run_ai_rigging.py",
+  "demoCommand": "python Preview/run_ai_rigging.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_rigging.py --demo --json",
+  "sampleInputs": {
+    "joints": [
+      {
+        "name": "sample-name",
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "parent": "sample-parent",
+        "confidence": 1.0
+      }
+    ],
+    "armature_name": "SoulCharacterRig",
+    "mesh_name": "sample-mesh_name",
+    "auto_weight_paint": true,
+    "coordinate_scale": 1.0
+  }
 }

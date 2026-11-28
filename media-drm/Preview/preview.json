@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/media-drm — Media DRM & Encryption",
+  "title": "@workspace/media-drm \u2014 Media DRM & Encryption",
   "subtitle": "WebCrypto + HLS AES-128 segment encryption and signed URLs.",
   "domain": "12. Security & Metering",
   "layer": "Layer 2",
@@ -25,7 +25,22 @@
     "Typed React 19 facade via @workspace/media-drm (isLicenseExpired, meetsHdcpRequirement, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_media_drm.py",
+    "python Preview/run_media_drm.py --demo",
     "import { getPackageMeta, isLicenseExpired, meetsHdcpRequirement } from '@workspace/media-drm';",
     "from media_drm.external import router, issue_drm_license, verify_drm_license, encode_watermark"
-  ]
+  ],
+  "script": "Preview/run_media_drm.py",
+  "runCommand": "python Preview/run_media_drm.py",
+  "demoCommand": "python Preview/run_media_drm.py --demo",
+  "jsonDemoCommand": "python Preview/run_media_drm.py --demo --json",
+  "sampleInputs": {
+    "user_id": "u9",
+    "device_id": "d1",
+    "hdcp_level": 2,
+    "policy": {
+      "asset_id": "asset-1",
+      "ttl_seconds": 120
+    }
+  }
 }

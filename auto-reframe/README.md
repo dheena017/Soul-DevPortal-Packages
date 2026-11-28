@@ -46,3 +46,14 @@ import { getPackageMeta, getCropBox, planAutoReframe } from '@workspace/auto-ref
 python tests/test_internal.py
 python tests/test_external.py
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_auto_reframe.py` |
+| **Demo Run** | `python Preview/run_auto_reframe.py --demo` |
+| **JSON Demo** | `python Preview/run_auto_reframe.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

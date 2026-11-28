@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-credits — AI Credits & Usage Metering",
+  "title": "@workspace/ai-credits \u2014 AI Credits & Usage Metering",
   "subtitle": "Token/GPU-second usage ledger, reservations, quotas, and metering dashboard in SQLite WAL.",
   "domain": "12. Security & Metering",
   "layer": "Layer 2",
@@ -27,7 +27,18 @@
     "FastAPI APIRouter at /api/ai-credits and typed React 19 client (createAiCreditsClient)"
   ],
   "commands": [
+    "python Preview/run_ai_credits.py",
+    "python Preview/run_ai_credits.py --demo",
     "import { createAiCreditsClient, formatCredits, hasSufficientCredits } from '@workspace/ai-credits';",
     "from ai_credits.external import router, CreditLedger, estimate_cost, estimate_gpu_cost, get_default_ledger"
-  ]
+  ],
+  "script": "Preview/run_ai_credits.py",
+  "runCommand": "python Preview/run_ai_credits.py",
+  "demoCommand": "python Preview/run_ai_credits.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_credits.py --demo --json",
+  "sampleInputs": {
+    "model_id": "demo-001",
+    "input_tokens": 10,
+    "output_tokens": 10
+  }
 }

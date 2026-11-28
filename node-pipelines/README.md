@@ -51,3 +51,14 @@ import { getPackageMeta, validatePipeline, buildExecutionPlan } from '@workspace
 ```python
 from node_pipelines.external import router, validate_and_sort_pipeline, build_execution_plan
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_node_pipelines.py` |
+| **Demo Run** | `python Preview/run_node_pipelines.py --demo` |
+| **JSON Demo** | `python Preview/run_node_pipelines.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

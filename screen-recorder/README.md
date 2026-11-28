@@ -56,3 +56,14 @@ import { getPackageMeta, estimateRecordingMb } from '@workspace/screen-recorder'
 ```python
 from screen_recorder.external import router, recommend_mediarecorder_profile, build_webm_to_mp4_remux
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_screen_recorder.py` |
+| **Demo Run** | `python Preview/run_screen_recorder.py --demo` |
+| **JSON Demo** | `python Preview/run_screen_recorder.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

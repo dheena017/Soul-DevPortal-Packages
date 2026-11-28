@@ -37,3 +37,14 @@ import { getPackageMeta, validateSplitRatios, estimateTokenCount } from '@worksp
 ```python
 from dataset_studio.external import router, compute_dataset_stats, curate_and_split_dataset
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_dataset_studio.py` |
+| **Demo Run** | `python Preview/run_dataset_studio.py --demo` |
+| **JSON Demo** | `python Preview/run_dataset_studio.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

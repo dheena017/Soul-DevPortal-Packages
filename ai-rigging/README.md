@@ -69,3 +69,14 @@ import {
 python tests/test_internal.py
 python tests/test_external.py
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_ai_rigging.py` |
+| **Demo Run** | `python Preview/run_ai_rigging.py --demo` |
+| **JSON Demo** | `python Preview/run_ai_rigging.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

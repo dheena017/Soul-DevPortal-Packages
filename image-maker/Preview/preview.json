@@ -38,7 +38,25 @@
     "Typed React 19 facade via @workspace/image-maker (getPackageMeta, alignToMultipleOf8)"
   ],
   "commands": [
+    "python Preview/run_image_maker.py",
+    "python Preview/run_image_maker.py --demo",
     "import { getPackageMeta, alignToMultipleOf8 } from '@workspace/image-maker';",
     "from image_maker.external import router, build_comfyui_workflow, render_canvas_svg"
-  ]
+  ],
+  "script": "Preview/run_image_maker.py",
+  "runCommand": "python Preview/run_image_maker.py",
+  "demoCommand": "python Preview/run_image_maker.py --demo",
+  "jsonDemoCommand": "python Preview/run_image_maker.py --demo --json",
+  "sampleInputs": {
+    "positive": "sample-positive",
+    "negative": "",
+    "width": 1024,
+    "height": 1024,
+    "steps": 20,
+    "cfg_scale": 3.5,
+    "seed": 42,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "model_preset": "flux1-dev"
+  }
 }

@@ -36,3 +36,14 @@ import { getPackageMeta, isCompatiblePortType, createDefaultShaderGraph } from '
 ```python
 from shader_graph.external import router, compile_shader_graph
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_shader_graph.py` |
+| **Demo Run** | `python Preview/run_shader_graph.py --demo` |
+| **JSON Demo** | `python Preview/run_shader_graph.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

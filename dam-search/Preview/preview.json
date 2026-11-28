@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/dam-search — DAM & AI Search (RAG)",
+  "title": "@workspace/dam-search \u2014 DAM & AI Search (RAG)",
   "subtitle": "Virtual asset grid with sqlite-vec, OpenCLIP, and sentence-transformers.",
   "domain": "5. Publishing, Live & Management",
   "layer": "Layer 2",
@@ -33,7 +33,23 @@
     "Typed React 19 client (createDamSearchClient) via @workspace/dam-search"
   ],
   "commands": [
+    "python Preview/run_dam_search.py",
+    "python Preview/run_dam_search.py --demo",
     "import { getPackageMeta, createDamSearchClient } from '@workspace/dam-search';",
     "from external import router, DEFAULT_INDEX, DamSQLiteIndex, cosine_similarity"
-  ]
+  ],
+  "script": "Preview/run_dam_search.py",
+  "runCommand": "python Preview/run_dam_search.py",
+  "demoCommand": "python Preview/run_dam_search.py --demo",
+  "jsonDemoCommand": "python Preview/run_dam_search.py --demo --json",
+  "sampleInputs": {
+    "a": [
+      0.5,
+      1.0
+    ],
+    "b": [
+      0.5,
+      1.0
+    ]
+  }
 }

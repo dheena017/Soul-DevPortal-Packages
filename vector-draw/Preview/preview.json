@@ -29,7 +29,22 @@
     "Typed React 19 facade via @workspace/vector-draw (getPackageMeta, formatViewBox)"
   ],
   "commands": [
+    "python Preview/run_vector_draw.py",
+    "python Preview/run_vector_draw.py --demo",
     "import { getPackageMeta, formatViewBox } from '@workspace/vector-draw';",
     "from vector_draw.external import router, build_cubic_bezier_path, build_svg_document, sanitize_svg"
-  ]
+  ],
+  "script": "Preview/run_vector_draw.py",
+  "runCommand": "python Preview/run_vector_draw.py",
+  "demoCommand": "python Preview/run_vector_draw.py --demo",
+  "jsonDemoCommand": "python Preview/run_vector_draw.py --demo --json",
+  "sampleInputs": {
+    "primitives": [
+      {
+        "kind": "rect",
+        "width": 100,
+        "height": 50
+      }
+    ]
+  }
 }

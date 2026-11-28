@@ -37,3 +37,14 @@ import { getPackageMeta, toCssVarName, buildTokenMap } from '@workspace/ui-token
 ```python
 from ui_tokens.external import router, resolve_token_set, export_css_variables, merge_token_sets
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_ui_tokens.py` |
+| **Demo Run** | `python Preview/run_ui_tokens.py --demo` |
+| **JSON Demo** | `python Preview/run_ui_tokens.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

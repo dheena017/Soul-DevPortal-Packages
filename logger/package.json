@@ -35,7 +35,10 @@
   ],
   "scripts": {
     "test": "python tests/test_internal.py && python tests/test_external.py && npm run typecheck",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "run": "python Preview/run_logger.py",
+    "demo": "python Preview/run_logger.py --demo",
+    "demo:json": "python Preview/run_logger.py --demo --json"
   },
   "keywords": [
     "workspace",

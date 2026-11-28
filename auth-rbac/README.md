@@ -58,3 +58,14 @@ app.include_router(router)
 def delete_item(user: TokenPayload = Depends(require_role("admin"))):
     return {"deleted_by": user.sub}
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_auth_rbac.py` |
+| **Demo Run** | `python Preview/run_auth_rbac.py --demo` |
+| **JSON Demo** | `python Preview/run_auth_rbac.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

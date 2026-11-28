@@ -29,7 +29,20 @@
     "Typed React 19 facade via @workspace/motion-2d (getPackageMeta, lerpScalar)"
   ],
   "commands": [
+    "python Preview/run_motion_2d.py",
+    "python Preview/run_motion_2d.py --demo",
     "import { getPackageMeta, lerpScalar } from '@workspace/motion-2d';",
     "from motion_2d.external import router, interpolate_property, sample_timeline, validate_lottie_payload"
-  ]
+  ],
+  "script": "Preview/run_motion_2d.py",
+  "runCommand": "python Preview/run_motion_2d.py",
+  "demoCommand": "python Preview/run_motion_2d.py --demo",
+  "jsonDemoCommand": "python Preview/run_motion_2d.py --demo --json",
+  "sampleInputs": {
+    "t": 1.0,
+    "p1x": 1.0,
+    "p1y": 1.0,
+    "p2x": 1.0,
+    "p2y": 1.0
+  }
 }

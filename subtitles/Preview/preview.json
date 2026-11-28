@@ -34,7 +34,16 @@
     "Typed React 19 facade via @workspace/subtitles (getPackageMeta, computeCueCps)"
   ],
   "commands": [
+    "python Preview/run_subtitles.py",
+    "python Preview/run_subtitles.py --demo",
     "import { getPackageMeta, computeCueCps } from '@workspace/subtitles';",
     "from subtitles.external import router, parse_srt, parse_vtt, check_readability, group_karaoke_words"
-  ]
+  ],
+  "script": "Preview/run_subtitles.py",
+  "runCommand": "python Preview/run_subtitles.py",
+  "demoCommand": "python Preview/run_subtitles.py --demo",
+  "jsonDemoCommand": "python Preview/run_subtitles.py --demo --json",
+  "sampleInputs": {
+    "content": "1\n00:00:00,500 --> 00:00:02,500\nTesting captions\n"
+  }
 }

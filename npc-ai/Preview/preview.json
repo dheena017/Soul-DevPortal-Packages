@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/npc-ai — NPC Dialogue & Behavior",
+  "title": "@workspace/npc-ai \u2014 NPC Dialogue & Behavior",
   "subtitle": "React Flow dialogue trees with LLM memory in SQLite WAL.",
   "domain": "11. Game Dev & Physics",
   "layer": "Layer 2",
@@ -28,7 +28,26 @@
     "Typed React 19 facade via @workspace/npc-ai (createConditionNode, isTerminalStatus, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_npc_ai.py",
+    "python Preview/run_npc_ai.py --demo",
     "import { getPackageMeta, createConditionNode, isTerminalStatus } from '@workspace/npc-ai';",
     "from npc_ai.external import router, tick_behavior_tree, select_utility_action"
-  ]
+  ],
+  "script": "Preview/run_npc_ai.py",
+  "runCommand": "python Preview/run_npc_ai.py",
+  "demoCommand": "python Preview/run_npc_ai.py --demo",
+  "jsonDemoCommand": "python Preview/run_npc_ai.py --demo --json",
+  "sampleInputs": {
+    "root": {
+      "id": "act",
+      "kind": "action",
+      "set_key": "alert",
+      "set_value": true
+    },
+    "blackboard": {
+      "values": {
+        "alert": false
+      }
+    }
+  }
 }

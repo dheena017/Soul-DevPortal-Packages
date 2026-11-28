@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/stem-splitter — Stem Separation",
+  "title": "@workspace/stem-splitter \u2014 Stem Separation",
   "subtitle": "Multi-track mute/solo player and Demucs/UVR stem isolation.",
   "domain": "3. Audio & Music",
   "layer": "Layer 2",
@@ -30,7 +30,22 @@
     "Typed React 19 client (createStemSplitterClient) and active-stem resolver via @workspace/stem-splitter"
   ],
   "commands": [
+    "python Preview/run_stem_splitter.py",
+    "python Preview/run_stem_splitter.py --demo",
     "import { getPackageMeta, resolveActiveStems, createStemSplitterClient } from '@workspace/stem-splitter';",
     "from external import router, list_model_capabilities, plan_separation, compile_stem_mixdown"
-  ]
+  ],
+  "script": "Preview/run_stem_splitter.py",
+  "runCommand": "python Preview/run_stem_splitter.py",
+  "demoCommand": "python Preview/run_stem_splitter.py --demo",
+  "jsonDemoCommand": "python Preview/run_stem_splitter.py --demo --json",
+  "sampleInputs": {
+    "input_path": "sample-input_path",
+    "duration_sec": 10.0,
+    "model": "htdemucs",
+    "stems": [],
+    "shifts": 1,
+    "overlap": 0.25,
+    "output_format": "wav"
+  }
 }

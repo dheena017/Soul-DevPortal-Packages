@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-avatars — AI Avatars & Lip-Sync",
+  "title": "@workspace/ai-avatars \u2014 AI Avatars & Lip-Sync",
   "subtitle": "3D/VRM talking avatars with MuseTalk, LatentSync, SadTalker, HeyGen & Synthesia.",
   "domain": "6. Generative AI & Avatars",
   "layer": "Layer 2",
@@ -37,7 +37,23 @@
     "Typed React 19 / Three.js facade & client via @workspace/ai-avatars (createAiAvatarsClient, sampleVisemeAtTime)"
   ],
   "commands": [
+    "python Preview/run_ai_avatars.py",
+    "python Preview/run_ai_avatars.py --demo",
     "import { createAiAvatarsClient, sampleVisemeAtTime } from '@workspace/ai-avatars';",
     "from external import router, list_avatar_models, recommend_avatar_model, plan_avatar_render, generate_vrm_expression_track"
-  ]
+  ],
+  "script": "Preview/run_ai_avatars.py",
+  "runCommand": "python Preview/run_ai_avatars.py",
+  "demoCommand": "python Preview/run_ai_avatars.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_avatars.py --demo --json",
+  "sampleInputs": {
+    "script_text": "A cinematic studio scene with soft volumetric lighting",
+    "model_id": "musetalk",
+    "voice_wpm": 150,
+    "fps": 25,
+    "emotion": "neutral",
+    "source_image_width": 1024,
+    "source_image_height": 1024,
+    "audio_duration_ms": 10
+  }
 }

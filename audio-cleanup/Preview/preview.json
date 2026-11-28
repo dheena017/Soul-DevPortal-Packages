@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/audio-cleanup — Audio Cleanup & Noise Reduction",
+  "title": "@workspace/audio-cleanup \u2014 Audio Cleanup & Noise Reduction",
   "subtitle": "RNNoise WASM suppression, DeepFilterNet vocal cleanup planning, DSP PCM processing, and SQLite WAL job log.",
   "domain": "3. Audio & Music",
   "layer": "Layer 2",
@@ -31,7 +31,20 @@
     "Typed React 19 client & WebAudio dBFS helpers via @workspace/audio-cleanup"
   ],
   "commands": [
+    "python Preview/run_audio_cleanup.py",
+    "python Preview/run_audio_cleanup.py --demo",
     "import { getPackageMeta, calculateSnrDb, computeRmsDbfs, createAudioCleanupClient } from '@workspace/audio-cleanup';",
     "from external import router, list_cleanup_profiles, estimate_noise_floor, build_cleanup_pipeline, process_pcm_samples"
-  ]
+  ],
+  "script": "Preview/run_audio_cleanup.py",
+  "runCommand": "python Preview/run_audio_cleanup.py",
+  "demoCommand": "python Preview/run_audio_cleanup.py --demo",
+  "jsonDemoCommand": "python Preview/run_audio_cleanup.py --demo --json",
+  "sampleInputs": {
+    "samples": [
+      0.5,
+      1.0
+    ],
+    "sample_rate_hz": 48000
+  }
 }

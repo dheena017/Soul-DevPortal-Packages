@@ -166,3 +166,14 @@ npm run test              # Runs the complete runner test suite
 * **Zero Personal Information**: Contains no developer names, personal emails, or usernames.
 * **Standard Python Modules**: All CLI tools use standard snake_case naming without hyphens.
 * **Non-Blocking Hotkeys**: Uses asynchronous threads and auto-disables in non-interactive CI/CD pipelines.
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_runner.py` |
+| **Demo Run** | `python Preview/run_runner.py --demo` |
+| **JSON Demo** | `python Preview/run_runner.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

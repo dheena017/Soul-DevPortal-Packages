@@ -35,7 +35,16 @@
     "Typed React 19 & Vite 8 facade via @workspace/core (getPackageMeta, ffmpegWasmViteConfig)"
   ],
   "commands": [
+    "python Preview/run_core.py",
+    "python Preview/run_core.py --demo",
     "import { getPackageMeta, ffmpegWasmViteConfig } from '@workspace/core';",
     "from core.external import router, get_capabilities, configure_sqlite_wal, has_ffmpeg"
-  ]
+  ],
+  "script": "Preview/run_core.py",
+  "runCommand": "python Preview/run_core.py",
+  "demoCommand": "python Preview/run_core.py --demo",
+  "jsonDemoCommand": "python Preview/run_core.py --demo --json",
+  "sampleInputs": {
+    "db_path": "demo-db_path"
+  }
 }

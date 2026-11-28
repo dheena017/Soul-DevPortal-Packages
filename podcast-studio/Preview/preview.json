@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/podcast-studio — Podcast & Voice Recording",
+  "title": "@workspace/podcast-studio \u2014 Podcast & Voice Recording",
   "subtitle": "Browser voice capture and LUFS loudness mastering.",
   "domain": "3. Audio & Music",
   "layer": "Layer 2",
@@ -24,7 +24,29 @@
     "Typed React 19 client (createPodcastStudioClient) via @workspace/podcast-studio"
   ],
   "commands": [
+    "python Preview/run_podcast_studio.py",
+    "python Preview/run_podcast_studio.py --demo",
     "import { getPackageMeta, createPodcastStudioClient } from '@workspace/podcast-studio';",
     "from external import router, list_loudness_presets, build_loudnorm_two_pass, export_chapters"
-  ]
+  ],
+  "script": "Preview/run_podcast_studio.py",
+  "runCommand": "python Preview/run_podcast_studio.py",
+  "demoCommand": "python Preview/run_podcast_studio.py --demo",
+  "jsonDemoCommand": "python Preview/run_podcast_studio.py --demo --json",
+  "sampleInputs": {
+    "input_path": "sample-input_path",
+    "output_path": "sample-output_path",
+    "preset": "podcast_standard",
+    "target_lufs": -14.0,
+    "target_tp_db": -1.0,
+    "target_lra": 11.0,
+    "sample_rate_hz": 44100,
+    "measured": {
+      "input_i": 1.0,
+      "input_tp": 1.0,
+      "input_lra": 1.0,
+      "input_thresh": 1.0,
+      "target_offset": 0.0
+    }
+  }
 }

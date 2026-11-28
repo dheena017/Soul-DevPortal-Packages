@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/viewer-3d — 3D Asset Viewing & Conversion",
+  "title": "@workspace/viewer-3d \u2014 3D Asset Viewing & Conversion",
   "subtitle": "GLTF/GLB viewer and Trimesh/Assimp/pygltflib mesh conversion.",
   "domain": "4. 3D & Spatial",
   "layer": "Layer 2",
@@ -28,7 +28,19 @@
     "Typed React 19 client (createViewer3dClient) via @workspace/viewer-3d"
   ],
   "commands": [
+    "python Preview/run_viewer_3d.py",
+    "python Preview/run_viewer_3d.py --demo",
     "import { getPackageMeta, createViewer3dClient } from '@workspace/viewer-3d';",
     "from external import router, list_format_capabilities, plan_format_conversion, plan_lod_chain"
-  ]
+  ],
+  "script": "Preview/run_viewer_3d.py",
+  "runCommand": "python Preview/run_viewer_3d.py",
+  "demoCommand": "python Preview/run_viewer_3d.py --demo",
+  "jsonDemoCommand": "python Preview/run_viewer_3d.py --demo --json",
+  "sampleInputs": {
+    "source_format": "glb",
+    "target_format": "glb",
+    "draco_compress": true,
+    "embed_textures": true
+  }
 }

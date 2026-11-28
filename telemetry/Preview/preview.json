@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/telemetry — Studio Telemetry & Health",
+  "title": "@workspace/telemetry \u2014 Studio Telemetry & Health",
   "subtitle": "Web Vitals, ErrorBoundary, psutil CPU/GPU VRAM & SSE health.",
   "domain": "13. Testing, Evals & Telemetry",
   "layer": "Layer 2",
@@ -23,7 +23,25 @@
     "Typed React 19 facade via @workspace/telemetry (computeSpanDurationMs, isErrorSpan, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_telemetry.py",
+    "python Preview/run_telemetry.py --demo",
     "import { getPackageMeta, computeSpanDurationMs, isErrorSpan } from '@workspace/telemetry';",
     "from telemetry.external import router, summarize_metrics, summarize_traces"
-  ]
+  ],
+  "script": "Preview/run_telemetry.py",
+  "runCommand": "python Preview/run_telemetry.py",
+  "demoCommand": "python Preview/run_telemetry.py --demo",
+  "jsonDemoCommand": "python Preview/run_telemetry.py --demo --json",
+  "sampleInputs": {
+    "samples": [
+      {
+        "name": "sample-name",
+        "value": 1.0,
+        "timestamp_ms": 0,
+        "tags": {
+          "source": "demo"
+        }
+      }
+    ]
+  }
 }

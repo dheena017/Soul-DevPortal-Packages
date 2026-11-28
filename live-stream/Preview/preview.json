@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/live-stream — Live Streaming & WebRTC",
+  "title": "@workspace/live-stream \u2014 Live Streaming & WebRTC",
   "subtitle": "LiveKit WebRTC rooms, HLS/DASH playback, and RTMP/HLS push.",
   "domain": "5. Publishing, Live & Management",
   "layer": "Layer 2",
@@ -27,7 +27,21 @@
     "Typed React 19 client (createLiveStreamClient) via @workspace/live-stream"
   ],
   "commands": [
+    "python Preview/run_live_stream.py",
+    "python Preview/run_live_stream.py --demo",
     "import { getPackageMeta, createLiveStreamClient } from '@workspace/live-stream';",
     "from external import router, mint_livekit_grant_claims, build_abr_hls_ladder"
-  ]
+  ],
+  "script": "Preview/run_live_stream.py",
+  "runCommand": "python Preview/run_live_stream.py",
+  "demoCommand": "python Preview/run_live_stream.py --demo",
+  "jsonDemoCommand": "python Preview/run_live_stream.py --demo --json",
+  "sampleInputs": {
+    "input_source": "rtmp://localhost:1935/live/stream",
+    "output_dir": "./hls_out",
+    "segment_duration_sec": 4,
+    "include_1080p": true,
+    "include_720p": true,
+    "include_480p": true
+  }
 }

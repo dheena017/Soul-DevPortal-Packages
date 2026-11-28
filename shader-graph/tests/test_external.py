@@ -35,6 +35,22 @@ def test_facade_and_routes() -> None:
     assert "fragColor = vec4(" in resp.json()["glsl_fragment"]
 
 
+def test_preview_runner() -> None:
+    """Verify Preview/run_shader_graph.py demo and health modes."""
+    import importlib.util
+
+    runner_path = Path(__file__).resolve().parent.parent / "Preview" / "run_shader_graph.py"
+    assert runner_path.is_file(), f"Missing Preview runner: {runner_path}"
+    spec = importlib.util.spec_from_file_location("preview_runner_shader_graph", runner_path)
+    assert spec is not None and spec.loader is not None
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    assert mod.main(["--demo", "--json"]) == 0
+    assert mod.main(["--health", "--json"]) == 0
+    assert mod.main(["--demo"]) == 0
+
+
 if __name__ == "__main__":
+    test_preview_runner()
     test_facade_and_routes()
     print("OK external: shader-graph")

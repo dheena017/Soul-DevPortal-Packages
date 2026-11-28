@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/audio-editor — Audio Editing",
+  "title": "@workspace/audio-editor \u2014 Audio Editing",
   "subtitle": "Waveform editing, Pedalboard DSP effects, and SoundFile I/O.",
   "domain": "3. Audio & Music",
   "layer": "Layer 2",
@@ -30,7 +30,17 @@
     "Typed React 19 client (createAudioEditorClient) and timecode formatting via @workspace/audio-editor"
   ],
   "commands": [
+    "python Preview/run_audio_editor.py",
+    "python Preview/run_audio_editor.py --demo",
     "import { getPackageMeta, formatTimecode, createAudioEditorClient } from '@workspace/audio-editor';",
     "from external import router, EFFECT_PRESETS, compile_dsp_chain, plan_edit_graph, validate_regions, compute_waveform_peaks, detect_silence_regions"
-  ]
+  ],
+  "script": "Preview/run_audio_editor.py",
+  "runCommand": "python Preview/run_audio_editor.py",
+  "demoCommand": "python Preview/run_audio_editor.py --demo",
+  "jsonDemoCommand": "python Preview/run_audio_editor.py --demo --json",
+  "sampleInputs": {
+    "source_duration_sec": 5.0,
+    "dsp_chain": []
+  }
 }

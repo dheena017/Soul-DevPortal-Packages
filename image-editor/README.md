@@ -56,3 +56,14 @@ import { getPackageMeta, computeFitDimensions } from '@workspace/image-editor';
 ```python
 from image_editor.external import router, plan_image_transforms
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_image_editor.py` |
+| **Demo Run** | `python Preview/run_image_editor.py --demo` |
+| **JSON Demo** | `python Preview/run_image_editor.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

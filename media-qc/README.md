@@ -36,3 +36,14 @@ import { getPackageMeta, isBroadcastLoudnessOk, getResolutionLabel } from '@work
 ```python
 from media_qc.external import router, inspect_media_qc
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_media_qc.py` |
+| **Demo Run** | `python Preview/run_media_qc.py --demo` |
+| **JSON Demo** | `python Preview/run_media_qc.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

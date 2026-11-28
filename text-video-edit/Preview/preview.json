@@ -28,7 +28,22 @@
     "Typed React 19 facade via @workspace/text-video-edit"
   ],
   "commands": [
+    "python Preview/run_text_video_edit.py",
+    "python Preview/run_text_video_edit.py --demo",
     "import { getPackageMeta, diffTranscriptToEDL } from '@workspace/text-video-edit';",
     "from text_video_edit.external import router, diff_transcript_to_edl, build_ffmpeg_select_expr"
-  ]
+  ],
+  "script": "Preview/run_text_video_edit.py",
+  "runCommand": "python Preview/run_text_video_edit.py",
+  "demoCommand": "python Preview/run_text_video_edit.py --demo",
+  "jsonDemoCommand": "python Preview/run_text_video_edit.py --demo --json",
+  "sampleInputs": {
+    "kept_ranges": [
+      {
+        "start_sec": 1.0,
+        "end_sec": 1.0,
+        "duration_sec": 10.0
+      }
+    ]
+  }
 }

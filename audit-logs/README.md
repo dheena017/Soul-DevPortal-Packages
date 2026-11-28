@@ -38,3 +38,14 @@ import { getPackageMeta, maskSensitiveText, formatAuditSummary } from '@workspac
 ```python
 from audit_logs.external import router, AuditLogger, get_default_logger, mask_pii_dict
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_audit_logs.py` |
+| **Demo Run** | `python Preview/run_audit_logs.py --demo` |
+| **JSON Demo** | `python Preview/run_audit_logs.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

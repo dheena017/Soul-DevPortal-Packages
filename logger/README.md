@@ -347,3 +347,14 @@ python -c "import workspace_logger; print(workspace_logger.__version__)"
 ## License
 
 MIT
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_logger.py` |
+| **Demo Run** | `python Preview/run_logger.py --demo` |
+| **JSON Demo** | `python Preview/run_logger.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

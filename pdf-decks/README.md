@@ -50,3 +50,14 @@ import {
 
 - **Functions**: `getPackageMeta()`, `createPdfDecksClient(baseUrl?)`
 - **Types**: `PageSize`, `SlideLayout`, `SlideSpec`, `DeckRequest`, `HTMLCompileResult`, `DeckRenderPlan`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_pdf_decks.py` |
+| **Demo Run** | `python Preview/run_pdf_decks.py --demo` |
+| **JSON Demo** | `python Preview/run_pdf_decks.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

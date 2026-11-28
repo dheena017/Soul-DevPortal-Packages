@@ -30,7 +30,30 @@
     "FastAPI APIRouter at /api/data-charts and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_data_charts.py",
+    "python Preview/run_data_charts.py --demo",
     "import { getPackageMeta, buildChartPlan, computeSeriesStats } from '@workspace/data-charts';",
     "from data_charts.external import router, build_chart_plan, compute_nice_ticks, compute_series_stats"
-  ]
+  ],
+  "script": "Preview/run_data_charts.py",
+  "runCommand": "python Preview/run_data_charts.py",
+  "demoCommand": "python Preview/run_data_charts.py --demo",
+  "jsonDemoCommand": "python Preview/run_data_charts.py --demo --json",
+  "sampleInputs": {
+    "title": "sample-title",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "sample-name",
+        "points": [
+          {
+            "label": "sample-label",
+            "value": 1.0,
+            "x": 1.0
+          }
+        ]
+      }
+    ],
+    "max_ticks": 6
+  }
 }

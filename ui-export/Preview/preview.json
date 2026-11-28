@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ui-export — Design-to-Code Export",
+  "title": "@workspace/ui-export \u2014 Design-to-Code Export",
   "subtitle": "Design JSON to React 19 + Tailwind 4 JSX code generator.",
   "domain": "10. Design Systems & UI",
   "layer": "Layer 2",
@@ -25,7 +25,30 @@
     "Typed React 19 facade via @workspace/ui-export (sanitizeComponentName, getExtensionForTarget, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_ui_export.py",
+    "python Preview/run_ui_export.py --demo",
     "import { getPackageMeta, sanitizeComponentName, getExtensionForTarget } from '@workspace/ui-export';",
     "from ui_export.external import router, generate_ui_code, sanitize_component_name"
-  ]
+  ],
+  "script": "Preview/run_ui_export.py",
+  "runCommand": "python Preview/run_ui_export.py",
+  "demoCommand": "python Preview/run_ui_export.py --demo",
+  "jsonDemoCommand": "python Preview/run_ui_export.py --demo --json",
+  "sampleInputs": {
+    "component_name": "GeneratedView",
+    "target": "react-tsx",
+    "root": {
+      "tag": "div",
+      "id": "demo-001",
+      "class_names": [
+        "sample-item"
+      ],
+      "text": "A cinematic studio scene with soft volumetric lighting",
+      "props": {
+        "source": "demo"
+      },
+      "children": []
+    },
+    "include_styles": true
+  }
 }

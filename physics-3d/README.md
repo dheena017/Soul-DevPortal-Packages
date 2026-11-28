@@ -37,3 +37,14 @@ import { getPackageMeta, vec3Length, vec3Normalize } from '@workspace/physics-3d
 ```python
 from physics_3d.external import router, simulate_3d_step, raycast_spheres
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_physics_3d.py` |
+| **Demo Run** | `python Preview/run_physics_3d.py --demo` |
+| **JSON Demo** | `python Preview/run_physics_3d.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

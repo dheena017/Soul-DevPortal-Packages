@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/scene-3d — 3D Scene Creating & Modeling",
+  "title": "@workspace/scene-3d \u2014 3D Scene Creating & Modeling",
   "subtitle": "React Three Fiber scenes, Blender Python, Trimesh, and CadQuery.",
   "domain": "4. 3D & Spatial",
   "layer": "Layer 2",
@@ -29,7 +29,20 @@
     "Typed React 19 client (createScene3dClient) via @workspace/scene-3d"
   ],
   "commands": [
+    "python Preview/run_scene_3d.py",
+    "python Preview/run_scene_3d.py --demo",
     "import { getPackageMeta, createScene3dClient } from '@workspace/scene-3d';",
     "from external import router, euler_to_quaternion, compose_trs_matrix, compute_world_bounds"
-  ]
+  ],
+  "script": "Preview/run_scene_3d.py",
+  "runCommand": "python Preview/run_scene_3d.py",
+  "demoCommand": "python Preview/run_scene_3d.py --demo",
+  "jsonDemoCommand": "python Preview/run_scene_3d.py --demo --json",
+  "sampleInputs": {
+    "euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    }
+  }
 }

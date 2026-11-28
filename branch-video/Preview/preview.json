@@ -25,7 +25,35 @@
     "FastAPI APIRouter at /api/branch-video and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_branch_video.py",
+    "python Preview/run_branch_video.py --demo",
     "import { getPackageMeta, validateBranchGraph, advancePlayback } from '@workspace/branch-video';",
     "from branch_video.external import router, validate_branch_graph, advance_playback, find_paths_to_endings"
-  ]
+  ],
+  "script": "Preview/run_branch_video.py",
+  "runCommand": "python Preview/run_branch_video.py",
+  "demoCommand": "python Preview/run_branch_video.py --demo",
+  "jsonDemoCommand": "python Preview/run_branch_video.py --demo --json",
+  "sampleInputs": {
+    "graph_id": "demo-001",
+    "start_node_id": "demo-001",
+    "nodes": [
+      {
+        "node_id": "demo-001",
+        "title": "sample-title",
+        "video_uri": "https://example.com/asset.mp4",
+        "duration_sec": 10.0,
+        "is_terminal": false,
+        "choices": [
+          {
+            "choice_id": "demo-001",
+            "label": "sample-label",
+            "target_node_id": "node-2",
+            "required_flag": "sample-required_flag",
+            "set_flag": "sample-set_flag"
+          }
+        ]
+      }
+    ]
+  }
 }

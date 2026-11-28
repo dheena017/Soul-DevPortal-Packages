@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-inpaint — AI Motion Brush & Inpainting",
+  "title": "@workspace/ai-inpaint \u2014 AI Motion Brush & Inpainting",
   "subtitle": "Konva mask/motion brush with SAM2, ProPainter, Kling 4.0 & MiniMax H3.",
   "domain": "6. Generative AI & Avatars",
   "layer": "Layer 2",
@@ -36,7 +36,43 @@
     "Typed React 19 / Konva facade via @workspace/ai-inpaint (createAiInpaintClient, konvaPointsToMaskPoints, computePolygonArea)"
   ],
   "commands": [
+    "python Preview/run_ai_inpaint.py",
+    "python Preview/run_ai_inpaint.py --demo",
     "import { createAiInpaintClient, konvaPointsToMaskPoints } from '@workspace/ai-inpaint';",
     "from external import router, list_inpaint_models, recommend_inpaint_model, stroke_to_mask_region, render_mask_svg, plan_inpaint_job"
-  ]
+  ],
+  "script": "Preview/run_ai_inpaint.py",
+  "runCommand": "python Preview/run_ai_inpaint.py",
+  "demoCommand": "python Preview/run_ai_inpaint.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_inpaint.py --demo --json",
+  "sampleInputs": {
+    "model_id": "propainter",
+    "frame_width": 1920,
+    "frame_height": 1080,
+    "total_frames": 10,
+    "fps": 24,
+    "regions": [
+      {
+        "id": "demo-001",
+        "shape": "bbox",
+        "bbox": {
+          "x": 10,
+          "y": 10,
+          "width": 1920,
+          "height": 1080
+        },
+        "points": [
+          {
+            "x": 10,
+            "y": 10
+          }
+        ],
+        "feather_px": 4,
+        "start_frame": 0,
+        "end_frame": 10
+      }
+    ],
+    "temporal_window": 10,
+    "temporal_overlap": 8
+  }
 }

@@ -54,3 +54,14 @@ import { getPackageMeta, listPlatforms, planSocialPublish } from '@workspace/soc
 ```python
 from social_publish.external import router, list_platform_specs, plan_social_publish, format_caption
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_social_publish.py` |
+| **Demo Run** | `python Preview/run_social_publish.py --demo` |
+| **JSON Demo** | `python Preview/run_social_publish.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

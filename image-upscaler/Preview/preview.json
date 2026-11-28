@@ -32,7 +32,23 @@
     "Typed React 19 facade via @workspace/image-upscaler (getPackageMeta, computeTileCount)"
   ],
   "commands": [
+    "python Preview/run_image_upscaler.py",
+    "python Preview/run_image_upscaler.py --demo",
     "import { getPackageMeta, computeTileCount } from '@workspace/image-upscaler';",
     "from image_upscaler.external import router, UPSCALE_MODELS, plan_tiled_upscale"
-  ]
+  ],
+  "script": "Preview/run_image_upscaler.py",
+  "runCommand": "python Preview/run_image_upscaler.py",
+  "demoCommand": "python Preview/run_image_upscaler.py --demo",
+  "jsonDemoCommand": "python Preview/run_image_upscaler.py --demo --json",
+  "sampleInputs": {
+    "source_width": 1920,
+    "source_height": 1080,
+    "scale": 2,
+    "model": "realesrgan-x4plus",
+    "tile_size": 512,
+    "tile_pad": 16,
+    "face_restore": false,
+    "denoise_strength": 0.25
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-video — Text & Image-to-Video",
+  "title": "@workspace/ai-video \u2014 Text & Image-to-Video",
   "subtitle": "Local (LTX-2.5, Wan 2.2, HunyuanVideo, CogVideoX) & Cloud (Veo 3.1, Seedance, Kling, Runway).",
   "domain": "6. Generative AI & Avatars",
   "layer": "Layer 2",
@@ -43,7 +43,21 @@
     "Typed React 19 facade via @workspace/ai-video (createAiVideoClient, snapDimension)"
   ],
   "commands": [
+    "python Preview/run_ai_video.py",
+    "python Preview/run_ai_video.py --demo",
     "import { createAiVideoClient, snapDimension } from '@workspace/ai-video';",
     "from external import router, list_models, get_model, recommend_video_model, snap_resolution, validate_generation_request"
-  ]
+  ],
+  "script": "Preview/run_ai_video.py",
+  "runCommand": "python Preview/run_ai_video.py",
+  "demoCommand": "python Preview/run_ai_video.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_video.py --demo --json",
+  "sampleInputs": {
+    "model_id": "ltx-2.5",
+    "prompt": "A neon cyberpunk street",
+    "width": 1280,
+    "height": 720,
+    "duration_sec": 5.0,
+    "fps": 24
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-router — Multi-Model AI Router",
+  "title": "@workspace/ai-router \u2014 Multi-Model AI Router",
   "subtitle": "Unified routing between Cloud APIs (LiteLLM, fal.ai, Replicate) and local GPUs with circuit breakers and fallback chains.",
   "domain": "0. Core AI Orchestration",
   "layer": "Layer 1",
@@ -32,7 +32,19 @@
     "Typed React 19 + TanStack Query client via @workspace/ai-router"
   ],
   "commands": [
+    "python Preview/run_ai_router.py",
+    "python Preview/run_ai_router.py --demo",
     "import { planAIRoute, getRouterMetrics } from '@workspace/ai-router';",
     "from ai_router.external import router, plan_route, RouteHealthTracker, check_provider_keys"
-  ]
+  ],
+  "script": "Preview/run_ai_router.py",
+  "runCommand": "python Preview/run_ai_router.py",
+  "demoCommand": "python Preview/run_ai_router.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_router.py --demo --json",
+  "sampleInputs": {
+    "modality": "llm",
+    "strategy": "cost_optimized",
+    "max_vram_gb": 0.0,
+    "allow_cloud": true
+  }
 }

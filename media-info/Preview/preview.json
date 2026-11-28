@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/media-info — Media Metadata & Inspection",
+  "title": "@workspace/media-info \u2014 Media Metadata & Inspection",
   "subtitle": "MediaInfo.js, EXIF, FFprobe, and pymediainfo inspection.",
   "domain": "5. Publishing, Live & Management",
   "layer": "Layer 2",
@@ -27,7 +27,17 @@
     "Typed React 19 client (createMediaInfoClient) via @workspace/media-info"
   ],
   "commands": [
+    "python Preview/run_media_info.py",
+    "python Preview/run_media_info.py --demo",
     "import { getPackageMeta, createMediaInfoClient } from '@workspace/media-info';",
     "from external import router, parse_ffprobe_json, compute_aspect_ratio"
-  ]
+  ],
+  "script": "Preview/run_media_info.py",
+  "runCommand": "python Preview/run_media_info.py",
+  "demoCommand": "python Preview/run_media_info.py --demo",
+  "jsonDemoCommand": "python Preview/run_media_info.py --demo --json",
+  "sampleInputs": {
+    "width": 10,
+    "height": 10
+  }
 }

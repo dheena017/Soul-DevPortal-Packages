@@ -24,7 +24,25 @@
     "FastAPI APIRouter at /api/c2pa-sign and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_c2pa_sign.py",
+    "python Preview/run_c2pa_sign.py --demo",
     "import { getPackageMeta, buildC2PAManifest, verifyC2PAManifest } from '@workspace/c2pa-sign';",
     "from c2pa_sign.external import router, build_c2pa_manifest, verify_c2pa_manifest, compute_sha256_bytes"
-  ]
+  ],
+  "script": "Preview/run_c2pa_sign.py",
+  "runCommand": "python Preview/run_c2pa_sign.py",
+  "demoCommand": "python Preview/run_c2pa_sign.py --demo",
+  "jsonDemoCommand": "python Preview/run_c2pa_sign.py --demo --json",
+  "sampleInputs": {
+    "title": "sample-title",
+    "format": "video/mp4",
+    "claim_generator": "Soul-DevPortal/1.0",
+    "asset_sha256": "sample-asset_sha256",
+    "payload_utf8": "sample-payload_utf8",
+    "actions": [
+      "sample-item"
+    ],
+    "author": "sample-author",
+    "signing_secret": "local-dev-c2pa-secret"
+  }
 }

@@ -33,7 +33,35 @@
     "FastAPI APIRouter at /api/splats-3d and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_splats_3d.py",
+    "python Preview/run_splats_3d.py --demo",
     "import { getPackageMeta, parsePlyHeader, analyzeSplatCloud, generateCameraOrbit } from '@workspace/splats-3d';",
     "from splats_3d.external import router, parse_ply_header, analyze_splat_cloud, generate_orbit_path"
-  ]
+  ],
+  "script": "Preview/run_splats_3d.py",
+  "runCommand": "python Preview/run_splats_3d.py",
+  "demoCommand": "python Preview/run_splats_3d.py --demo",
+  "jsonDemoCommand": "python Preview/run_splats_3d.py --demo --json",
+  "sampleInputs": {
+    "splats": [
+      {
+        "position": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "opacity": 1.0,
+        "color_dc": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      }
+    ]
+  }
 }

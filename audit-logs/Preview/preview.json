@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/audit-logs — Audit & Compliance Logs",
+  "title": "@workspace/audit-logs \u2014 Audit & Compliance Logs",
   "subtitle": "Immutable SQLite WAL audit log viewer with PII masking.",
   "domain": "12. Security & Metering",
   "layer": "Layer 2",
@@ -25,7 +25,13 @@
     "Typed React 19 facade via @workspace/audit-logs (maskSensitiveText, formatAuditSummary, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_audit_logs.py",
+    "python Preview/run_audit_logs.py --demo",
     "import { getPackageMeta, maskSensitiveText, formatAuditSummary } from '@workspace/audit-logs';",
     "from audit_logs.external import router, AuditLogger, get_default_logger, mask_pii_dict"
-  ]
+  ],
+  "script": "Preview/run_audit_logs.py",
+  "runCommand": "python Preview/run_audit_logs.py",
+  "demoCommand": "python Preview/run_audit_logs.py --demo",
+  "jsonDemoCommand": "python Preview/run_audit_logs.py --demo --json"
 }

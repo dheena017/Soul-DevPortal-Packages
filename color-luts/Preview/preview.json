@@ -25,7 +25,21 @@
     "Typed React 19 facade via @workspace/color-luts (getPackageMeta, createNeutralGrade)"
   ],
   "commands": [
+    "python Preview/run_color_luts.py",
+    "python Preview/run_color_luts.py --demo",
     "import { getPackageMeta, createNeutralGrade } from '@workspace/color-luts';",
     "from color_luts.external import router, parse_cube_lut, build_color_grade_filter"
-  ]
+  ],
+  "script": "Preview/run_color_luts.py",
+  "runCommand": "python Preview/run_color_luts.py",
+  "demoCommand": "python Preview/run_color_luts.py --demo",
+  "jsonDemoCommand": "python Preview/run_color_luts.py --demo --json",
+  "sampleInputs": {
+    "exposure": 0.0,
+    "contrast": 1.0,
+    "saturation": 1.0,
+    "gamma": 1.0,
+    "lut_path": "sample-lut_path",
+    "tone_map": "none"
+  }
 }

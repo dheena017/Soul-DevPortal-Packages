@@ -38,3 +38,14 @@ import { getPackageMeta, snapValue, computeAspectRatio } from '@workspace/ui-stu
 ```python
 from ui_studio.external import router, snap_elements_to_grid, detect_overlaps, align_elements
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_ui_studio.py` |
+| **Demo Run** | `python Preview/run_ui_studio.py --demo` |
+| **JSON Demo** | `python Preview/run_ui_studio.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/a11y-audit — A11y & Contrast Auditing",
+  "title": "@workspace/a11y-audit \u2014 A11y & Contrast Auditing",
   "subtitle": "WCAG 2.1 contrast, color auto-fix, palette matrix, and DOM/HTML accessibility auditing.",
   "domain": "10. Design Systems & UI",
   "layer": "Layer 2",
@@ -27,7 +27,17 @@
     "Typed React/TS facade & HTTP client via @workspace/a11y-audit (evaluateContrast, suggestAccessibleColor, createA11yAuditClient)"
   ],
   "commands": [
+    "python Preview/run_a11y_audit.py",
+    "python Preview/run_a11y_audit.py --demo",
     "import { evaluateContrast, suggestAccessibleColor, createA11yAuditClient } from '@workspace/a11y-audit';",
     "from external import router, evaluate_contrast, suggest_accessible_color, evaluate_contrast_matrix, audit_dom_nodes, audit_html"
-  ]
+  ],
+  "script": "Preview/run_a11y_audit.py",
+  "runCommand": "python Preview/run_a11y_audit.py",
+  "demoCommand": "python Preview/run_a11y_audit.py --demo",
+  "jsonDemoCommand": "python Preview/run_a11y_audit.py --demo --json",
+  "sampleInputs": {
+    "foreground": "#111827",
+    "background": "#f8fafc"
+  }
 }

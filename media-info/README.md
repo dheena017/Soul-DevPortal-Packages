@@ -46,3 +46,14 @@ import {
 
 - **Functions**: `getPackageMeta()`, `createMediaInfoClient(baseUrl?)`
 - **Types**: `FFprobePayload`, `VideoStreamSummary`, `AudioStreamSummary`, `MediaInfoReport`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_media_info.py` |
+| **Demo Run** | `python Preview/run_media_info.py --demo` |
+| **JSON Demo** | `python Preview/run_media_info.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

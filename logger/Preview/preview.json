@@ -1,8 +1,19 @@
 {
-  "title": "@workspace/logger — Live Runtime Preview",
+  "title": "@workspace/logger \u2014 Live Runtime Preview",
   "subtitle": "5-column ANSI server logs, secret masking, browser console bridge, and Unicode startup banners",
   "runtime": "Python + TypeScript",
-  "usedIn": ["apexmind-ai", "sonikoma", "outpass-system", "free-api-hub", "spatial-dimensions", "college-management-system", "globalpulse-ai", "postcraft-ai", "home-management", "devportal"],
+  "usedIn": [
+    "apexmind-ai",
+    "sonikoma",
+    "outpass-system",
+    "free-api-hub",
+    "spatial-dimensions",
+    "college-management-system",
+    "globalpulse-ai",
+    "postcraft-ai",
+    "home-management",
+    "devportal"
+  ],
   "features": [
     "5-column deterministic terminal formatting ([TIME] [SERVICE] [LEVEL] [TAG] MESSAGE)",
     "Automatic PII & secret masking (api_key, password, bearer, jwt)",
@@ -10,7 +21,20 @@
     "Browser consoleLogger with styled tags and JSON payload inspection"
   ],
   "commands": [
+    "python Preview/run_logger.py",
+    "python Preview/run_logger.py --demo",
     "from workspace_logger import setup_colored_logging, RequestLoggingMiddleware, print_backend_banner",
     "import { consoleLogger } from '@workspace/logger';"
-  ]
+  ],
+  "script": "Preview/run_logger.py",
+  "runCommand": "python Preview/run_logger.py",
+  "demoCommand": "python Preview/run_logger.py --demo",
+  "jsonDemoCommand": "python Preview/run_logger.py --demo --json",
+  "sampleInputs": {
+    "args": "demo-args",
+    "border_color": "\u001b[96m",
+    "width": null,
+    "title": null,
+    "kwargs": "demo-kwargs"
+  }
 }

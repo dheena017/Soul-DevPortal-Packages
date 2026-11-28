@@ -26,7 +26,23 @@
     "Typed React 19 facade via @workspace/vfx-engine (getPackageMeta, rgbToHex)"
   ],
   "commands": [
+    "python Preview/run_vfx_engine.py",
+    "python Preview/run_vfx_engine.py --demo",
     "import { getPackageMeta, rgbToHex } from '@workspace/vfx-engine';",
     "from vfx_engine.external import router, build_chromakey_spec, validate_mask_polygon, smooth_track_points"
-  ]
+  ],
+  "script": "Preview/run_vfx_engine.py",
+  "runCommand": "python Preview/run_vfx_engine.py",
+  "demoCommand": "python Preview/run_vfx_engine.py --demo",
+  "jsonDemoCommand": "python Preview/run_vfx_engine.py --demo --json",
+  "sampleInputs": {
+    "key_color": {
+      "r": 0,
+      "g": 255,
+      "b": 0
+    },
+    "similarity": 0.15,
+    "smoothness": 0.08,
+    "spill_reduction": 0.35
+  }
 }

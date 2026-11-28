@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/batch-render — Template & Batch Rendering",
+  "title": "@workspace/batch-render \u2014 Template & Batch Rendering",
   "subtitle": "CSV-driven Remotion & FFmpeg batch rendering with deduplication and SQLite WAL job queue.",
   "domain": "7. Brand, Marketing & E-Commerce",
   "layer": "Layer 2",
@@ -30,7 +30,27 @@
     "Typed React 19 client (createBatchRenderClient) via @workspace/batch-render"
   ],
   "commands": [
+    "python Preview/run_batch_render.py",
+    "python Preview/run_batch_render.py --demo",
     "import { createBatchRenderClient, getPackageMeta, listRenderPresets, planBatchRender } from '@workspace/batch-render';",
     "from batch_render.external import router, BatchRenderStore, parse_csv_to_batch_request, plan_batch_render"
-  ]
+  ],
+  "script": "Preview/run_batch_render.py",
+  "runCommand": "python Preview/run_batch_render.py",
+  "demoCommand": "python Preview/run_batch_render.py --demo",
+  "jsonDemoCommand": "python Preview/run_batch_render.py --demo --json",
+  "sampleInputs": {
+    "job_name": "demo-batch",
+    "project_id": "demo-001",
+    "items": [
+      {
+        "id": "item-1",
+        "source_path": "in.mp4",
+        "duration_sec": 10.0,
+        "presets": [
+          "1080p-landscape"
+        ]
+      }
+    ]
+  }
 }

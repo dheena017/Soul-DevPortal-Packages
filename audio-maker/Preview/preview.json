@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/audio-maker — Audio Creating (TTS & Music)",
+  "title": "@workspace/audio-maker \u2014 Audio Creating (TTS & Music)",
   "subtitle": "Web Audio synthesis, neural TTS voice cloning, and AI music/SFX.",
   "domain": "3. Audio & Music",
   "layer": "Layer 2",
@@ -36,7 +36,27 @@
     "Typed React 19 client (createAudioMakerClient) via @workspace/audio-maker"
   ],
   "commands": [
+    "python Preview/run_audio_maker.py",
+    "python Preview/run_audio_maker.py --demo",
     "import { getPackageMeta, estimateSpeechDurationSec, createAudioMakerClient } from '@workspace/audio-maker';",
     "from external import router, list_engine_specs, list_voice_presets, list_sfx_presets, plan_tts_job, plan_dialogue_job, plan_music_job, recommend_engine, validate_ssml_or_text"
-  ]
+  ],
+  "script": "Preview/run_audio_maker.py",
+  "runCommand": "python Preview/run_audio_maker.py",
+  "demoCommand": "python Preview/run_audio_maker.py --demo",
+  "jsonDemoCommand": "python Preview/run_audio_maker.py --demo --json",
+  "sampleInputs": {
+    "lines": [
+      {
+        "speaker": "sample-speaker",
+        "text": "A cinematic studio scene with soft volumetric lighting",
+        "voice_id": "demo-001",
+        "engine": "kokoro_82m",
+        "pause_after_ms": 350
+      }
+    ],
+    "default_engine": "kokoro_82m",
+    "default_voice_id": "af_heart",
+    "speed": 1.0
+  }
 }

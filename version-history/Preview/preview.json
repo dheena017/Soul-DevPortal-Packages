@@ -27,7 +27,17 @@
     "FastAPI APIRouter at /api/version-history and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_version_history.py",
+    "python Preview/run_version_history.py --demo",
     "import { getPackageMeta, diffSnapshots, bumpSemVer } from '@workspace/version-history';",
     "from version_history.external import router, VersionHistoryStore, diff_snapshots, bump_semver"
-  ]
+  ],
+  "script": "Preview/run_version_history.py",
+  "runCommand": "python Preview/run_version_history.py",
+  "demoCommand": "python Preview/run_version_history.py --demo",
+  "jsonDemoCommand": "python Preview/run_version_history.py --demo --json",
+  "sampleInputs": {
+    "version": "1.2.0",
+    "part": "patch"
+  }
 }

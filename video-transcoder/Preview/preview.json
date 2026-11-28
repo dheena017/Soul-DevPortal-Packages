@@ -24,7 +24,16 @@
     "Typed React 19 facade via @workspace/video-transcoder (getPackageMeta, isHardwareAccelerated, supportsCodecOnBackend)"
   ],
   "commands": [
+    "python Preview/run_video_transcoder.py",
+    "python Preview/run_video_transcoder.py --demo",
     "import { getPackageMeta, isHardwareAccelerated, supportsCodecOnBackend } from '@workspace/video-transcoder';",
     "from video_transcoder.external import router, build_transcode_command, generate_hls_abr_ladder, resolve_encoder"
-  ]
+  ],
+  "script": "Preview/run_video_transcoder.py",
+  "runCommand": "python Preview/run_video_transcoder.py",
+  "demoCommand": "python Preview/run_video_transcoder.py --demo",
+  "jsonDemoCommand": "python Preview/run_video_transcoder.py --demo --json",
+  "sampleInputs": {
+    "source_height": 10
+  }
 }

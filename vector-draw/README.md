@@ -68,3 +68,14 @@ import { getPackageMeta, formatViewBox } from '@workspace/vector-draw';
 ```python
 from vector_draw.external import router, build_cubic_bezier_path, build_svg_document, sanitize_svg
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_vector_draw.py` |
+| **Demo Run** | `python Preview/run_vector_draw.py --demo` |
+| **JSON Demo** | `python Preview/run_vector_draw.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

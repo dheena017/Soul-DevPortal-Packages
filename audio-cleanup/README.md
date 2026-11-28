@@ -72,3 +72,14 @@ import {
 
 - **Functions**: `getPackageMeta()`, `calculateSnrDb(speechRmsDb, noiseFloorDb)`, `computeRmsDbfs(samples)`, `linearToDbfs(amplitude)`, `dbfsToLinear(db)`, `createAudioCleanupClient(baseUrl?)`
 - **Types**: `AudioCleanupHealthStatus`, `AudioMetrics`, `CleanupConfig`, `CleanupJobRecord`, `CleanupPipelinePlan`, `CleanupProfile`, `CleanupRecommendation`, `CleanupStage`, `NoiseFloorEstimate`, `PcmProcessRequest`, `PcmProcessResult`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_audio_cleanup.py` |
+| **Demo Run** | `python Preview/run_audio_cleanup.py --demo` |
+| **JSON Demo** | `python Preview/run_audio_cleanup.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

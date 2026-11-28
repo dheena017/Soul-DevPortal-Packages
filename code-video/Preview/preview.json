@@ -28,7 +28,24 @@
     "FastAPI APIRouter at /api/code-video and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_code_video.py",
+    "python Preview/run_code_video.py --demo",
     "import { getPackageMeta, computeCodeDiff, buildCodeTimeline } from '@workspace/code-video';",
     "from code_video.external import router, compute_code_diff, build_code_timeline"
-  ]
+  ],
+  "script": "Preview/run_code_video.py",
+  "runCommand": "python Preview/run_code_video.py",
+  "demoCommand": "python Preview/run_code_video.py --demo",
+  "jsonDemoCommand": "python Preview/run_code_video.py --demo --json",
+  "sampleInputs": {
+    "slides": [
+      {
+        "title": "sample-title",
+        "code": "sample-code",
+        "language": "python",
+        "hold_sec": 1.5
+      }
+    ],
+    "chars_per_sec": 35.0
+  }
 }

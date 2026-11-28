@@ -28,7 +28,39 @@
     "Typed React 19 facade via @workspace/image-editor (getPackageMeta, computeFitDimensions)"
   ],
   "commands": [
+    "python Preview/run_image_editor.py",
+    "python Preview/run_image_editor.py --demo",
     "import { getPackageMeta, computeFitDimensions } from '@workspace/image-editor';",
     "from image_editor.external import router, plan_image_transforms"
-  ]
+  ],
+  "script": "Preview/run_image_editor.py",
+  "runCommand": "python Preview/run_image_editor.py",
+  "demoCommand": "python Preview/run_image_editor.py --demo",
+  "jsonDemoCommand": "python Preview/run_image_editor.py --demo --json",
+  "sampleInputs": {
+    "source_width": 1920,
+    "source_height": 1080,
+    "crop": {
+      "x": 10,
+      "y": 10,
+      "width": 1920,
+      "height": 1080
+    },
+    "resize": {
+      "width": 1920,
+      "height": 1080,
+      "mode": "fit"
+    },
+    "rotate_flip": {
+      "angle_deg": 0,
+      "flip_h": false,
+      "flip_v": false
+    },
+    "filters": {
+      "brightness": 1.0,
+      "contrast": 1.0,
+      "saturation": 1.0,
+      "blur_sigma": 0.0
+    }
+  }
 }

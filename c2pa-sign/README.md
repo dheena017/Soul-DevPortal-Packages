@@ -51,3 +51,14 @@ import { getPackageMeta, buildC2PAManifest, verifyC2PAManifest } from '@workspac
 ```python
 from c2pa_sign.external import router, build_c2pa_manifest, verify_c2pa_manifest, compute_sha256_bytes
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_c2pa_sign.py` |
+| **Demo Run** | `python Preview/run_c2pa_sign.py --demo` |
+| **JSON Demo** | `python Preview/run_c2pa_sign.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

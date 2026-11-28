@@ -37,3 +37,14 @@ import { getPackageMeta, computeSpanDurationMs, isErrorSpan } from '@workspace/t
 ```python
 from telemetry.external import router, summarize_metrics, summarize_traces
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_telemetry.py` |
+| **Demo Run** | `python Preview/run_telemetry.py --demo` |
+| **JSON Demo** | `python Preview/run_telemetry.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

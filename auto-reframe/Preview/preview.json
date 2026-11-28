@@ -30,7 +30,18 @@
     "Typed React 19 facade via @workspace/auto-reframe"
   ],
   "commands": [
+    "python Preview/run_auto_reframe.py",
+    "python Preview/run_auto_reframe.py --demo",
     "import { getPackageMeta, planAutoReframe } from '@workspace/auto-reframe';",
     "from auto_reframe.external import router, compute_crop_dimensions, compute_reframe_plan"
-  ]
+  ],
+  "script": "Preview/run_auto_reframe.py",
+  "runCommand": "python Preview/run_auto_reframe.py",
+  "demoCommand": "python Preview/run_auto_reframe.py --demo",
+  "jsonDemoCommand": "python Preview/run_auto_reframe.py --demo --json",
+  "sampleInputs": {
+    "source_w": 10,
+    "source_h": 10,
+    "target_aspect": "9:16"
+  }
 }

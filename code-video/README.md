@@ -53,3 +53,14 @@ import { getPackageMeta, computeCodeDiff, buildCodeTimeline } from '@workspace/c
 ```python
 from code_video.external import router, compute_code_diff, build_code_timeline
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_code_video.py` |
+| **Demo Run** | `python Preview/run_code_video.py --demo` |
+| **JSON Demo** | `python Preview/run_code_video.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

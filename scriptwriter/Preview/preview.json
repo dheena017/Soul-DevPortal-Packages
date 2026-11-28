@@ -28,7 +28,17 @@
     "FastAPI APIRouter at /api/scriptwriter and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_scriptwriter.py",
+    "python Preview/run_scriptwriter.py --demo",
     "import { getPackageMeta, parseScreenplay, extractShotList } from '@workspace/scriptwriter';",
     "from scriptwriter.external import router, parse_fountain, extract_shot_list"
-  ]
+  ],
+  "script": "Preview/run_scriptwriter.py",
+  "runCommand": "python Preview/run_scriptwriter.py",
+  "demoCommand": "python Preview/run_scriptwriter.py --demo",
+  "jsonDemoCommand": "python Preview/run_scriptwriter.py --demo --json",
+  "sampleInputs": {
+    "fountain_text": "demo-fountain_text",
+    "title": null
+  }
 }

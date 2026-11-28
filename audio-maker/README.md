@@ -73,3 +73,14 @@ import {
 - **Functions**: `getPackageMeta()`, `estimateSpeechDurationSec(text, speed?)`, `createAudioMakerClient(baseUrl?)`
 - **Client Methods**: `listModels()`, `listVoices(engine?, language?)`, `listSfxPresets()`, `validateTts()`, `planTts()`, `planDialogue()`, `planMusic()`, `recommendEngine()`
 - **Types**: `TTSEngine`, `MusicEngine`, `TTSRequest`, `MusicRequest`, `SSMLValidationResult`, `EngineSpec`, `SynthesisJobPlan`, `VoicePreset`, `DialogueLine`, `DialoguePlanRequest`, `DialogueSegment`, `DialoguePlanResult`, `SfxPreset`, `EngineRecommendRequest`, `EngineRecommendResult`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_audio_maker.py` |
+| **Demo Run** | `python Preview/run_audio_maker.py --demo` |
+| **JSON Demo** | `python Preview/run_audio_maker.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

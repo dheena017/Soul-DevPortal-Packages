@@ -62,3 +62,14 @@ import { createBatchRenderClient, formatDuration, listRenderPresets, planBatchRe
 python tests/test_internal.py
 python tests/test_external.py
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_batch_render.py` |
+| **Demo Run** | `python Preview/run_batch_render.py --demo` |
+| **JSON Demo** | `python Preview/run_batch_render.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

@@ -55,3 +55,14 @@ import { getPackageMeta, computeTileCount } from '@workspace/image-upscaler';
 ```python
 from image_upscaler.external import router, UPSCALE_MODELS, plan_tiled_upscale
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_image_upscaler.py` |
+| **Demo Run** | `python Preview/run_image_upscaler.py --demo` |
+| **JSON Demo** | `python Preview/run_image_upscaler.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

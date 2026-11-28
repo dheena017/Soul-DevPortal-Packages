@@ -58,3 +58,14 @@ import { getPackageMeta, computeNiceTicks, computeSeriesStats, buildChartPlan } 
 ```python
 from data_charts.external import router, build_chart_plan, compute_nice_ticks, compute_series_stats
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_data_charts.py` |
+| **Demo Run** | `python Preview/run_data_charts.py --demo` |
+| **JSON Demo** | `python Preview/run_data_charts.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

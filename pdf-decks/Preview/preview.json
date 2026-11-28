@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/pdf-decks — PDF, Storyboards & Pitch Decks",
+  "title": "@workspace/pdf-decks \u2014 PDF, Storyboards & Pitch Decks",
   "subtitle": "React-PDF, PDF.js, WeasyPrint, python-pptx, and PyMuPDF.",
   "domain": "5. Publishing, Live & Management",
   "layer": "Layer 2",
@@ -28,7 +28,31 @@
     "Typed React 19 client (createPdfDecksClient) via @workspace/pdf-decks"
   ],
   "commands": [
+    "python Preview/run_pdf_decks.py",
+    "python Preview/run_pdf_decks.py --demo",
     "import { getPackageMeta, createPdfDecksClient } from '@workspace/pdf-decks';",
     "from external import router, list_page_sizes, compile_deck_html, plan_deck_export"
-  ]
+  ],
+  "script": "Preview/run_pdf_decks.py",
+  "runCommand": "python Preview/run_pdf_decks.py",
+  "demoCommand": "python Preview/run_pdf_decks.py --demo",
+  "jsonDemoCommand": "python Preview/run_pdf_decks.py --demo --json",
+  "sampleInputs": {
+    "deck_title": "sample-deck_title",
+    "author": "Soul-DevPortal",
+    "page_size": "slide_16_9",
+    "theme_accent_hex": "#6366f1",
+    "slides": [
+      {
+        "title": "sample-title",
+        "layout": "title",
+        "subtitle": "sample-subtitle",
+        "bullets": [
+          "sample-item"
+        ],
+        "code": "sample-code",
+        "notes": "sample-notes"
+      }
+    ]
+  }
 }

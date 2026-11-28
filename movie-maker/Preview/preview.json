@@ -27,7 +27,43 @@
     "Typed React 19 facade via @workspace/movie-maker (getPackageMeta, estimateTotalDurationSec)"
   ],
   "commands": [
+    "python Preview/run_movie_maker.py",
+    "python Preview/run_movie_maker.py --demo",
     "import { getPackageMeta, estimateTotalDurationSec } from '@workspace/movie-maker';",
     "from movie_maker.external import router, compile_render_plan, validate_storyboard, RESOLUTION_PRESETS"
-  ]
+  ],
+  "script": "Preview/run_movie_maker.py",
+  "runCommand": "python Preview/run_movie_maker.py",
+  "demoCommand": "python Preview/run_movie_maker.py --demo",
+  "jsonDemoCommand": "python Preview/run_movie_maker.py --demo --json",
+  "sampleInputs": {
+    "title": "sample-title",
+    "fps": 30,
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "scenes": [
+      {
+        "id": "demo-001",
+        "title": "",
+        "duration_sec": 10.0,
+        "layers": [
+          {
+            "id": "demo-001",
+            "kind": "video",
+            "source": "node-1",
+            "start_sec": 0.0,
+            "end_sec": 1.0,
+            "z_index": 0,
+            "opacity": 1.0
+          }
+        ],
+        "transition_out": {
+          "kind": "cut",
+          "duration_sec": 0.0
+        }
+      }
+    ]
+  }
 }

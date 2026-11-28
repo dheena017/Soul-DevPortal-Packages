@@ -54,3 +54,14 @@ import { getPackageMeta, validateBranchGraph, advancePlayback, findPathsToEnding
 ```python
 from branch_video.external import router, validate_branch_graph, advance_playback, find_paths_to_endings
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_branch_video.py` |
+| **Demo Run** | `python Preview/run_branch_video.py --demo` |
+| **JSON Demo** | `python Preview/run_branch_video.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

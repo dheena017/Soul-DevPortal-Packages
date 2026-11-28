@@ -51,3 +51,14 @@ import {
 
 - **Functions**: `getPackageMeta()`, `createViewer3dClient(baseUrl?)`
 - **Types**: `MeshFormat`, `FormatCapability`, `ConversionRequest`, `ConversionPlan`, `MeshStats`, `LODLevel`, `LODPlanResult`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_viewer_3d.py` |
+| **Demo Run** | `python Preview/run_viewer_3d.py --demo` |
+| **JSON Demo** | `python Preview/run_viewer_3d.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

@@ -58,3 +58,14 @@ import { getPackageMeta, parsePlyHeader, analyzeSplatCloud, generateCameraOrbit 
 ```python
 from splats_3d.external import router, parse_ply_header, analyze_splat_cloud, generate_orbit_path
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_splats_3d.py` |
+| **Demo Run** | `python Preview/run_splats_3d.py --demo` |
+| **JSON Demo** | `python Preview/run_splats_3d.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

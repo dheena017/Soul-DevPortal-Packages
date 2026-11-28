@@ -37,3 +37,14 @@ import { getPackageMeta, countNodes, findNodeById } from '@workspace/ui-prototyp
 ```python
 from ui_prototype.external import router, validate_prototype_flow, build_flow_graph
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_ui_prototype.py` |
+| **Demo Run** | `python Preview/run_ui_prototype.py --demo` |
+| **JSON Demo** | `python Preview/run_ui_prototype.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

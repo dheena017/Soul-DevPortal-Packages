@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-agents — LLM & AI Agents",
+  "title": "@workspace/ai-agents \u2014 LLM & AI Agents",
   "subtitle": "Structured LLM agents, shot-list planning, prompt enhancement, SSE streaming, and SQLite WAL run tracking across Gemini, OpenAI, and Anthropic.",
   "domain": "0. Core AI Orchestration",
   "layer": "Layer 1",
@@ -34,7 +34,18 @@
     "SQLite WAL agent run history store (AgentRunStore) + 8 FastAPI endpoints at /api/ai-agents"
   ],
   "commands": [
+    "python Preview/run_ai_agents.py",
+    "python Preview/run_ai_agents.py --demo",
     "import { listAgentModels, enhancePrompt, planShotList, createAgentRun } from '@workspace/ai-agents';",
     "from ai_agents.external import router, enhance_prompt, build_shot_list_plan, AgentRunStore"
-  ]
+  ],
+  "script": "Preview/run_ai_agents.py",
+  "runCommand": "python Preview/run_ai_agents.py",
+  "demoCommand": "python Preview/run_ai_agents.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_agents.py --demo --json",
+  "sampleInputs": {
+    "concept": "demo-concept",
+    "num_shots": 3,
+    "total_duration_sec": 15.0
+  }
 }

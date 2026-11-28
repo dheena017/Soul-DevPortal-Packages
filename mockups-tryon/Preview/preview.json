@@ -30,7 +30,23 @@
     "Typed React 19 facade via @workspace/mockups-tryon"
   ],
   "commands": [
+    "python Preview/run_mockups_tryon.py",
+    "python Preview/run_mockups_tryon.py --demo",
     "import { getPackageMeta, listMockupSurfaces, planVirtualTryOn, placeMockupArtwork } from '@workspace/mockups-tryon';",
     "from mockups_tryon.external import router, list_mockup_surfaces, plan_virtual_tryon, compute_mockup_placement"
-  ]
+  ],
+  "script": "Preview/run_mockups_tryon.py",
+  "runCommand": "python Preview/run_mockups_tryon.py",
+  "demoCommand": "python Preview/run_mockups_tryon.py --demo",
+  "jsonDemoCommand": "python Preview/run_mockups_tryon.py --demo --json",
+  "sampleInputs": {
+    "model_image_w": 10,
+    "model_image_h": 10,
+    "garment_image_w": 10,
+    "garment_image_h": 10,
+    "category": "upper_body",
+    "guidance_scale": 2.0,
+    "num_inference_steps": 30,
+    "seed": 10
+  }
 }

@@ -34,7 +34,26 @@
     "Typed React 19 facade via @workspace/bg-remover (getPackageMeta, isForegroundPixel)"
   ],
   "commands": [
+    "python Preview/run_bg_remover.py",
+    "python Preview/run_bg_remover.py --demo",
     "import { getPackageMeta, isForegroundPixel } from '@workspace/bg-remover';",
     "from bg_remover.external import router, plan_background_removal, analyze_alpha_mask"
-  ]
+  ],
+  "script": "Preview/run_bg_remover.py",
+  "runCommand": "python Preview/run_bg_remover.py",
+  "demoCommand": "python Preview/run_bg_remover.py --demo",
+  "jsonDemoCommand": "python Preview/run_bg_remover.py --demo --json",
+  "sampleInputs": {
+    "mask_rows": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "threshold": 128
+  }
 }

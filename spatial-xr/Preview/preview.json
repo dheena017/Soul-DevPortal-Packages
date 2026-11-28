@@ -26,7 +26,18 @@
     "FastAPI APIRouter at /api/spatial-xr and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_spatial_xr.py",
+    "python Preview/run_spatial_xr.py --demo",
     "import { getPackageMeta, eulerToQuaternion, raycastPlane, projectPoint } from '@workspace/spatial-xr';",
     "from spatial_xr.external import router, euler_to_quaternion, quaternion_to_euler, raycast_plane, project_point_to_viewport"
-  ]
+  ],
+  "script": "Preview/run_spatial_xr.py",
+  "runCommand": "python Preview/run_spatial_xr.py",
+  "demoCommand": "python Preview/run_spatial_xr.py --demo",
+  "jsonDemoCommand": "python Preview/run_spatial_xr.py --demo --json",
+  "sampleInputs": {
+    "roll": 0.0,
+    "pitch": 0.0,
+    "yaw": 0.0
+  }
 }

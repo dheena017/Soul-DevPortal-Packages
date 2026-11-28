@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/audio-analyzer — Audio Analysis",
+  "title": "@workspace/audio-analyzer \u2014 Audio Analysis",
   "subtitle": "Meyda spectral features, Librosa/Essentia/Aubio beat & pitch analysis.",
   "domain": "3. Audio & Music",
   "layer": "Layer 2",
@@ -29,7 +29,29 @@
     "Typed React 19 client (createAudioAnalyzerClient) and hzToMidi helper via @workspace/audio-analyzer"
   ],
   "commands": [
+    "python Preview/run_audio_analyzer.py",
+    "python Preview/run_audio_analyzer.py --demo",
     "import { getPackageMeta, hzToMidi, createAudioAnalyzerClient } from '@workspace/audio-analyzer';",
     "from external import router, estimate_tempo_and_beats, estimate_musical_key, summarize_spectrum"
-  ]
+  ],
+  "script": "Preview/run_audio_analyzer.py",
+  "runCommand": "python Preview/run_audio_analyzer.py",
+  "demoCommand": "python Preview/run_audio_analyzer.py --demo",
+  "jsonDemoCommand": "python Preview/run_audio_analyzer.py --demo --json",
+  "sampleInputs": {
+    "chroma_12": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ]
+  }
 }

@@ -52,3 +52,14 @@ import {
 
 - **Functions**: `getPackageMeta()`, `resolveActiveStems(channels)`, `createStemSplitterClient(baseUrl?)`
 - **Types**: `SeparationModel`, `StemName`, `SeparationRequest`, `SeparationPlan`, `StemMixChannel`, `MixdownPlan`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_stem_splitter.py` |
+| **Demo Run** | `python Preview/run_stem_splitter.py --demo` |
+| **JSON Demo** | `python Preview/run_stem_splitter.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

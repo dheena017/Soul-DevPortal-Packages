@@ -68,3 +68,14 @@ import { getPackageMeta, estimateTotalDurationSec } from '@workspace/movie-maker
 ```python
 from movie_maker.external import router, compile_render_plan, validate_storyboard, RESOLUTION_PRESETS
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_movie_maker.py` |
+| **Demo Run** | `python Preview/run_movie_maker.py --demo` |
+| **JSON Demo** | `python Preview/run_movie_maker.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

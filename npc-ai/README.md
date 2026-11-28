@@ -37,3 +37,14 @@ import { getPackageMeta, createConditionNode, isTerminalStatus } from '@workspac
 ```python
 from npc_ai.external import router, tick_behavior_tree, select_utility_action
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_npc_ai.py` |
+| **Demo Run** | `python Preview/run_npc_ai.py --demo` |
+| **JSON Demo** | `python Preview/run_npc_ai.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

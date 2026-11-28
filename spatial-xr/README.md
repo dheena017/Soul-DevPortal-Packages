@@ -61,3 +61,14 @@ import { getPackageMeta, eulerToQuaternion, quaternionToEuler, raycastPlane, pro
 ```python
 from spatial_xr.external import router, euler_to_quaternion, quaternion_to_euler, raycast_plane, project_point_to_viewport
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_spatial_xr.py` |
+| **Demo Run** | `python Preview/run_spatial_xr.py --demo` |
+| **JSON Demo** | `python Preview/run_spatial_xr.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

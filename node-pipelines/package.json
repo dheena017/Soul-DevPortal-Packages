@@ -31,7 +31,10 @@
   ],
   "scripts": {
     "test": "python tests/test_internal.py && python tests/test_external.py",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "run": "python Preview/run_node_pipelines.py",
+    "demo": "python Preview/run_node_pipelines.py --demo",
+    "demo:json": "python Preview/run_node_pipelines.py --demo --json"
   },
   "keywords": [
     "workspace",

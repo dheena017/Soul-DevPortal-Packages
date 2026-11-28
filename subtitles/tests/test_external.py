@@ -32,6 +32,22 @@ def test_routes_and_exports() -> None:
     assert read.json()["passed"] is True
 
 
+def test_preview_runner() -> None:
+    """Verify Preview/run_subtitles.py demo and health modes."""
+    import importlib.util
+
+    runner_path = Path(__file__).resolve().parent.parent / "Preview" / "run_subtitles.py"
+    assert runner_path.is_file(), f"Missing Preview runner: {runner_path}"
+    spec = importlib.util.spec_from_file_location("preview_runner_subtitles", runner_path)
+    assert spec is not None and spec.loader is not None
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    assert mod.main(["--demo", "--json"]) == 0
+    assert mod.main(["--health", "--json"]) == 0
+    assert mod.main(["--demo"]) == 0
+
+
 if __name__ == "__main__":
+    test_preview_runner()
     test_routes_and_exports()
     print("OK external: subtitles")

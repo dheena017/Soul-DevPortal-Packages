@@ -52,3 +52,14 @@ import { getPackageMeta, planProxyTranscode, buildFfmpegArgs } from '@workspace/
 ```python
 from media_proxy.external import router, plan_proxy_transcode, build_ffmpeg_args, compute_scaled_dimensions
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_media_proxy.py` |
+| **Demo Run** | `python Preview/run_media_proxy.py --demo` |
+| **JSON Demo** | `python Preview/run_media_proxy.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

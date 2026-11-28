@@ -51,3 +51,14 @@ import {
 
 - **Functions**: `getPackageMeta()`, `hzToMidi(freqHz)`, `createAudioAnalyzerClient(baseUrl?)`
 - **Types**: `BeatAnalysisRequest`, `BeatGridResult`, `KeyEstimateResult`, `SpectrumBin`, `SpectralSummary`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_audio_analyzer.py` |
+| **Demo Run** | `python Preview/run_audio_analyzer.py --demo` |
+| **JSON Demo** | `python Preview/run_audio_analyzer.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

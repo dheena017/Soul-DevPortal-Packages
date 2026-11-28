@@ -59,3 +59,14 @@ from external import (
     audit_html,
 )
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_a11y_audit.py` |
+| **Demo Run** | `python Preview/run_a11y_audit.py --demo` |
+| **JSON Demo** | `python Preview/run_a11y_audit.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

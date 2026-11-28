@@ -49,3 +49,14 @@ import { getPackageMeta, ffmpegWasmViteConfig } from '@workspace/core';
 ```python
 from core.external import router, get_capabilities, configure_sqlite_wal, has_ffmpeg
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_core.py` |
+| **Demo Run** | `python Preview/run_core.py --demo` |
+| **JSON Demo** | `python Preview/run_core.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

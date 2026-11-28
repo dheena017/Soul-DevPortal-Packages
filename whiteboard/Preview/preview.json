@@ -28,7 +28,40 @@
     "Typed React 19 facade via @workspace/whiteboard (getPackageMeta, countOrphanNodes)"
   ],
   "commands": [
+    "python Preview/run_whiteboard.py",
+    "python Preview/run_whiteboard.py --demo",
     "import { getPackageMeta, countOrphanNodes } from '@workspace/whiteboard';",
     "from whiteboard.external import router, validate_graph, export_mermaid_flowchart, save_graph_sqlite, load_graph_sqlite"
-  ]
+  ],
+  "script": "Preview/run_whiteboard.py",
+  "runCommand": "python Preview/run_whiteboard.py",
+  "demoCommand": "python Preview/run_whiteboard.py --demo",
+  "jsonDemoCommand": "python Preview/run_whiteboard.py --demo --json",
+  "sampleInputs": {
+    "id": "demo-001",
+    "title": "Untitled Board",
+    "nodes": [
+      {
+        "id": "demo-001",
+        "label": "sample-label",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 160.0,
+        "height": 64.0,
+        "shape": "rectangle",
+        "metadata": {
+          "source": "demo"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "demo-001",
+        "source": "node-1",
+        "target": "node-2",
+        "label": "",
+        "directed": true
+      }
+    ]
+  }
 }

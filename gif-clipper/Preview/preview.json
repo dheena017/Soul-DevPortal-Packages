@@ -26,7 +26,25 @@
     "Typed React 19 facade via @workspace/gif-clipper (getPackageMeta, estimateGifFrameCount)"
   ],
   "commands": [
+    "python Preview/run_gif_clipper.py",
+    "python Preview/run_gif_clipper.py --demo",
     "import { getPackageMeta, estimateGifFrameCount } from '@workspace/gif-clipper';",
     "from gif_clipper.external import router, GIF_PRESETS, build_palette_gif_command"
-  ]
+  ],
+  "script": "Preview/run_gif_clipper.py",
+  "runCommand": "python Preview/run_gif_clipper.py",
+  "demoCommand": "python Preview/run_gif_clipper.py --demo",
+  "jsonDemoCommand": "python Preview/run_gif_clipper.py --demo --json",
+  "sampleInputs": {
+    "input_path": "sample-input_path",
+    "output_path": "clip.gif",
+    "start_sec": 0.0,
+    "duration_sec": 5.0,
+    "width": 480,
+    "fps": 15,
+    "max_colors": 128,
+    "dither": "bayer",
+    "bayer_scale": 3,
+    "loop_count": 0
+  }
 }

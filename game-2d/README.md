@@ -37,3 +37,14 @@ import { getPackageMeta, aabbIntersects, vec2Distance } from '@workspace/game-2d
 ```python
 from game_2d.external import router, step_2d_world, detect_aabb_collisions
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_game_2d.py` |
+| **Demo Run** | `python Preview/run_game_2d.py --demo` |
+| **JSON Demo** | `python Preview/run_game_2d.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

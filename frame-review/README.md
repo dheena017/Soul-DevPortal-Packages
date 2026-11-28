@@ -69,3 +69,14 @@ import {
 ```python
 from frame_review.external import router, FrameCommentStore, frame_to_timecode, timecode_to_frame
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_frame_review.py` |
+| **Demo Run** | `python Preview/run_frame_review.py --demo` |
+| **JSON Demo** | `python Preview/run_frame_review.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

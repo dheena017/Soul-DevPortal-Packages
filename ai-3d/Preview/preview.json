@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-3d — Text & Image-to-3D",
+  "title": "@workspace/ai-3d \u2014 Text & Image-to-3D",
   "subtitle": "Turn text prompts and product/concept images into web-ready .glb/.usdz 3D meshes with VRAM budgeting, LOD planning, and SQLite WAL job tracking.",
   "domain": "6. Generative AI & Avatars",
   "layer": "Layer 2",
@@ -37,7 +37,22 @@
     "SQLite WAL async 3D job queue (Job3DStore) + 8 FastAPI endpoints at /api/ai-3d"
   ],
   "commands": [
+    "python Preview/run_ai_3d.py",
+    "python Preview/run_ai_3d.py --demo",
     "import { list3DModels, recommend3DModel, analyzeMeshBudget, planLODPipeline, create3DJob } from '@workspace/ai-3d';",
     "from ai_3d.external import router, recommend_3d_model, analyze_mesh_budget, plan_lod_pipeline, Job3DStore"
-  ]
+  ],
+  "script": "Preview/run_ai_3d.py",
+  "runCommand": "python Preview/run_ai_3d.py",
+  "demoCommand": "python Preview/run_ai_3d.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_3d.py --demo --json",
+  "sampleInputs": {
+    "vertices": 10,
+    "faces": 10,
+    "has_uvs": true,
+    "has_normals": true,
+    "texture_resolution": 1024,
+    "format": "glb",
+    "target_platform": "web"
+  }
 }

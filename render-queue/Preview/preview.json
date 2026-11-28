@@ -26,7 +26,16 @@
     "FastAPI APIRouter at /api/render-queue and typed React 19 client facade"
   ],
   "commands": [
+    "python Preview/run_render_queue.py",
+    "python Preview/run_render_queue.py --demo",
     "import { getPackageMeta, enqueueRenderJob, listRenderJobs } from '@workspace/render-queue';",
     "from render_queue.external import router, RenderQueueStore, RenderJobCreate, JobStatus"
-  ]
+  ],
+  "script": "Preview/run_render_queue.py",
+  "runCommand": "python Preview/run_render_queue.py",
+  "demoCommand": "python Preview/run_render_queue.py --demo",
+  "jsonDemoCommand": "python Preview/run_render_queue.py --demo --json",
+  "sampleInputs": {
+    "project_id": "demo-001"
+  }
 }

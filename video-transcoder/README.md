@@ -59,3 +59,14 @@ import { getPackageMeta, isHardwareAccelerated, supportsCodecOnBackend } from '@
 ```python
 from video_transcoder.external import router, build_transcode_command, generate_hls_abr_ladder, resolve_encoder
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_video_transcoder.py` |
+| **Demo Run** | `python Preview/run_video_transcoder.py --demo` |
+| **JSON Demo** | `python Preview/run_video_transcoder.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

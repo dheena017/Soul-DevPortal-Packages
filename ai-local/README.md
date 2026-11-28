@@ -73,3 +73,14 @@ const models = await client.listModels({ task: 'embeddings' });
 ```python
 from ai_local.external import router, get_capabilities, probe_runtime_details, default_runner, InferenceRequest
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_ai_local.py` |
+| **Demo Run** | `python Preview/run_ai_local.py --demo` |
+| **JSON Demo** | `python Preview/run_ai_local.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

@@ -68,3 +68,14 @@ import { getPackageMeta, computeCueCps } from '@workspace/subtitles';
 ```python
 from subtitles.external import router, parse_srt, parse_vtt, check_readability, group_karaoke_words
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_subtitles.py` |
+| **Demo Run** | `python Preview/run_subtitles.py --demo` |
+| **JSON Demo** | `python Preview/run_subtitles.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

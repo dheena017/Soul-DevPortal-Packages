@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/ai-evals — AI Evals & Benchmarks",
+  "title": "@workspace/ai-evals \u2014 AI Evals & Benchmarks",
   "subtitle": "Model latency/cost benchmarking, deterministic JSON/regex evaluators, CI regression gates, and SQLite WAL benchmark history.",
   "domain": "13. Testing, Evals & Telemetry",
   "layer": "Layer 2",
@@ -28,7 +28,20 @@
     "SQLite WAL benchmark history store (EvalBenchmarkStore) + 6 FastAPI endpoints at /api/ai-evals"
   ],
   "commands": [
+    "python Preview/run_ai_evals.py",
+    "python Preview/run_ai_evals.py --demo",
     "import { compareModels, evaluateOutput, checkRegression, listBenchmarks } from '@workspace/ai-evals';",
     "from ai_evals.external import router, compare_models, evaluate_output, check_regression, EvalBenchmarkStore"
-  ]
+  ],
+  "script": "Preview/run_ai_evals.py",
+  "runCommand": "python Preview/run_ai_evals.py",
+  "demoCommand": "python Preview/run_ai_evals.py --demo",
+  "jsonDemoCommand": "python Preview/run_ai_evals.py --demo --json",
+  "sampleInputs": {
+    "output_text": "{\"ok\": true}",
+    "require_valid_json": true,
+    "required_json_keys": [
+      "ok"
+    ]
+  }
 }

@@ -68,3 +68,14 @@ import { getPackageMeta, formatTimecodeMs, getClipDurationSec } from '@workspace
 ```python
 from video_editor.external import router, parse_timecode, validate_edl, build_ffmpeg_trim_concat
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_video_editor.py` |
+| **Demo Run** | `python Preview/run_video_editor.py --demo` |
+| **JSON Demo** | `python Preview/run_video_editor.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

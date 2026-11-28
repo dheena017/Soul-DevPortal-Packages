@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/shader-graph — Procedural Textures & Shaders",
+  "title": "@workspace/shader-graph \u2014 Procedural Textures & Shaders",
   "subtitle": "GLSL/WGSL node shader graph and PBR texture map generator.",
   "domain": "11. Game Dev & Physics",
   "layer": "Layer 2",
@@ -26,7 +26,34 @@
     "Typed React 19 facade via @workspace/shader-graph (isCompatiblePortType, createDefaultShaderGraph, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_shader_graph.py",
+    "python Preview/run_shader_graph.py --demo",
     "import { getPackageMeta, isCompatiblePortType, createDefaultShaderGraph } from '@workspace/shader-graph';",
     "from shader_graph.external import router, compile_shader_graph"
-  ]
+  ],
+  "script": "Preview/run_shader_graph.py",
+  "runCommand": "python Preview/run_shader_graph.py",
+  "demoCommand": "python Preview/run_shader_graph.py --demo",
+  "jsonDemoCommand": "python Preview/run_shader_graph.py --demo --json",
+  "sampleInputs": {
+    "name": "CustomShader",
+    "nodes": [
+      {
+        "id": "demo-001",
+        "op": "input",
+        "output_type": "float",
+        "params": {
+          "source": "demo"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from_node": "sample-from_node",
+        "from_port": "out",
+        "to_node": "sample-to_node",
+        "to_port": "a"
+      }
+    ]
+  }
 }

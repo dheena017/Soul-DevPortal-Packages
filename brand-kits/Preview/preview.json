@@ -26,7 +26,33 @@
     "Typed React 19 facade via @workspace/brand-kits"
   ],
   "commands": [
+    "python Preview/run_brand_kits.py",
+    "python Preview/run_brand_kits.py --demo",
     "import { getPackageMeta, createBrandKit, getTailwindTheme } from '@workspace/brand-kits';",
     "from brand_kits.external import router, BrandKitStore, get_default_store, generate_tailwind_theme"
-  ]
+  ],
+  "script": "Preview/run_brand_kits.py",
+  "runCommand": "python Preview/run_brand_kits.py",
+  "demoCommand": "python Preview/run_brand_kits.py --demo",
+  "jsonDemoCommand": "python Preview/run_brand_kits.py --demo --json",
+  "sampleInputs": {
+    "id": "demo-001",
+    "name": "sample-name",
+    "slug": "sample-slug",
+    "colors": [
+      {
+        "name": "sample-name",
+        "hex": "#38bdf8"
+      }
+    ],
+    "fonts": {
+      "heading": "Inter, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "border_radius_px": 10,
+    "logo_url": "https://example.com/asset.mp4",
+    "created_at": "sample-created_at",
+    "updated_at": "sample-updated_at"
+  }
 }

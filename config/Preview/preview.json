@@ -1,8 +1,11 @@
 {
-  "title": "@workspace/config — Live Design & Port Preview",
+  "title": "@workspace/config \u2014 Live Design & Port Preview",
   "subtitle": "Authoritative monorepo port matrix, Tailwind v4 tokens, TSConfig & Prettier presets",
   "runtime": "TypeScript + Python + CSS",
-  "usedIn": ["All 9 Consumer Apps", "Soul DevPortal"],
+  "usedIn": [
+    "All 9 Consumer Apps",
+    "Soul DevPortal"
+  ],
   "features": [
     "Strict non-overlapping client (:5173-:5182) & server (:8000-:8009) port matrix",
     "Shared Tailwind v4 dark obsidian design tokens & color palette",
@@ -10,8 +13,17 @@
     "Active TCP port conflict scanner CLI (soul-ports)"
   ],
   "commands": [
+    "python Preview/run_config.py",
+    "python Preview/run_config.py --demo",
     "npm run ports:status",
     "npm run ports:json",
     "import { tokens } from '@workspace/config/tailwind/tokens';"
-  ]
+  ],
+  "script": "Preview/run_config.py",
+  "runCommand": "python Preview/run_config.py",
+  "demoCommand": "python Preview/run_config.py --demo",
+  "jsonDemoCommand": "python Preview/run_config.py --demo --json",
+  "sampleInputs": {
+    "project_id": "demo-project_id"
+  }
 }

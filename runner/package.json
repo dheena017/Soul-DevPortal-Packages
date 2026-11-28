@@ -17,7 +17,10 @@
     "typecheck": "python external/run_typecheck.py",
     "lint": "python external/run_lint.py",
     "build": "python external/run_build.py",
-    "test": "python tests/test_registry.py && python tests/test_visual_len.py && python tests/test_supervisor.py"
+    "test": "python tests/test_registry.py && python tests/test_visual_len.py && python tests/test_supervisor.py",
+    "run": "python Preview/run_runner.py",
+    "demo": "python Preview/run_runner.py --demo",
+    "demo:json": "python Preview/run_runner.py --demo --json"
   },
   "files": [
     "internal",

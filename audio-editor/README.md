@@ -61,3 +61,14 @@ import {
 
 - **Functions**: `getPackageMeta()`, `formatTimecode(seconds)`, `createAudioEditorClient(baseUrl?)` (`getPresets`, `validateRegions`, `compileGraph`, `computeWaveformPeaks`, `detectSilence`)
 - **Types**: `EffectType`, `DSPNode`, `RegionSelection`, `EditGraphRequest`, `RegionValidationResult`, `EditGraphPlan`, `WaveformPeaksRequest`, `WaveformPeaksResult`, `SilenceDetectRequest`, `SilenceDetectResult`
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_audio_editor.py` |
+| **Demo Run** | `python Preview/run_audio_editor.py --demo` |
+| **JSON Demo** | `python Preview/run_audio_editor.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

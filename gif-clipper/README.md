@@ -54,3 +54,14 @@ import { getPackageMeta, estimateGifFrameCount } from '@workspace/gif-clipper';
 ```python
 from gif_clipper.external import router, GIF_PRESETS, build_palette_gif_command
 ```
+
+## Running Scripts (Preview)
+
+| Mode | Command |
+| :--- | :--- |
+| **Script Run (Interactive)** | `python Preview/run_gif_clipper.py` |
+| **Demo Run** | `python Preview/run_gif_clipper.py --demo` |
+| **JSON Demo** | `python Preview/run_gif_clipper.py --demo --json` |
+| **NPM Shortcuts** | `npm run run` / `npm run demo` |
+
+See [Preview/USAGE.md](./Preview/USAGE.md) for full options and sample inputs.

@@ -1,5 +1,5 @@
 {
-  "title": "@workspace/media-qc — Media Quality Metrics",
+  "title": "@workspace/media-qc \u2014 Media Quality Metrics",
   "subtitle": "SSIM, PSNR, VMAF, and LUFS automated media quality checks.",
   "domain": "13. Testing, Evals & Telemetry",
   "layer": "Layer 2",
@@ -23,7 +23,25 @@
     "Typed React 19 facade via @workspace/media-qc (isBroadcastLoudnessOk, getResolutionLabel, getPackageMeta)"
   ],
   "commands": [
+    "python Preview/run_media_qc.py",
+    "python Preview/run_media_qc.py --demo",
     "import { getPackageMeta, isBroadcastLoudnessOk, getResolutionLabel } from '@workspace/media-qc';",
     "from media_qc.external import router, inspect_media_qc"
-  ]
+  ],
+  "script": "Preview/run_media_qc.py",
+  "runCommand": "python Preview/run_media_qc.py",
+  "demoCommand": "python Preview/run_media_qc.py --demo",
+  "jsonDemoCommand": "python Preview/run_media_qc.py --demo --json",
+  "sampleInputs": {
+    "asset_id": "demo-001",
+    "media_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "bitrate_kbps": 10,
+    "duration_sec": 10.0,
+    "peak_lufs": -14.0,
+    "true_peak_db": -1.5,
+    "codec": "h264"
+  }
 }

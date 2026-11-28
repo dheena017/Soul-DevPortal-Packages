@@ -27,7 +27,17 @@
     "Typed React 19 facade via @workspace/watermark-qr"
   ],
   "commands": [
+    "python Preview/run_watermark_qr.py",
+    "python Preview/run_watermark_qr.py --demo",
     "import { getPackageMeta, buildWatermarkFilter, buildQRSpec } from '@workspace/watermark-qr';",
     "from watermark_qr.external import router, compute_watermark_placement, compute_qr_spec, format_qr_payload"
-  ]
+  ],
+  "script": "Preview/run_watermark_qr.py",
+  "runCommand": "python Preview/run_watermark_qr.py",
+  "demoCommand": "python Preview/run_watermark_qr.py --demo",
+  "jsonDemoCommand": "python Preview/run_watermark_qr.py --demo --json",
+  "sampleInputs": {
+    "payload_type": "url",
+    "content": "https://example.com"
+  }
 }
