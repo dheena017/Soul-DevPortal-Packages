@@ -113,6 +113,15 @@ PORT_REGISTRY: Dict[str, Dict[str, Any]] = {
         "db": "SQLite (server/data/standup.db)",
         "ai": "Gemini AI + Heuristic Stand-Up & Sprint Planner",
     },
+    "github-monitoring": {
+        "client": 5188,
+        "server": 8012,
+        "name": "GitHub Live Repository Monitor",
+        "framework": "React 19 + Vite 8 + Tailwind CSS v4",
+        "server_stack": "Python FastAPI + Uvicorn",
+        "db": "SQLite (server/data/github_monitor.db)",
+        "ai": "Deterministic Repo Scoring + OSINT & Secret Pattern Engine",
+    },
     "devportal": {
         "client": 5181,
         "server": 8008,
